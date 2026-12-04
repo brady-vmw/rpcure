@@ -14,9 +14,9 @@
         "NCT04945772",
         "NCT06162585"
       ],
-      "plain": "A one-time injection into the eye, given in a doctor's office, that gives surviving inner retinal cells a light-sensing protein so they can respond to light after rods and cones are gone. It does not depend on which gene caused your RP. In the 27-person RESTORE trial of people with severe vision loss, treated eyes gained vision on the eye chart at one year, which met the trial's main goal. Follow-up data presented in October 2026 showed those gains were maintained through about four years, with no serious side effects reported. The FDA accepted Nanoscope's application on 9 September 2026 and is expected to decide in the first half of 2027. It is not approved yet.",
+      "plain": "A one-time injection into the eye, given in a doctor's office, that gives surviving inner retinal cells a light-sensing protein so they can respond to light after rods and cones are gone. It does not depend on which gene caused your RP. In the 27-person RESTORE trial of people with severe vision loss, treated eyes gained vision on the eye chart at one year, which met the trial's main goal. Follow-up data presented in October 2026 showed those gains were maintained through about four years, with no serious side effects reported. The FDA accepted Nanoscope's application on 9 September 2026 and is expected to decide in the first half of 2027. It is also under review in Japan. It is not approved yet.",
       "eligibility": "No trial is enrolling now. RESTORE (completed) enrolled adults with advanced RP and severe vision loss, regardless of gene.",
-      "verified": "2026-11-20",
+      "verified": "2026-12-04",
       "sources": [
         {
           "title": "Healio: FDA accepts application for Nanoscope's Mogenry (9 Sep 2026)",
@@ -33,6 +33,10 @@
         {
           "title": "Healio: MCO-010 vision gains maintained through 4 years in REMAIN follow-up (16 Nov 2026)",
           "url": "https://www.healio.com/news/ophthalmology/20261116/mco010-improves-vision-in-patients-with-retinitis-pigmentosa-through-4-years"
+        },
+        {
+          "title": "Nanoscope: MOGENRY under review by the FDA and Japan's PMDA (3 Dec 2026)",
+          "url": "https://nanostherapeutics.com/2026/12/03/nanoscope-to-present-four-year-retinitis-pigmentosa-data-and-geographic-atrophy-program-at-floretina-2026-in-florence-italy/"
         }
       ]
     },
@@ -245,16 +249,16 @@
       "sponsor": "MeiraGTx",
       "approach": "Gene therapy",
       "gene": "RPGR (X-linked RP)",
-      "stage": "Phase 3 missed its main goal; company plans to apply for approval",
+      "stage": "Submitted for approval in Europe; US filing planned early 2027",
       "approved": false,
       "primary_nct": "NCT04794101",
       "ncts": [
         "NCT04794101",
         "NCT05926583"
       ],
-      "plain": "Another one-time RPGR gene therapy for X-linked RP. Its Phase 3 LUMEOS trial of 95 patients did not meet its main goal, a test of finding your way through a maze, although some other vision measures improved. MeiraGTx bought the rights back from Johnson & Johnson in May 2026 and says it plans to apply for approval in Europe in December 2026 and in the US early in 2027. Regulators will decide whether the results are enough; it is not approved. There is nothing to enroll in now.",
+      "plain": "Another one-time RPGR gene therapy for X-linked RP. Its Phase 3 LUMEOS trial of 95 patients did not meet its main goal, a test of finding your way through a maze, although some other vision measures improved. MeiraGTx bought the rights back from Johnson & Johnson in May 2026, submitted an application for approval to the European Medicines Agency on 2 December 2026, and plans to apply in the US early in 2027. Regulators will decide whether the results are enough; it is not approved. There is nothing to enroll in now.",
       "eligibility": "Not enrolling. The follow-up study only includes people from the earlier trials.",
-      "verified": "2026-11-13",
+      "verified": "2026-12-04",
       "sources": [
         {
           "title": "Ophthalmology Times: J&J gene therapy fails primary endpoint (5 May 2025)",
@@ -263,6 +267,10 @@
         {
           "title": "MeiraGTx: third-quarter 2026 results; EU filing planned December 2026, US filing early 2027 (12 Nov 2026)",
           "url": "https://www.sec.gov/Archives/edgar/data/0001735438/000110465926125910/mgtx-ex99d1.htm"
+        },
+        {
+          "title": "Nuaxia: MeiraGTx submits European marketing authorisation application for bota-vec (2 Dec 2026)",
+          "url": "https://www.nuaxia.com/post/meiragtx-submits-european-marketing-authorisation-application-for-x-linked-retinitis-pigmentosa-gene"
         }
       ]
     },

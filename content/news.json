@@ -2,6 +2,24 @@
   "_about": "Verified news items, newest first. Each needs a date (YYYY-MM-DD), a plain-language summary, at least one source, and optionally the therapy id from therapies.json. Include setbacks as well as good news.",
   "items": [
     {
+      "date": "2026-12-02",
+      "therapy": "bota-vec",
+      "kind": "regulatory",
+      "title": "MeiraGTx submits bota-vec for approval in Europe",
+      "summary": "MeiraGTx has asked the European Medicines Agency to approve bota-vec for adults and children with X-linked RP caused by RPGR changes, based on the 95-person Phase 3 LUMEOS trial, which missed its main goal in 2025. A US application is planned for early 2027; neither regulator has made a decision.",
+      "url": "https://www.nuaxia.com/post/meiragtx-submits-european-marketing-authorisation-application-for-x-linked-retinitis-pigmentosa-gene",
+      "source": "Nuaxia, summarizing MeiraGTx's 2 December 2026 announcement"
+    },
+    {
+      "date": "2026-11-19",
+      "therapy": null,
+      "kind": "trial started",
+      "title": "First person treated in Opus Genetics' RDH12 gene therapy trial",
+      "summary": "Opus Genetics has dosed the first participant in a Phase 1/2 trial of OPGx-RDH12, a one-time gene therapy injected under the retina for Leber congenital amaurosis caused by RDH12 changes. The 10-person trial starts with adults and may add teenagers aged 12 to 17; it is mainly testing safety, and no results have been reported.",
+      "url": "https://www.ophthalmologytimes.com/view/opgx-rdh12-enters-clinic-with-first-patient-dosed-in-rdh12-lca",
+      "source": "Ophthalmology Times"
+    },
+    {
       "date": "2026-11-16",
       "therapy": "mco-010",
       "kind": "results",
