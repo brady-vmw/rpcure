@@ -2175,9 +2175,253 @@
    "sort_date": "2026-11-18",
    "title": "Biochemical selection on conserved glycans yield a cross-species AAV capsid for efficient panretinal intravitreal delivery.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43100420/"
+  },
+  "43106109": {
+   "abstract": "PURPOSE: Inherited retinal dystrophies are a group of genetic disorders characterized by progressive degeneration of retinal cells. Among them, retinitis pigmentosa (RP) is the most common, with over 100 associated genes identified to date. This study reports the association of biallelic pathogenic variants in POMT2, a gene previously linked to muscular dystrophies, with autosomal recessive RP. METHODS: Genome, exome or clinical exome sequencing was performed in families clinically diagnosed with RP. Detected POMT2 variants were evaluated through in silico structural analysis, and a radioactivity-based assay was used to determine the enzymatic activity of p.(Val660Phe) and p.(Tyr662His). RESULTS: We identified ten RP patients from nine unrelated families, all carrying biallelic missense variants in POMT2. All cases harbored at least one variant in a specific region of POMT2, p.Val660Phe or p.Tyr662His, present either in homozygous or compound heterozygous state. In silico structural modelling localized both variants to the enzyme's active site, and enzymatic assays demonstrated partial loss of function. These findings support their classification as hypomorphic variants driving non-syndromic RP, in contrast to the muscular dystrophy-dystroglycanopathy phenotypes predominantly associated with POMT2 loss-of-function variants. CONCLUSIONS: Our study expands the phenotypic spectrum of POMT2-related disorders and highlights the contribution of O-mannosylation defects to isolated retinal disease, namely RP.",
+   "added_date": "2026-11-28",
+   "authors": "Barberán-Martínez P, Quinodoz M, Akasaka-Manya K et al.",
+   "doi": "10.1016/j.gim.2026.102809",
+   "epub_date": "2026 Nov 27",
+   "first_seen": "2026-12-04T17:18:14+00:00",
+   "genes": [],
+   "journal": "Genetics in medicine : official journal of the American College of Medical Genetics",
+   "kind": "Research",
+   "pmid": "43106109",
+   "pub_date": "2026 Nov 27",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-11-27",
+   "title": "Biallelic POMT2 variants as a novel cause of retinitis pigmentosa.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43106109/"
+  },
+  "43107285": {
+   "abstract": "Retinitis pigmentosa (RP) comprises a group of inherited retinal disorders in which photoreceptor degeneration results in progressive peripheral visual field loss and, at later stages, impairment of central vision. Biallelic guanine nucleotide-binding protein beta-3 subunit (GNB3) variants have previously been associated with autosomal recessive congenital stationary night blindness (CSNB) and childhood-onset retinopathy, with the human phenotypic spectrum described to date differing from the progressive rod-cone degeneration observed in retinitis pigmentosa. We report a 20-year-old male patient with a retinal phenotype consistent with retinitis pigmentosa (RP), compound heterozygous GNB3 variants of uncertain significance, and a reported diagnosis of Crohn's disease. Ophthalmic evaluation showed best-corrected visual acuity of 20/30+2 in both eyes, bilateral optic disc pallor, attenuation of retinal vessels, peripheral bone-spicule pigmentation, decreased macular volume, marked retinal nerve fiber layer thinning, and severe bilateral visual field loss. Next-generation sequencing (NGS) identified two heterozygous GNB3 variants of uncertain significance, c.667del (p.Thr223Leufs*39) and c.680C>T (p.Ser227Leu), located in trans, consistent with compound heterozygosity. Although GNB3 has been investigated in functional gastrointestinal disorders such as irritable bowel syndrome, available evidence does not establish an association between GNB3 variants and Crohn's disease. To our knowledge, this is the first reported case of RP in a patient with compound heterozygous GNB3 variants of uncertain significance. Because β3 subunit of the heterotrimeric G protein (Gβ3) functions in G-protein-mediated retinal signal transduction rather than the ciliary trafficking machinery, we further propose the term \"pseudociliopathy\" as a conceptual framework: a ciliopathy phenocopy in which disruption of intracellular signaling produces a retinal phenotype resembling those observed in true ciliopathies. This case suggests that the phenotypic spectrum of GNB3-associated retinal disease may extend beyond the stationary retinal disorders previously described and highlights the need for additional genotype-phenotype correlation studies and functional validation.",
+   "added_date": "2026-11-29",
+   "authors": "Ramirez Gandia AI, Garcia M, Izquierdo N",
+   "doi": "10.7759/cureus.118795",
+   "epub_date": "2026 Oct 29",
+   "first_seen": "2026-12-04T17:18:14+00:00",
+   "genes": [],
+   "journal": "Cureus",
+   "kind": "Case report",
+   "pmid": "43107285",
+   "pub_date": "2026 Oct",
+   "pubtypes": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "sort_date": "2026-10-29",
+   "title": "A Possible Pseudociliopathy in a Patient With Retinitis Pigmentosa and Compound Heterozygous GNB3 Variants: A Case Report.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43107285/"
+  },
+  "43110401": {
+   "abstract": "TOPIC: THIS SYSTEMATIC REVIEW AND META-ANALYSIS (PROSPERO: CRD420261354693) evaluated anatomical, visual, functional, and adverse outcomes of Voretigene Neparvovec (VN) therapy for RPE65-associated Inherited retinal dystrophies (IRD). The clinical question addressed whether the real-world VN outcomes are consistent with pivotal trials. CLINICAL RELEVANCE: VN is the first approved gene therapy for RPE65-associated IRD. Establishing real-world efficacy, durability, and safety of VN is important given increasing reports of chorioretinal atrophy (CRA). METHODS: PubMed, Embase, Scopus, Cochrane Library and Web of Science were searched from inception to January 31st, 2026. Eligible studies included real-world randomised controlled trials and observational studies of ≥4 patients treated with VN. Primary outcomes were best-corrected visual acuity (BCVA) and full-field stimulus testing (FST). Secondary outcomes included adverse events. Risk of bias was assessed using ROBINS-I. Random-effects meta-analyses using restricted maximum likelihood were performed. RESULTS: Eighteen studies involving 511 eyes were included. At 12 months, pooled BCVA mean change was -0.14 logMAR (95% CI -0.23 to -0.06; I2 65.9%; 95% PI -0.380 to 0.090) and FST mean change was -2.45 log units (95% CI -3.11 to -1.80; I2 =77.1%; 95% PI -3.630 to -1.277). Paediatric eyes demonstrated greater improvement at 12 months (MD -0.156, 95% CI -0.274 to -0.039; p<0.05). This difference was not sustained at longer follow-up (MD 0.065, 95% CI -0.256 to 0.386; p=0.69). The pooled CRA rate was 45% (95% CI 27-64; I2 87.5%; 95% PI 6.5-90.4). CRA was most reported at injection site (20.7%; 95% CI 5.6-53.2; I2 91.5%; 95% PI of 0.3-95.7), followed by central (15.5%; 95% CI 5.7-35.7; I2 81.1% with 95% PI of 0.9-78.9), and peripheral CRA (13.0%; 95% CI 4.7-30.7; I2 76% with PI of 1.0-68.7). CONCLUSION: Real-world VN therapy was associated with improved retinal sensitivity measured by FST. However, inconsistent reporting of MLMT and FST limits direct comparison with trials. BCVA remained largely stable in adults, while children demonstrated greater improvements at 12 months that were not sustained at final follow-up. CRA was the most frequently reported adverse outcome. Future studies with long-term follow-up and standardised functional assessments are needed to evaluate treatment durability and identify patients at risk of CRA.",
+   "added_date": "2026-11-30",
+   "authors": "Hussain M, Kiraly P, Ivanova T et al.",
+   "doi": "10.1016/j.ajo.2026.11.027",
+   "epub_date": "2026 Nov 29",
+   "first_seen": "2026-12-04T17:18:14+00:00",
+   "genes": [
+    "RPE65"
+   ],
+   "journal": "American journal of ophthalmology",
+   "kind": "Review",
+   "pmid": "43110401",
+   "pub_date": "2026 Nov 29",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "sort_date": "2026-11-29",
+   "title": "Real World Efficacy and Safety of Voretigene Neparvovec in patients with RPE65-mediated Retinal Dystrophy: A Systematic Review and Meta-analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43110401/"
+  },
+  "43111200": {
+   "abstract": "PURPOSE: Synaptic dysfunction and neurite remodeling are early features of many inherited retinal diseases, but whether synaptic function can be restored after circuit remodeling remains unclear. We evaluated the therapeutic potential of adeno-associated virus (AAV)-mediated α2δ4 gene supplementation in a mouse model of CACNA2D4-associated retinal synaptopathy. METHODS: AAV8-GRK1-α2δ4 was delivered by subretinal injection to α2δ4 knockout (KO) mice at neonatal, young adult, or middle-aged adult stages. Retinal function was assessed by electroretinography (ERG). Synaptic organization and circuit remodeling were evaluated by immunohistochemistry. RESULTS: AAV-mediated α2δ4 expression restored synaptic localization of Cav1.4, ELFN proteins, and mGluR6 at all treatment ages. However, circuit structure and functional rescue were age- and circuit-dependent. Neonatal treatment restored rod and cone transmission and prevented photoreceptor terminal retraction and bipolar cell dendritic sprouting. Rescue in young adults improved rod and cone circuit function but did not reverse neurite remodeling. Rescue in middle-aged mice restored cone but not rod transmission. Notably, neonatal treatment produced the highest proportion of synapses within synaptic layer, whereas adult treatment generated increasing ectopic synapses in nuclear layer. CONCLUSIONS: Photoreceptor synaptic assembly remains plastic in remodeled retinas and can be restored by α2δ4 supplementation. However, rescue efficacy is influenced by age and circuits with rod circuits exhibiting a narrower therapeutic window. Synaptic molecular reassembly can occur without neurite restoration. These findings establish α2δ4 gene therapy as a promising treatment for CACNA2D4-associated retinal synaptopathy and reveal distinct intervention windows for synaptic assembly, neurite remodeling, and rod versus cone circuit recovery.",
+   "added_date": "2026-11-30",
+   "authors": "Ung TT, Huskin GN, Amieghemen CI et al.",
+   "doi": "10.1167/iovs.67.13.51",
+   "epub_date": "",
+   "first_seen": "2026-12-04T17:18:14+00:00",
+   "genes": [],
+   "journal": "Investigative ophthalmology & visual science",
+   "kind": "Research",
+   "pmid": "43111200",
+   "pub_date": "2026 Nov 2",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-11-02",
+   "title": "AAV-Mediated Age- and Circuit-Dependent Restoration of Photoreceptor Synaptic Structure and Function in α2δ4-Associated Retinal Synaptopathy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43111200/"
+  },
+  "43111719": {
+   "abstract": "Retinal degenerative diseases, including age-related macular degeneration, retinitis pigmentosa, Stargardt disease, glaucoma, and diabetic retinopathy, cause progressive and often irreversible loss of retinal pigment epithelial cells, photoreceptors, retinal ganglion cells, and supporting retinal microenvironments. Developmental neural retinal progenitor cells (RPCs) represent a biologically defined progenitor population with self-renewal capacity, temporal competence, and multilineage retinal differentiation potential, making them an important bridge between retinal developmental biology and regenerative therapy. Recent advances in single-cell transcriptomics, retinal organoids, extracellular vesicles, biomaterials, and stem cell engineering have refined our understanding of RPC identity, temporal competence, fate specification, and translational potential. We summarize developmental neural RPCs and biologically distinct related populations, including human pluripotent stem cell (hPSC)-derived RPC-like cells, retinal organoid-derived progenitors, human neural retinal stem-like cells, adult ocular stem-like populations, and Müller glia-derived progenitor-like states. We further discuss intrinsic transcriptional, signaling, and epigenetic mechanisms governing RPC fate decisions, as well as extrinsic cues and culture systems that influence the expansion, differentiation, and maturation of RPC and RPC-like populations. Finally, we evaluate direct RPC-based interventions, RPC-related retinal products, and comparative non-RPC regenerative strategies, together with their delivery routes, quality-control requirements, safety risks, and clinical outcome assessment.",
+   "added_date": "2026-11-30",
+   "authors": "Liu Y, Shao Y, Zhang X et al.",
+   "doi": "10.1007/s12015-026-11273-8",
+   "epub_date": "2026 Nov 30",
+   "first_seen": "2026-12-04T17:18:14+00:00",
+   "genes": [],
+   "journal": "Stem cell reviews and reports",
+   "kind": "Review",
+   "pmid": "43111719",
+   "pub_date": "2026 Nov 30",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "sort_date": "2026-11-30",
+   "title": "Retinal Progenitor Cells in Retinal Development and Regenerative Therapy: From Cell Fate Decisions to Clinical Translation.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43111719/"
+  },
+  "43111913": {
+   "abstract": "Choroidal dystrophies are a heterogeneous group of inherited retinal conditions marked by degenerative changes of the choroid, retinal pigment epithelium, and photoreceptors. This first part of our comprehensive review focuses solely on a distinct choroidal dystrophy, central areolar choroidal dystrophy, while other choroidal dystrophies will be addressed in Part 2 of the comprehensive review. Through a systematic review of the literature, we have explored the clinical presentation, genetic basis, diagnostic modalities, and management strategies of this rare entity. Recent advances in multimodal imaging alongside next-generation genetic testing have redefined disease characterization and diagnosis. Despite overlapping phenotypes, each dystrophy demonstrates distinct clinical patterns, inheritance modes, and progression rates, emphasizing the need for individualized diagnosis and management. This underscores the importance of exploring the genetic and phenotypic diversity of these dystrophies for accurate counseling, monitoring progression, and guiding future therapeutic interventions. Continued research into genotype-phenotype correlations and emerging therapies holds promise for improving patient outcomes.",
+   "added_date": "2026-11-30",
+   "authors": "Banerjee M, Robson AG, Padhy SK",
+   "doi": "10.4103/IJO.IJO_2253_25",
+   "epub_date": "2026 Nov 30",
+   "first_seen": "2026-12-04T17:18:14+00:00",
+   "genes": [],
+   "journal": "Indian journal of ophthalmology",
+   "kind": "Review",
+   "pmid": "43111913",
+   "pub_date": "2026 Dec 1",
+   "pubtypes": [
+    "Journal Article",
+    "Review",
+    "Systematic Review"
+   ],
+   "sort_date": "2026-12-01",
+   "title": "Choroidal dystrophies part I: A comprehensive review of central areolar choroidal dystrophy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43111913/"
+  },
+  "43115129": {
+   "abstract": "PURPOSE: Assess coded ophthalmic manifestations in individuals diagnosed with Williams Syndrome (WS) compared to age- and sex-matched controls. METHODS: Study population: Subjects diagnosed with Williams Syndrome. Procedures: Retrospective observational study using the TriNetX United States Network. Williams syndrome was identified with ICD-10-CM code Q93.82, which became effective on October 1, 2018. Subjects with WS and ophthalmologic conditions (hypertropia, esotropia, exotropia, hypermetropia, myopia, astigmatism, degenerative myopia, amblyopia, keratoconus, rod-cone dystrophy, congenital anterior segment dysgenesis, cataract, Peters anomaly, megalocornea, and optic nerve hypoplasia) were identified using ICD-10-CM codes. Demographic data recorded included age, sex, race, and ethnicity. OUTCOMES: Outcomes included the frequency of coded ophthalmic diagnoses within the WS cohort and comparative risk estimates between WS and matched controls. RESULTS: A total of 1,232 subjects met the WS cohort criteria, and 1,198 WS subjects were matched 1:1 to 1,198 controls. Astigmatism (11.0%) and hypermetropia (10.0%) were the most frequent estimable post-index diagnoses. WS was associated with higher risk of astigmatism (RR = 3.53, 95% CI 2.47-5.04), hypermetropia (RR = 5.70, 95% CI 3.61-9.01), myopia (RR = 1.85, 95% CI 1.21-2.83), and cataract (RR = 2.43, 95% CI 1.28-4.61); all remained significant after false-discovery-rate correction. CONCLUSIONS: In the US, coded refractive errors were the most consistently elevated ophthalmic findings in WS, while several rarer outcomes could not be precisely estimated. These findings underscore the importance of early vision screening and point to the utility of EHR-based platforms in characterizing rare diseases across populations.",
+   "added_date": "2026-12-01",
+   "authors": "Wang TJ, Shah Y, Berkenstock MK",
+   "doi": "10.3389/fopht.2026.1937794",
+   "epub_date": "2026 Nov 16",
+   "first_seen": "2026-12-04T17:18:14+00:00",
+   "genes": [],
+   "journal": "Frontiers in ophthalmology",
+   "kind": "Research",
+   "pmid": "43115129",
+   "pub_date": "2026",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-11-16",
+   "title": "Ophthalmic manifestations of Williams Syndrome: a large scale real-world analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43115129/"
+  },
+  "43115519": {
+   "abstract": "Mutations in the USH2A (Usher syndrome type 2A) gene represent a leading cause of inherited retinal degeneration and present clinically as nonsyndromic retinitis pigmentosa or as combined visual and hearing impairment in Usher syndrome type 2. Sight loss combined with congenital hearing loss constitutes a profound burden; in addition, we currently suffer from a lack of effective treatments for inherited retinal dystrophies, and the therapeutic development for USH2A-associated disease remains particularly challenging due to the large size of the gene. The recent, notable expansion in more refined USH2A-associated disease models-including animal and patient-derived cell models-has revealed species-specific differences and improved our understanding of USH2A-associated disease pathobiology. At the same time, research into the USH2A gene has prompted the development of therapeutic strategies beyond classical gene augmentation, including antisense oligonucleotide-mediated splice correction, domain architecture-guided exon skipping, CRISPR-based DNA and RNA editing, and translational readthrough approaches, while also implicating nonviral gene delivery systems. Collectively, these approaches illustrate a shift toward mutation- and RNA-focused interventions for \"large-gene\" retinopathies. Here, we synthesize current insights from in vivo and patient-derived models of USH2A-associated retinopathy, critically evaluating emerging therapeutic strategies and highlighting approaches translatable to other large-gene-encoded modular proteins and structural ciliopathies.",
+   "added_date": "2026-12-01",
+   "authors": "Palao Andrés A, García-García G, Ellederova Z et al.",
+   "doi": "10.1155/humu/1592444",
+   "epub_date": "2026 Nov 29",
+   "first_seen": "2026-12-04T17:18:14+00:00",
+   "genes": [
+    "USH2A"
+   ],
+   "journal": "Human mutation",
+   "kind": "Review",
+   "pmid": "43115519",
+   "pub_date": "2026",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "sort_date": "2026-11-29",
+   "title": "Modeling and Therapeutic Strategies for USH2A: Lessons for Large-Gene Retinopathies.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43115519/"
+  },
+  "43119734": {
+   "abstract": "",
+   "added_date": "2026-12-01",
+   "authors": "Abdalla Elsayed MEA, Nanda A, Bunyan DJ et al.",
+   "doi": "10.1136/jmg-2026-111549",
+   "epub_date": "2026 Dec 1",
+   "first_seen": "2026-12-04T17:18:14+00:00",
+   "genes": [],
+   "journal": "Journal of medical genetics",
+   "kind": "Research",
+   "pmid": "43119734",
+   "pub_date": "2026 Dec 1",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-01",
+   "title": "Random X-inactivation rescues one monozygotic twin but not the other from X-linked retinitis pigmentosa.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43119734/"
+  },
+  "43131095": {
+   "abstract": "Autosomal dominant retinitis pigmentosa is an inherited retinal dystrophy characterized by rod photoreceptor degeneration and eventual blindness. The P23H rhodopsin mutation, a proline-to-histidine substitution at codon 23, causes the most prevalent form of autosomal dominant retinitis pigmentosa among North Americans. Because a single functional Rhodopsin allele sustains normal rod function, a compelling therapeutic strategy is allele-specific genome editing to disrupt mutant P23H Rhodopsin while preserving wild-type rhodopsin. We re-engineered an I-CreI meganuclease, RHO1-2, to target a 22bp recognition sequence encompassing the human P23H Rhodopsin point mutation and evaluated its specificity, safety, efficacy, and durability. In vitro, RHO1-2 selectively cleaved human P23H Rhodopsin, leaving wild type human Rhodopsin intact. In vivo, we subretinally delivered a self-complementary AAV carrying a GRK1 promoter driven RHO 1-2 nuclease (scAAV:GRK1:RHO1-2) to rod photoreceptors in transgenic pigs carrying the human P23H Rhodopsin allele (TgP23H). This induced rod-driven function, absent in untreated controls, corrected mislocalized rhodopsin, and rebuilt rod outer segments. These effects on rods preserved cone morphology and function. One-year post-treatment, TgP23H pigs retained rod function and used it to navigate a maze better than untreated controls, demonstrating durable, behaviorally meaningful vision. These findings establish RHO1-2 as a safe, efficacious, and durable genome editing strategy for human P23H Rhodopsin autosomal dominant retinitis pigmentosa and provide a strong foundation for clinical translation.",
+   "added_date": "2026-12-03",
+   "authors": "Jalligampala A, Young JM, Wang W et al.",
+   "doi": "10.1172/jci.insight.211539",
+   "epub_date": "2026 Dec 3",
+   "first_seen": "2026-12-04T17:18:14+00:00",
+   "genes": [],
+   "journal": "JCI insight",
+   "kind": "Research",
+   "pmid": "43131095",
+   "pub_date": "2026 Dec 3",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-03",
+   "title": "Allele-selective meganuclease editing of P23H rhodopsin in adRP pigs induces rod function and restores morphology.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43131095/"
   }
  },
  "runs": [
+  {
+   "id": "2026-12-04",
+   "run_at": "2026-12-04T17:18:14+00:00",
+   "summary": {
+    "ai_summary": "",
+    "baseline": false,
+    "counts": {
+     "active_trials": 132,
+     "countries_recruiting": 26,
+     "phase3_active": 15,
+     "recruiting": 56,
+     "total_trials": 348
+    },
+    "new_papers": [
+     "43131095",
+     "43119734",
+     "43111913",
+     "43111719",
+     "43115519",
+     "43110401",
+     "43106109",
+     "43115129",
+     "43111200",
+     "43107285"
+    ],
+    "new_results": [],
+    "new_trials": [
+     "NCT07969819"
+    ],
+    "status_changes": [
+     {
+      "from": "ACTIVE_NOT_RECRUITING",
+      "nct_id": "NCT07026565",
+      "to": "COMPLETED"
+     }
+    ],
+    "updated": [
+     "NCT07681778",
+     "NCT02617966",
+     "NCT07960381",
+     "NCT06982417"
+    ]
+   }
+  },
   {
    "id": "2026-11-27",
    "run_at": "2026-11-27T17:18:35+00:00",
@@ -11492,7 +11736,7 @@
     "Stargardt's Disease",
     "Dark Adaptation"
    ],
-   "last_update": "2026-11-23",
+   "last_update": "2026-11-30",
    "lead": "Rod and Cone Mediated Function in Retinal Disease",
    "locations": [
     {
@@ -11523,7 +11767,7 @@
    "status_changed_at": null,
    "status_label": "Recruiting now",
    "study_type": "OBSERVATIONAL",
-   "summary": "Background:\n\nRetinal diseases cause the loss of rod and cone photoreceptors. Symptoms include vision loss and night blindness. Researchers want to learn about rod and cone function in healthy people and people with retinal disease. They want to know if how well a person sees in the dark can test the severity of retinal disease.\n\nObjectives:\n\nTo find out if how well a person sees in the dark can test the severity of retinal disease. To find out if this can help detect retinal disease and track its changes.\n\nEligibility:\n\nPeople ages 5 and older with:\n\nRetinal disease OR\n\n20/20 vision or better with or without correction in at least one eye\n\nDesign:\n\nParticipants will be screened with medical and eye history and eye exam. Those with retinal disease will also have:\n\nEye imaging: Drops dilate the eye and pictures are taken of it.\n\nVisual field testing: Participants look into a bowl and press a button when they see light.\n\nElectroretinogram (ERG): An electrode is taped to the forehead. Participants sit in the\n\ndark with their eyes patched for 30 minutes. Then they get numbing drops and contact\n\nlenses. Participants watch lights while retina signals are recorded.\n\nVisit 1 will be 3-8 hours. Participants will have up to 6 more visits over 6-12 months. Visits include:\n\nEye exam and imaging\n\nTime course of dark adaptation: Participants view a background light for 5 minutes then\n\npush a button when they see colored light.\n\nDark adapted sensitivity: Participants sit in the dark for 45 minutes. They push a button when\n\nthey see colored light.\n\nFor participants with retinal disease, ERG and visual field testing\n\n...",
+   "summary": "Background:\n\nRetinal diseases cause the loss of rod and cone photoreceptors. Symptoms include vision loss and night blindness. Researchers want to learn about rod and cone function in healthy people and people with retinal disease. They want to know if how well a person sees in the dark can test the severity of retinal disease.\n\nObjectives:\n\nTo find out if how well a person sees in the dark can test the severity of retinal disease. To find out if this can help detect retinal disease and track its changes.\n\nEligibility:\n\nPeople ages 5 and older with:\n\nRetinal disease OR\n\n20/20 vision or better with or without correction in at least one eye\n\nDesign:\n\nParticipants will be screened with medical and eye history and eye exam. Those with retinal disease will also have:\n\nEye imaging: Drops dilate the eye and pictures are taken of it.\n\nVisual field testing: Participants look into a bowl and press a button when they see light.\n\nElectroretinogram (ERG): An electrode is taped to the forehead. Participants sit in the\n\ndark with their eyes patched for 30 minutes. Then they get numbing drops and contact\n\nlenses. Participants watch lights while retina signals are recorded.\n\nVisit 1 will be 3-8 hours. Participants will have up to 6 more visits over 6-12 months. Visits include:\n\nEye exam and imaging\n\nTime course of dark adaptation: Participants view a background light for 5 minutes then\n\npush a button when they see colored light.\n\nDark adapted sensitivity: Participants sit in the dark for 45 minutes. They push a button when\n\nthey see colored light.\n\nFor participants with retinal disease, ERG and visual field testing",
    "title": "Rod and Cone Mediated Function in Retinal Disease",
    "url": "https://clinicaltrials.gov/study/NCT02617966",
    "us_states": [
@@ -31725,7 +31969,7 @@
     "Germany"
    ],
    "eligibility_text": "Inclusion Criteria:\n\n* A molecular genetic diagnosis involving a heterozygous or hemizygous variant in RP2 and a written informed consent to participate are required for access to the registry questionnaire. Patients of all ages meeting the above criteria will be allowed to participate. As documentation will be in English and German, those who can navigate these pages will be included.\n\nExclusion Criteria:\n\n* Patients with evidence of non-RP2 molecular genetic diagnoses will be excluded. Collection of data and further analysis will not be possible without the consent of the patient or legal guardian. Patients who cannot navigate registry documentation in English or German will be excluded.",
-   "enrollment": 200,
+   "enrollment": 100,
    "first_posted": "2025-05-21",
    "first_seen": "2026-11-11T00:52:50+00:00",
    "gene_agnostic": false,
@@ -31739,7 +31983,7 @@
    "keywords": [
     "RP2, Retinitis pigmentosa, RP2-associated Retinitis pigmentosa"
    ],
-   "last_update": "2025-05-21",
+   "last_update": "2026-11-30",
    "lead": "InsightRP2 Registry",
    "locations": [
     {
@@ -31778,7 +32022,7 @@
   },
   "NCT07026565": {
    "acronym": "",
-   "active": true,
+   "active": false,
    "approaches": [
     "Other"
    ],
@@ -31816,7 +32060,7 @@
     "Acceptance and Commitment Therapy",
     "Parental psychological well-being"
    ],
-   "last_update": "2026-06-09",
+   "last_update": "2026-12-03",
    "lead": "Psychotherapy group for parents",
    "locations": [
     {
@@ -31838,16 +32082,16 @@
    "phases": [
     "NA"
    ],
-   "prev_status": null,
+   "prev_status": "ACTIVE_NOT_RECRUITING",
    "primary_completion": "2026-02-27",
    "results_seen_at": null,
    "sex": "ALL",
    "sponsor": "Instituto de Genética Ocular",
    "sponsor_class": "NETWORK",
    "start_date": "2025-08-01",
-   "status": "ACTIVE_NOT_RECRUITING",
-   "status_changed_at": null,
-   "status_label": "Underway, not enrolling",
+   "status": "COMPLETED",
+   "status_changed_at": "2026-12-04T17:18:14+00:00",
+   "status_label": "Completed",
    "study_type": "INTERVENTIONAL",
    "summary": "The objectives of this study are to evaluate the effect of a group psychotherapy intervention for parents of children/adolescents with LCA on indicators of emotional health, parental stress, acceptance, cognitive defusion, and mindfulness. The study design is a repeated measures design with pre-, post-, and 3-month follow-up assessments. Forty parents of children and adolescents with LCA will be included in the sample. Twenty will participate in the psychotherapy groups, divided into 2 groups of 10 people, and 20 will be in the control group. To assess the indicators mentioned in the objective, the following questionnaires will be applied: Self-Reporting Questionnaire, Parental Stress Scale, Acceptance and Action Questionnaire, Cognitive Fusion Questionnaire, and Freiburg Mindfulness Inventory. A subsequent data analysis will be conducted to evaluate and correlate these indicators before, after, and 3 months post-intervention.",
    "title": "Psychotherapy Group for Parents of Children With LCA",
@@ -33961,7 +34205,7 @@
     "Leber Congenital Amaurosis",
     "OPGx-RDH12"
    ],
-   "last_update": "2026-10-30",
+   "last_update": "2026-12-02",
    "lead": "OPGx-RDH12",
    "locations": [
     {
@@ -33969,7 +34213,7 @@
      "country": "United States",
      "facility": "Associated Retina Consultants",
      "state": "Arizona",
-     "status": "NOT_YET_RECRUITING"
+     "status": "RECRUITING"
     },
     {
      "city": "Philadelphia",
@@ -34011,7 +34255,7 @@
    "sex": "ALL",
    "sponsor": "Opus Genetics, Inc",
    "sponsor_class": "INDUSTRY",
-   "start_date": "2026-10",
+   "start_date": "2026-11-24",
    "status": "RECRUITING",
    "status_changed_at": null,
    "status_label": "Recruiting now",
@@ -35044,7 +35288,6 @@
    ],
    "completion": "2029-08-31",
    "conditions": [
-    "Retinal Degeneration",
     "Retinitis Pigmentosa (RP)",
     "Geographic Atrophy Secondary to Age-related Macular Degeneration (AMD-GA)"
    ],
@@ -35070,7 +35313,7 @@
     "Retinitis Pigmentosa",
     "Geographic Atrophy (AMD-GA)"
    ],
-   "last_update": "2026-11-25",
+   "last_update": "2026-12-02",
    "lead": "Subretinal implantation of HARP4K retinal prosthesis",
    "locations": [],
    "max_age": "90 Years",
@@ -35241,6 +35484,75 @@
    "summary": "The goal of this clinical trial is to learn if the gene therapy ATSN-101 can safely improve vision in people 3 years of age and older with an inherited retinal disease caused by changes in both copies of the GUCY2D gene. The main questions it aims to answer are:\n\nDoes ATSN-101 improve functional vision, meaning the ability to move through a mobility course at different light levels? Specifically, are more participants who receive ATSN-101 able to improve by 2 or more levels on a modified multi-luminance mobility test® (modified MLMT®) in the study eye after 12 months, compared with participants in the control group?\n\nDoes ATSN-101 improve the retina's sensitivity to light? Specifically, how much does sensitivity to white light in the study eye change after 12 months, as measured by a dark-adapted full-field stimulus test (FST), compared with the control group?\n\nHow much does each participant's score on the modified MLMT® change, on average, from the start of the study to 12 months, compared with the control group?\n\nIs ATSN-101 safe and well tolerated?\n\nResearchers will compare participants who receive ATSN-101 right away to a control group that receives no treatment for the first 12 months, to see if the treatment improves functional vision and light sensitivity more than no treatment. After 12 months, participants in the control group can choose to receive ATSN-101 if they still meet the study requirements.\n\nParticipants will:\n\nBe assigned by chance (randomly) to receive ATSN-101 or to the no-treatment control group\n\nIf assigned to ATSN-101, each eye will receive a one-time injection under the retina (subretinal injection). One eye is treated first and the second eye is treated 7 to 21 days after the later. The therapy uses a viral carrier (AAV - adeno associated virus) to deliver a working copy of the GUCY2D gene to light-sensing cells in the eye\n\nComplete eye exams, vision tests, light-sensitivity tests, mobility courses, and questionnaires about vision and quality of life during study visits\n\nBe followed for 12 months to check changes in vision and if there are any side effects (safety), and then, if treated with ATSN-101, for 4 more years to check long-term effects (safety).\n\nIf assigned to the control group, have the option to cross over after 12 months and receive ATSN-101 in each eye, followed by another 12 months and then 4 years of follow-up\n\nParticipation lasts up to about 5 years for those treated with ATSN-101 from the start (63 months, including up to 3 months of screening). Control group participants who cross over to treatment will be in the study for up to about 6 years (75 months).",
    "title": "A Study of ATSN-101 Gene Therapy Testing if ATSN-101 is Safe and Helps Improve Vision in People With an Inherited Retina Disease Linked to the GUCY2D Gene",
    "url": "https://clinicaltrials.gov/study/NCT07963085",
+   "us_states": [],
+   "why_stopped": ""
+  },
+  "NCT07969819": {
+   "acronym": "",
+   "active": true,
+   "approaches": [
+    "Cell therapy"
+   ],
+   "completion": "2032-10-30",
+   "conditions": [
+    "Retinitis Pigmentosa (RP)"
+   ],
+   "countries": [
+    "China"
+   ],
+   "eligibility_text": "Inclusion Criteria:\n\n* Aged ≥18 and ≤75 years at the time of signing the informed consent form (ICF), male or female\n* Able to understand and voluntarily sign the written ICF, and willing and able to comply with all protocol-required visits, examinations, treatments, and follow-up schedules\n* Meets the clinical diagnostic criteria for retinitis pigmentosa (typical symptoms, signs, etc.)\n* Best-corrected visual acuity (BCVA) in the study eye between logMAR 1.6 and 0.5 (inclusive), which corresponds to approximately 5 to 60 correctly read ETDRS letters according to the standard ETDRS visual acuity testing procedure\n* Able to undergo ophthalmic surgery under general anesthesia\n* Acceptable laboratory values obtained during screening and before dosing (Day 0)：Neutrophil count ≥ lower limit of normal (LLN); White blood cell count ≥ LLN; Platelet count ≥ LLN; AST and ALT ≤ 2.5 × upper limit of normal (ULN); Total bilirubin ≤ 1.5 × ULN; Serum creatinine ≤ 1.5 × ULN; eGFR ≥ 50 mL/min/1.73 m²;\n* Women of childbearing potential (WOCBP) must have a negative highly sensitive serum pregnancy test at screening and before cell transplantation\n* WOCBP and male participants with WOCBP partners must agree to use highly effective contraception throughout the entire study period\n* Participants agree not to participate in any other interventional clinical study within 24 months after dosing\n\nExclusion Criteria:\n\n* As assessed by the investigator, the participant has other active ocular disease besides RP that may significantly affect visual acuity or visual field or interfere with assessment (including syndromes such as Usher and Joubert), or spherical equivalent in the study eye ≤ -8.00 D (i.e., myopia greater than 800 degrees)\n* Significant media opacity in the study eye (e.g., cataract with any LOCS III component \\[NO, NC, C, or PSC\\] ≥ 2.0 may be considered for exclusion, severe corneal opacity, or severe vitreous opacity/hemorrhage)\n* History of rhegmatogenous retinal detachment or exudative retinal detachment in the study eye\n* History or signs of proliferative vitreoretinopathy (PVR) in the study eye, or history of ocular or systemic abnormal proliferative disorders\n* Intraocular surgery (including cataract surgery) in the study eye within 3 months, or fundus laser surgery within 3 months\n* OCT showing severe atrophy or structural disorganization of the inner retina in the macular area\n* Hypertension or diabetes mellitus that remains poorly controlled despite drug therapy\n* History of malignant tumor, or receipt of cell therapy or gene therapy within 3 years before screening\n* Human immunodeficiency virus (HIV) infection, syphilis infection, active hepatitis C virus (HCV) infection, active hepatitis B virus (HBV) infection (surface antigen or e antigen positive and HBV-DNA \\> 2000), or other active infection that the investigator believes may affect the participant's participation in the study or affect study outcomes\n* Prior bone marrow transplantation or solid organ transplantation\n* History of psychiatric disease judged by the investigator as unsuitable for study participation; or suicidal ideation or suicide attempt within the past year or currently (including actual attempt, interrupted attempt, or failed attempt)\n* Unacceptable risk of subretinal injection surgery as judged by the investigator\n* Known allergy to penicillin, streptomycin, or glucocorticoids, or history of adverse reactions to these agents\n* Currently participating in other clinical trials, or participated in other clinical research and received investigational treatment within 3 months before dosing\n* Major illness, poor compliance as judged by the investigator, or any other condition that the investigator believes may endanger participant safety or affect the investigator's assessment",
+   "enrollment": 42,
+   "first_posted": "2026-12-02",
+   "first_seen": "2026-12-04T17:18:14+00:00",
+   "gene_agnostic": false,
+   "genes": [],
+   "has_results": false,
+   "healthy_volunteers": false,
+   "interventions": [
+    {
+     "description": "For all participants who meet the screening criteria and are enrolled, the eye with worse visual acuity of the two eyes will be selected as the study eye, and the other eye will serve as the control eye. The study eye will undergo subretinal injection via ophthalmic surgery; during the surgical procedure, the study eye will receive a single administration of NouvSight001 Injection, while the control eye will not receive NouvSight001 Injection.",
+     "name": "NouvSight001",
+     "type": "BIOLOGICAL"
+    }
+   ],
+   "is_treatment": true,
+   "keywords": [],
+   "last_update": "2026-12-02",
+   "lead": "NouvSight001",
+   "locations": [
+    {
+     "city": "Beijing",
+     "country": "China",
+     "facility": "Peking Union Medical College Hospital, Chinese Academy of Medical Sciences",
+     "state": "Beijing Municipality",
+     "status": ""
+    }
+   ],
+   "max_age": "75 Years",
+   "max_age_years": 75,
+   "min_age": "18 Years",
+   "min_age_years": 18,
+   "nct_id": "NCT07969819",
+   "official_title": "A Phase I/III Study Evaluating the Safety, Tolerability, and Preliminary Efficacy of NouvSight001 Injection in Patients With Retinitis Pigmentosa",
+   "phase_label": "Phase 1",
+   "phase_rank": 1,
+   "phases": [
+    "PHASE1"
+   ],
+   "prev_status": null,
+   "primary_completion": "2029-10-30",
+   "results_seen_at": null,
+   "sex": "ALL",
+   "sponsor": "iRegene Therapeutics Co., Ltd.",
+   "sponsor_class": "INDUSTRY",
+   "start_date": "2026-11-30",
+   "status": "NOT_YET_RECRUITING",
+   "status_changed_at": null,
+   "status_label": "Not yet recruiting",
+   "study_type": "INTERVENTIONAL",
+   "summary": "This clinical trial is designed to evaluate the safety, tolerability and preliminary efficacy of a single injection of NouvSight001 (Human Photoreceptor Progenitor Cells Injection) in patients with retinitis pigmentosa",
+   "title": "A Phase I/III Study Evaluating NouvSight001 Injection for the Treatment of Patients With Retinitis Pigmentosa",
+   "url": "https://clinicaltrials.gov/study/NCT07969819",
    "us_states": [],
    "why_stopped": ""
   }
