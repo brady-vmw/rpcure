@@ -2375,9 +2375,258 @@
    "sort_date": "2026-12-03",
    "title": "Allele-selective meganuclease editing of P23H rhodopsin in adRP pigs induces rod function and restores morphology.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43131095/"
+  },
+  "43144738": {
+   "abstract": "This systematic review consolidates the available literature on retinal detachment (RD) in patients with retinitis pigmentosa (RP) to delineate baseline characteristics, syndromic association, types of retinal detachment and their reattachment rates. Following PRISMA guidelines and a protocol prospectively registered in PROSPERO (CRD420251176589), a comprehensive search was conducted across MEDLINE, EMBASE, PubMed, Scopus, Web of Science, and CENTRAL. The search identified 23 case reports and series involving 85 eyes. The analysis revealed that RD subtypes may vary by syndromic association or clinical phenotypes; exudative detachments were more frequent with Coats-like retinopathy, while rhegmatogenous and tractional detachments were more common in Usher syndrome and RP sine pigmento. Successful final anatomical reattachment was achieved in 91.1% of eyes, with rhegmatogenous RD demonstrating the highest success rate (97.4%) and tractional RD the lowest (50%). Despite high anatomical success, visual acuity improvement remained limited. These findings suggest that RD in RP may vary according to detachment subtype and clinical phenotypes including Coats-like retinopathy and RP sine pigmento, along with Usher syndrome. This observation, however, is based on a limited number of case reports and case series. Management must be tailored to optimize reattachment rates, and further prospective studies are warranted to refine surgical interventions for each clinical phenotype with its associated RD subtype.",
+   "added_date": "2026-12-06",
+   "authors": "Serhan HA, Bin Mahmoud A, ELshabrawi MN et al.",
+   "doi": "10.1016/j.survophthal.2026.12.001",
+   "epub_date": "2026 Dec 6",
+   "first_seen": "2026-12-11T17:18:06+00:00",
+   "genes": [],
+   "journal": "Survey of ophthalmology",
+   "kind": "Review",
+   "pmid": "43144738",
+   "pub_date": "2026 Dec 6",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "sort_date": "2026-12-06",
+   "title": "Retinal detachment in retinitis pigmentosa: A systematic review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43144738/"
+  },
+  "43155241": {
+   "abstract": "PURPOSE: Purpose Eyes shut homolog (EYS) is the gene most frequently associated with autosomal recessive retinitis pigmentosa (RP) in Portugal. This study describes the progression of RP associated with the EYS (NM_001142800.2):c.4120C>T(p.Arg1374*) variant by correlating functional and structural measures with patient-reported outcomes (PRO). METHODS: Study conducted at a Portuguese reference center for inherited retinal diseases. Patients with EYS-associated disease, with at least one c.4120C>T variant were identified using the IRD-PT registry (retina.com.pt). Other inclusion criteria were: at least 36 months of follow-up and baseline/last visit best-corrected visual acuity (BCVA), spectral-domain optical coherence tomography (SD-OCT), fundus autofluorescence phenotype and PRO (Michigan Retinal Degeneration Questionnaire (MRDQ); Michigan Vision-Related Anxiety Questionnaire (MVAQ)) data. Baseline and follow-up parameters were compared. RESULTS: Eleven patients (9 families; 72.7% men; mean age of 43.8 ± 11.29 years) were included. Among the 11 patients carrying the variant, 3 (27.3%) were homozygous and 8 (72.7%) compound heterozygous. Mean follow-up was 43.2 ± 1.2 months. In the better-seeing eye, BCVA deteriorated significantly (p = 0.007). There was a significant worsening in MRDQ (central vision, p = 0.006; photopic peripheral function, p = 0.033) and a significant increase in cone-related anxiety on the MVAQ (p = 0.008). Structural parameters, including EZ area, showed non-significant reduction (1.97 to 1.49 mm2; p = 0.130). Changes in rod/cone anxiety correlated moderately (r = 0.692; p = 0.018) and scotopic deterioration was strongly associated with mesopic peripheral limitation (r = 0.873; p < 0.001). CONCLUSION: Disease progression was characterized by functional decline and increased psychosocial burden without significant structural deterioration. Integrating PRO with clinical and structural measures supports the design of therapeutic trials and clinical monitoring.",
+   "added_date": "2026-12-08",
+   "authors": "Franca M, Pereira A, Carvalho AL et al.",
+   "doi": "10.1007/s00417-026-07647-w",
+   "epub_date": "2026 Dec 9",
+   "first_seen": "2026-12-11T17:18:06+00:00",
+   "genes": [
+    "EYS"
+   ],
+   "journal": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie",
+   "kind": "Research",
+   "pmid": "43155241",
+   "pub_date": "2026 Dec 9",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-09",
+   "title": "Natural history of retinitis pigmentosa associated with the c.4120C>T EYS variant.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43155241/"
+  },
+  "43161898": {
+   "abstract": "PURPOSE: Biallelic variants in retinol dehydrogenase 12 (RDH12) cause severe inherited retinal diseases (IRDs) with no available treatments. Given the potential risks of subretinal delivery in patients with macular atrophy, we evaluated intravitreal AAV-mediated RDH12 gene augmentation. METHODS: A Rdh12-knockout rat model and patient-derived iPSC retinal organoids (ROs) were established. Reductase activity was assessed by measuring all-trans retinol levels using LC-MS/MS, while accumulation of the toxic aldehyde 4-hydroxynonenal (4-HNE) was quantified by ELISA. Therapeutic AAV.IVT18-hRDH12 was delivered via intravitreal injection in rats and by transduction in ROs. Retinal structure and function were assessed following treatment in rat model. RESULTS: Rdh12 knockout rat retinas showed reduced all-trans retinol production and increased 4-HNE protein adduct levels. Patient-derived ROs developed cyst-like structural changes and showed altered rhodopsin distribution. AAV.IVT18-hRDH12 treatment restored RDH12 expression in both models. All-trans retinol levels increased approximately 11-fold in knockout rat retinas and by 83% in patient-derived ROs, while 4-HNE protein adduct levels decreased by approximately 65% in both models. Retinal structure and electroretinogram responses did not differ between AAV-treated and untreated knockout rats. CONCLUSIONS: This study provides preclinical proof-of-concept for intravitreal AAV.IVT18-mediated RDH12 gene augmentation. Treatment increased retinaldehyde reductase activity and reduced 4-HNE accumulation in both models, supporting further evaluation for RDH12-associated retinal degeneration.",
+   "added_date": "2026-12-10",
+   "authors": "Zhou Y, Li Y, Shi Y et al.",
+   "doi": "10.1186/s13287-026-05311-y",
+   "epub_date": "2026 Sep 18",
+   "first_seen": "2026-12-11T17:18:06+00:00",
+   "genes": [
+    "RDH12"
+   ],
+   "journal": "Stem cell research & therapy",
+   "kind": "Lab or animal study",
+   "pmid": "43161898",
+   "pub_date": "2026 Sep 18",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-09-18",
+   "title": "AAV.IVT18-mediated RDH12 gene therapy restores retinal metabolism in Rdh12 knockout rats and patient-derived iPSC-retinal organoids.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43161898/"
+  },
+  "43161977": {
+   "abstract": "OBJECTIVES: The aim of this manuscript is to provide an overview of retinopathy in patients with mevalonate kinase deficiency (MKD), and data on the effect of IL-1β antagonists on this complication. METHODS: Previously published cases were identified through a systematic literature review; clinical, genetic and ophthalmological data were collected from the primary publications. Data on the evolution on the effect of IL-1β antagonists on retinal involvement were collected through an international collaboration. RESULTS: We gathered data on 18 patients (2 of them were novel and the others published before) with MKD and retinopathy. Retinopathy usually first manifested as nyctalopia in childhood (at a median age of 8 years) but progressed to more severe visual impairment in most. We found that most, but not all, patients with retinopathy also had neurological involvement (14/18) and half had another ophthalmological manifestation. Specific MVK variants (Ala334Thr, His20Pro and Trp62Ter) appeared significantly enriched in the cohort with retinopathy, compared with the general MKD population from the Eurofever registry. Data on retinopathy evolution under IL-1β blockade therapy was available in 4/18: retinopathy occurred during IL-1β antagonist therapy in one patient, progressed under treatment in two and remained stable in one. CONCLUSION: We provide a detailed description of retinopathy, a rare yet severe complication of MKD. These data can inform the management of patients with MKD by selecting the patients requiring regular ophthalmological monitoring. Altogether, IL-1β antagonists do not seem effective on retinopathy. Further research is required to address this significant unmet need for MKD patients.",
+   "added_date": "2026-12-10",
+   "authors": "Bughin A, Balikova I, Caorsi R et al.",
+   "doi": "10.1093/rheumatology/keag692",
+   "epub_date": "2026 Dec 9",
+   "first_seen": "2026-12-11T17:18:06+00:00",
+   "genes": [],
+   "journal": "Rheumatology (Oxford, England)",
+   "kind": "Research",
+   "pmid": "43161977",
+   "pub_date": "2026 Dec 9",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-09",
+   "title": "Retinal involvement in MVK deficiency: genotype, phenotype and response to IL-1β antagonists.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43161977/"
+  },
+  "43162515": {
+   "abstract": "PURPOSE: To report a case of bilateral subretinal administration of voretigene neparvovec (VN) in a patient with biallelic RPE65 mutations, where distinct surgical techniques were associated with varying degrees of chorioretinal atrophy and visual outcomes. METHODS: A 14-year-old male with genetically confirmed RPE65-mediated Leber congenital amaurosis underwent bilateral subretinal VN injection 1 week apart. The right eye received standard VN delivery; the left eye underwent additional internal limiting membrane (ILM) peeling, peripheral bleb creation, and sub-Tenon triamcinolone. RESULTS: The right eye developed postoperative vitreous inflammation and extensive chorioretinal atrophy involving the macula, with visual acuity (VA) unchanged from baseline (hand motion) at 4 weeks; OCT showed foveal involvement. The left eye exhibited no inflammation, preserved macular anatomy, and improved from hand motion to 20/40 VA at 4 weeks. OCT confirmed distinct patterns of structural preservation versus atrophy between eyes at 4 weeks. Longer follow-up is not available. CONCLUSION: This case illustrates that different surgical approaches may be associated with variable anatomical and functional outcomes in the early postoperative period following subretinal VN administration. Although causal inference cannot be established from a single case report and follow-up was limited to 4 weeks, these observations support prospective investigation into the role of ILM peeling, bleb placement, and anti-inflammatory regimens in optimizing the safety of subretinal gene therapy.",
+   "added_date": "2026-12-10",
+   "authors": "Monteros Alvi N, Usuna MP, Bazterrechea P et al.",
+   "doi": "10.1016/j.ajoc.2026.102722",
+   "epub_date": "2026 Nov 27",
+   "first_seen": "2026-12-11T17:18:06+00:00",
+   "genes": [],
+   "journal": "American journal of ophthalmology case reports",
+   "kind": "Case report",
+   "pmid": "43162515",
+   "pub_date": "2026 Dec",
+   "pubtypes": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "sort_date": "2026-11-27",
+   "title": "Variable degrees of chorioretinal atrophy following subretinal voretigene neparvovec administration using different surgical techniques.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43162515/"
+  },
+  "43162554": {
+   "abstract": "PURPOSE: Central and cecocentral scotomas are two central visual field defects that can appear clinically similar. This study aims to provide eyecare providers with general knowledge about the two types of scotoma and a practical guide to clinical work-up. METHODS: This is a focused, mini-review article with six illustrative cases. Through six real-world cases and a literature search, we discussed the historical understanding of scotoma, the anatomico-clinical correlation of central visual field defects, and the clinical characteristics and diagnostic rationale for central and cecocentral scotomas. RESULTS: Central and cecocentral scotomas could arise from a variety of retinal, optic nerve, or retrochiasmal etiologies, as demonstrated by the case presentations that encompass optic atrophy and optic neuropathy from hereditary and inflammatory causes, retinopathy from medication toxicity, presumed infectious sequelae, and inherited retinal disease, as well as an intracranial process, with multimodal imaging performed to confirm the diagnoses. Accurate feature differentiation and lesion localization are crucial in establishing appropriate differential diagnoses and guiding further work-up. Careful evaluation of the spatial relationship of the defect to fixation and the blind spot, as well as intentional and targeted perimetric testing in conjunction with macular imaging, should be performed based on the specific clinical presentation of individual cases. CONCLUSION: Proper differentiation between central and cecocentral scotomas is the first step in establishing differential diagnoses and initiating appropriate work-up. This study may help improve understanding of scotoma and serve as a clinical guide to general ophthalmologists in managing patients presenting with such visual field defects.",
+   "added_date": "2026-12-10",
+   "authors": "Wu JH, Boned Fustel P, Diaconita V et al.",
+   "doi": "10.3389/fopht.2026.1979605",
+   "epub_date": "2026 Nov 25",
+   "first_seen": "2026-12-11T17:18:06+00:00",
+   "genes": [],
+   "journal": "Frontiers in ophthalmology",
+   "kind": "Research",
+   "pmid": "43162554",
+   "pub_date": "2026",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-11-25",
+   "title": "Central scotoma and cecocentral scotoma-a focused review with illustrative cases.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43162554/"
+  },
+  "43163328": {
+   "abstract": "Photoreceptor cilium actin regulator (PCARE)-associated retinopathy is a rare autosomal recessive inherited retinal disorder caused by pathogenic variants in the PCARE (formerly C2orf71) gene and encompasses a wide range of clinical phenotypes. Variability in disease severity and retinal findings, together with the complexity of genetic testing, can make diagnosis challenging. We report a 73-year-old Hispanic female patient referred for genetic evaluation of profound bilateral visual impairment, with a family history of blindness. The patient's best-corrected visual acuity was no light perception in the right eye (OD) and 20/400 in the left eye (OS), with red-green and blue-yellow color vision deficiencies. Fundus examination demonstrated mild retinal vascular attenuation without prominent peripheral pigmentary changes. Fundus autofluorescence of the OS revealed decreased central macular autofluorescence with surrounding alterations. Optical coherence tomography demonstrated decreased retinal thickness and volume with absence of the normal foveal pit in the OD. In contrast, retinal thickness and volume remained within normal limits in the OS. Central subfield thickness (CST) was 229 µm in the OD and 236 µm in the OS, with macular cube volumes of 8.6 mm³ and 9.3 mm³, respectively. Humphrey 24-2 visual field testing of the OS demonstrated profound diffuse visual field loss, with a visual field index of 0% and a reported mean deviation of -31.63 dB. However, the instrument indicated that the mean deviation threshold had been exceeded. Next-generation sequencing identified two heterozygous PCARE variants of uncertain significance, c.1453G>A (p.Glu485Lys) and c.739_740delinsAA (p.Val247Asn), with unknown phase. The marked discrepancy between visual dysfunction and retinal structural findings, together with inconclusive molecular results, presents a diagnostic challenge. This case highlights the importance of careful genotype-phenotype correlation and consideration of additional genetic evaluation in patients with suspected inherited retinal dystrophies.",
+   "added_date": "2026-12-10",
+   "authors": "Santiago-Narváez K, Murati Calderon RA, Izquierdo N",
+   "doi": "10.7759/cureus.119344",
+   "epub_date": "2026 Nov 9",
+   "first_seen": "2026-12-11T17:18:06+00:00",
+   "genes": [],
+   "journal": "Cureus",
+   "kind": "Case report",
+   "pmid": "43163328",
+   "pub_date": "2026 Nov",
+   "pubtypes": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "sort_date": "2026-11-09",
+   "title": "Profound Visual Impairment With Limited Retinal Structural Abnormalities: A Case of Suspected Photoreceptor Cilium Actin Regulator (PCARE)-Associated Retinopathy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43163328/"
+  },
+  "43164757": {
+   "abstract": "Inherited retinal degenerations (IRDs) are driven by diverse genetic defects, but neuroimmune remodeling can modify disease progression and treatment response. This review examines how microglia translate photoreceptor stress into protective or pathogenic responses and how these mechanisms may be therapeutically targeted. Experimental evidence implicates danger sensing, chemokine and cytokine signaling, complement, pathological phagocytosis, and recruitment of peripheral myeloid cells. Rodent and zebrafish models, human microglia-retinal organoid co-cultures, vascularized organoids, and patient biospecimens provide complementary but uneven evidence. Microglial effects vary with disease stage, lineage, and cellular state. Effective treatment is unlikely to result from indiscriminate microglial suppression. More promising strategies include blocking upstream danger signals, limiting pathological myeloid expansion, reprogramming disease-associated states, preserving beneficial clearance, and combining immune modulation with mutation-specific rescue to protect photoreceptor structure and function.",
+   "added_date": "2026-12-10",
+   "authors": "Wei X, Li W, Li Y et al.",
+   "doi": "10.1002/glia.70305",
+   "epub_date": "",
+   "first_seen": "2026-12-11T17:18:06+00:00",
+   "genes": [],
+   "journal": "Glia",
+   "kind": "Review",
+   "pmid": "43164757",
+   "pub_date": "2027 Feb",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "sort_date": "2027-02-01",
+   "title": "Microglia-Photoreceptor Crosstalk in Inherited Retinal Degeneration: How Does Neuroimmune Signaling Drive Degeneration and Inform Therapeutic Targeting?",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43164757/"
+  },
+  "43165555": {
+   "abstract": "Pathogenic variants in ABCA4 cause several inherited retinal diseases, most commonly Stargardt disease (STGD1), yet many ABCA4 missense variants remain variants of uncertain significance (VUS). Most lie in the large extracytoplasmic domains (ECDs; 41%), and VUS in the largest structurally uncharacterized region of ABCA4, in ECD1, are particularly difficult to interpret because structural information is limited and computational predictions disagree. Here, we combined in silico structural and pathogenicity analysis with functional assays in virus-like particles (VLPs) to characterize 13 missense VUS at six multiallelic sites in this region, measuring protein expression, membrane localization, and basal and N-retinylidene-phosphatidylethanolamine (NRPE)-stimulated ATPase activity. Nine variants impaired function through distinct mechanisms. The strongly destabilizing variants p.H193P and p.I214N abolished ATPase activity and were poorly targeted to the membrane. Three variants lost NRPE stimulation, consistent with impaired substrate interaction or structural destabilization, and four retained stimulation but had reduced activity. At every site, different substitutions at the same residue produced distinct functional outcomes, which in silico predictions did not consistently anticipate. These data provide PS3_Supporting functional evidence for nine VUS, identify ECD1 residues critical for stability and substrate-stimulated activity, and demonstrate an integrated approach for interpreting VUS in structurally uncharacterized regions of ABCA4.",
+   "added_date": "2026-12-10",
+   "authors": "Matarage Don NNJ, Biswas SB, Biswas-Fiss EE",
+   "doi": "10.1371/journal.pone.0353497",
+   "epub_date": "2026 Dec 10",
+   "first_seen": "2026-12-11T17:18:06+00:00",
+   "genes": [
+    "ABCA4"
+   ],
+   "journal": "PloS one",
+   "kind": "Research",
+   "pmid": "43165555",
+   "pub_date": "2026",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-10",
+   "title": "Pathogenic impact of ABCA4 missense variants in the structurally uncharacterized ECD1 region: Implications for Stargardt disease.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43165555/"
+  },
+  "43167654": {
+   "abstract": "BACKGROUND: Retinitis pigmentosa (RP) is commonly associated with refractive errors and visual impairment. Refractive phenotypes and axial length have been described in inherited retinal disease cohorts. However, data combining refractive error, acuity after correction and ocular biometry in RP from South Asia are scarce. METHODS: A hospital-based cross-sectional study was conducted among 111 participants with RP. Demographic data, refractive status, and ocular biometric parameters were assessed. Refractive errors were classified using spherical equivalent (SE), patients with emmetropic SE but astigmatism ≥ 0.75 D were classified separately and counted as having refractive error. Astigmatism was also analyzed in all participants. Distance-acuity-defined visual impairment (VI) was classified using ICD-11. categories based on distance visual acuity in the better eye, followed after best refractive correction. Descriptive statistics summarized study characteristics, while chi-square and correlation analyses assessed associations, and multivariable linear regression examined adjusted associations between explanatory variables and SE. Statistical significance was set at p < .05. Ethical approval and written informed consent were obtained. RESULTS: The mean age of patient was 34.6 ± 16.7 years (range 6-65 years), and 62.16% were male. Refractive error was present in 93.69% (95% CI: 88.3-97.3) of the 111 selected right eyes (one eye per participant). Myopia was present in 80.18%. (72.1-87.4), while astigmatism was present in 65.8% (55.9-74.8). At presentation, 90.99% (85.6-96.4) of patients had distance-acuity-defined visual impairment. The spherical equivalent was negatively correlated with axial length (Spearman's ρ = -0.857, p < .001) and axial length-to-corneal radius ratio (ρ = -0.776, p < .001). In multivariable analysis, AL was strongly associated with SE (B = - 2.330 D/mm; 95% CI, - 2.517 to - 2.142; β = -0.912; p < .001). CONCLUSION: Refractive errors, particularly myopia and astigmatism, were most frequent among participants with RP. Axial length showed largest association with SE. Comprehensive refractive correction may help optimize visual function in RP patients.",
+   "added_date": "2026-12-10",
+   "authors": "Kharbind S, Gupta M, Thapa HB et al.",
+   "doi": "10.1186/s12886-026-05620-z",
+   "epub_date": "2026 Dec 9",
+   "first_seen": "2026-12-11T17:18:06+00:00",
+   "genes": [],
+   "journal": "BMC ophthalmology",
+   "kind": "Research",
+   "pmid": "43167654",
+   "pub_date": "2026 Dec 9",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-09",
+   "title": "Refractive errors, visual impairment, and ocular biometric characteristics in patients with retinitis pigmentosa: a hospital-based cross-sectional study in Nepal.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43167654/"
   }
  },
  "runs": [
+  {
+   "id": "2026-12-11",
+   "run_at": "2026-12-11T17:18:06+00:00",
+   "summary": {
+    "ai_summary": "",
+    "baseline": false,
+    "counts": {
+     "active_trials": 131,
+     "countries_recruiting": 26,
+     "phase3_active": 15,
+     "recruiting": 56,
+     "total_trials": 349
+    },
+    "new_papers": [
+     "43164757",
+     "43165555",
+     "43167654",
+     "43161977",
+     "43155241",
+     "43144738",
+     "43162515",
+     "43162554",
+     "43163328",
+     "43161898"
+    ],
+    "new_results": [
+     "NCT05392751"
+    ],
+    "new_trials": [
+     "NCT07988071"
+    ],
+    "status_changes": [
+     {
+      "from": "ENROLLING_BY_INVITATION",
+      "nct_id": "NCT05158049",
+      "to": "UNKNOWN"
+     },
+     {
+      "from": "NOT_YET_RECRUITING",
+      "nct_id": "NCT06846151",
+      "to": "SUSPENDED"
+     }
+    ],
+    "updated": [
+     "NCT07943312",
+     "NCT01432847"
+    ]
+   }
+  },
   {
    "id": "2026-12-04",
    "run_at": "2026-12-04T17:18:14+00:00",
@@ -6939,7 +7188,7 @@
     "Age-Related Macular Degeneration",
     "AMD"
    ],
-   "last_update": "2026-11-10",
+   "last_update": "2026-12-10",
    "lead": "Cell Collection to Study Eye Diseases",
    "locations": [
     {
@@ -23985,7 +24234,7 @@
   },
   "NCT05158049": {
    "acronym": "",
-   "active": true,
+   "active": false,
    "approaches": [
     "Natural history / observational"
    ],
@@ -24028,16 +24277,16 @@
    "phase_label": "Observational",
    "phase_rank": -1,
    "phases": [],
-   "prev_status": null,
+   "prev_status": "ENROLLING_BY_INVITATION",
    "primary_completion": "2026-12-09",
    "results_seen_at": null,
    "sex": "ALL",
    "sponsor": "Center for Eye Research Australia",
    "sponsor_class": "OTHER",
    "start_date": "2021-12-09",
-   "status": "ENROLLING_BY_INVITATION",
-   "status_changed_at": null,
-   "status_label": "Enrolling by invitation",
+   "status": "UNKNOWN",
+   "status_changed_at": "2026-12-11T17:18:06+00:00",
+   "status_label": "Status unknown",
    "study_type": "OBSERVATIONAL",
    "summary": "This is a longitudinal observational study with participants who have been implanted with the suprachoroidal retinal prosthesis.",
    "title": "Longitudinal Study of a Bionic Eye",
@@ -25249,7 +25498,7 @@
    "first_seen": "2026-11-11T00:52:50+00:00",
    "gene_agnostic": false,
    "genes": [],
-   "has_results": false,
+   "has_results": true,
    "healthy_volunteers": false,
    "interventions": [
     {
@@ -25266,7 +25515,7 @@
     "inherited retinal disease",
     "IRD"
    ],
-   "last_update": "2024-10-15",
+   "last_update": "2026-12-10",
    "lead": "EA-2353",
    "locations": [
     {
@@ -25319,7 +25568,7 @@
    ],
    "prev_status": null,
    "primary_completion": "2024-04-24",
-   "results_seen_at": null,
+   "results_seen_at": "2026-12-11T17:18:06+00:00",
    "sex": "ALL",
    "sponsor": "Endogena Therapeutics, Inc",
    "sponsor_class": "INDUSTRY",
@@ -31084,18 +31333,20 @@
   },
   "NCT06846151": {
    "acronym": "",
-   "active": true,
+   "active": false,
    "approaches": [
     "Device"
    ],
-   "completion": "2026-01",
+   "completion": "2027-10",
    "conditions": [
     "AMD - Age-Related Macular Degeneration",
     "Retinitis Pigmentosa (RP)",
     "Diabetic Retinopathy",
     "Control Patients"
    ],
-   "countries": [],
+   "countries": [
+    "United Kingdom"
+   ],
    "eligibility_text": "Inclusion Criteria:\n\n1. Male or female participants 18 years of age or older who have full legal capacity to volunteer on the date the informed consent is signed.\n2. Participants who understand the study and patient information sheet and can follow the instructions.\n3. Participants who agree to participate in the study.\n4. Control group where no retinal abnormalities were detected as part of the standard basic ophthalmic examination.\n5. Participants with retinal disease in at least one eye including: Early dry age-related macular degeneration, late stage dry age-related macular degeneration specifically geographic atrophy, Wet age-related macular degeneration, Retinitis pigmentosa, Diabetic retinopathy and other macular atrophic diseases\n\nExclusion Criteria:\n\n1. Inability to understand written and verbal English sufficiently to comprehend the study and provide informed consent\n2. Ophthalmic disease other than condition under investigation.\n3. Participants unable to tolerate ophthalmic imaging.\n4. Cataract (unless deemed mild in the opinion of the investigator)\n5. Participants with significant ocular media not sufficiently clear to obtain acceptable OCT images.\n6. Diabetes (unless part of the diabetic eye disease group)\n7. Binocular visual acuity worse than 6/18\n8. Strabismus (squint)\n9. Age related macular degeneration groups: polypoidal choroidal vasculopathy\n10. Participants with photo sensitivity epilepsy, experience of seizures, or sensitivity to flickering light (based on self-report)\n11. Pregnant",
    "enrollment": 120,
    "first_posted": "2025-02-25",
@@ -31113,36 +31364,51 @@
    ],
    "is_treatment": true,
    "keywords": [],
-   "last_update": "2025-02-25",
+   "last_update": "2026-12-10",
    "lead": "retinal functional imaging",
-   "locations": [],
+   "locations": [
+    {
+     "city": "Glasgow",
+     "country": "United Kingdom",
+     "facility": "Gartnavel",
+     "state": "",
+     "status": ""
+    },
+    {
+     "city": "London",
+     "country": "United Kingdom",
+     "facility": "TRCL",
+     "state": "",
+     "status": ""
+    }
+   ],
    "max_age": "",
    "max_age_years": null,
    "min_age": "18 Years",
    "min_age_years": 18,
    "nct_id": "NCT06846151",
-   "official_title": "Clinical Investigation of Optos OCT in Patients with Retinal Pathologies",
+   "official_title": "Clinical Investigation of Optos OCT in Patients With Retinal Pathologies",
    "phase_label": "N/A",
    "phase_rank": -1,
    "phases": [
     "NA"
    ],
-   "prev_status": null,
-   "primary_completion": "2025-11",
+   "prev_status": "NOT_YET_RECRUITING",
+   "primary_completion": "2027-07",
    "results_seen_at": null,
    "sex": "ALL",
    "sponsor": "Optos, PLC",
    "sponsor_class": "INDUSTRY",
-   "start_date": "2025-05",
-   "status": "NOT_YET_RECRUITING",
-   "status_changed_at": null,
-   "status_label": "Not yet recruiting",
+   "start_date": "2025-08-07",
+   "status": "SUSPENDED",
+   "status_changed_at": "2026-12-11T17:18:06+00:00",
+   "status_label": "Suspended",
    "study_type": "INTERVENTIONAL",
    "summary": "Retinal investigation using OCT with control and diseased eyes",
    "title": "Retinal Investigation Using Optos OCT Device",
    "url": "https://clinicaltrials.gov/study/NCT06846151",
    "us_states": [],
-   "why_stopped": ""
+   "why_stopped": "Study is paused to perform analysis on data to date"
   },
   "NCT06852963": {
    "acronym": "DINGO",
@@ -35166,7 +35432,7 @@
    ],
    "is_treatment": true,
    "keywords": [],
-   "last_update": "2026-11-17",
+   "last_update": "2026-12-10",
    "lead": "GA001",
    "locations": [
     {
@@ -35553,6 +35819,96 @@
    "summary": "This clinical trial is designed to evaluate the safety, tolerability and preliminary efficacy of a single injection of NouvSight001 (Human Photoreceptor Progenitor Cells Injection) in patients with retinitis pigmentosa",
    "title": "A Phase I/III Study Evaluating NouvSight001 Injection for the Treatment of Patients With Retinitis Pigmentosa",
    "url": "https://clinicaltrials.gov/study/NCT07969819",
+   "us_states": [],
+   "why_stopped": ""
+  },
+  "NCT07988071": {
+   "acronym": "",
+   "active": true,
+   "approaches": [
+    "Device"
+   ],
+   "completion": "2028-12",
+   "conditions": [
+    "Low Vision, Both Eyes",
+    "Nystagmus",
+    "Macular Degeneration",
+    "Optic Neuropathy",
+    "Retinal Dystrophy",
+    "Retinitis Pigmentosa (RP)",
+    "Hemianopia"
+   ],
+   "countries": [
+    "Canada"
+   ],
+   "eligibility_text": "Inclusion Criteria:\n\n* Diagnosis of low vision according to the medical definition\n* Age 4-90 years\n* Low vision due to various ocular diagnoses\n* Presence of residual visual fields suitable for training\n* No media opacity\n* No previous biofeedback training\n* Able to cooperate with all study tests and training procedures\n* Stable ocular disease\n* Clinically stable\n* Able to speak and read English.\n\nExclusion Criteria:\n\n* Media opacity\n* Unstable ocular disease\n* Absence of residual vision suitable for biofeedback training\n* Inability or lack of cooperation with study testing or training procedures\n* Previous biofeedback training\n* Epilepsy\n* Recreational use or abuse of psychoactive drugs\n* Dementia\n* Unable to speak/read English\n* Three or more consecutive VRISE scores \\<25 points at inclusion, indicating potential susceptibility to VR-related symptoms/cybersickness",
+   "enrollment": 177,
+   "first_posted": "2026-12-11",
+   "first_seen": "2026-12-11T17:18:06+00:00",
+   "gene_agnostic": false,
+   "genes": [],
+   "has_results": false,
+   "healthy_volunteers": false,
+   "interventions": [
+    {
+     "description": "This is the first time biofeedback training is delivered at home.",
+     "name": "BT will be delivered on the Vive headset.",
+     "type": "DEVICE"
+    },
+    {
+     "description": "A movie will be delivered on the Vive headset for an equivalent time as the BT.",
+     "name": "Sham delivered on the headset",
+     "type": "DEVICE"
+    },
+    {
+     "description": "This is the standard of care. 20 minutes of BT are delivered on the microperimeter.",
+     "name": "Microperimetry BT",
+     "type": "DEVICE"
+    }
+   ],
+   "is_treatment": true,
+   "keywords": [
+    "biofeedback",
+    "low vision",
+    "microperimetry",
+    "virtual reality"
+   ],
+   "last_update": "2026-12-11",
+   "lead": "BT will be delivered on the Vive headset.",
+   "locations": [
+    {
+     "city": "Toronto",
+     "country": "Canada",
+     "facility": "Toronto Western Hospital",
+     "state": "Ontario",
+     "status": ""
+    }
+   ],
+   "max_age": "90 Years",
+   "max_age_years": 90,
+   "min_age": "4 Years",
+   "min_age_years": 4,
+   "nct_id": "NCT07988071",
+   "official_title": "Low Vision Rehabilitation Using Biofeedback Training Delivered by ImmersiveVirtual Reality",
+   "phase_label": "N/A",
+   "phase_rank": -1,
+   "phases": [
+    "NA"
+   ],
+   "prev_status": null,
+   "primary_completion": "2028-12",
+   "results_seen_at": null,
+   "sex": "ALL",
+   "sponsor": "University Health Network, Toronto",
+   "sponsor_class": "OTHER",
+   "start_date": "2026-12",
+   "status": "NOT_YET_RECRUITING",
+   "status_changed_at": null,
+   "status_label": "Not yet recruiting",
+   "study_type": "INTERVENTIONAL",
+   "summary": "Low vision is a permanent vision problem that cannot be fully corrected with regular glasses, contact lenses, medication, or surgery. People with low vision may have difficulty reading, recognizing faces, watching television, moving around safely, or performing everyday activities. Traditional low vision rehabilitation uses tools such as magnifiers, special glasses, electronic devices, and strategies that help people make better use of their remaining vision. However, these approaches cannot address all the difficulties experienced by people with low vision.\n\nBiofeedback training is a newer type of vision rehabilitation that aims to help people use their remaining vision more effectively. It is based on the brain's ability to adapt and learn, known as neuroplasticity. When the central or most useful part of vision is damaged, patients may need to learn to use another healthier area of their remaining vision. During biofeedback training, visual and sound signals guide the patient's eye toward a better area for seeing and help them keep their eyes more stable in that position. With repeated practice, the brain may learn to use this area more effectively during everyday visual tasks.\n\nBiofeedback training is currently performed at the Low Vision Rehabilitation Service at Toronto Western Hospital using a specialized instrument called a microperimeter. Previous research has shown that this type of training may improve visual abilities in people with different causes of low vision. However, patients need to travel to the hospital for several training sessions. This can be difficult for people with poor vision and for those who depend on family members or caregivers for transportation. Work, school, travel time, parking costs, and mobility difficulties may also prevent patients from completing treatment.\n\nThis study will investigate whether biofeedback training can instead be performed at home using a virtual reality (VR) headset. The goal is to determine whether home-based VR biofeedback is effective, safe, practical, and easier for patients to access.\n\nThe study will include 177 people with low vision between 4 and 90 years of age. Participants will be randomly assigned to one of three groups. The first group will receive active biofeedback training at home using a VR headset. The second group will initially use the same VR headset to watch videos without receiving active biofeedback training. This serves as the comparison, or sham, group. These participants will later have the opportunity to receive the active VR biofeedback training. The third group will receive the usual biofeedback treatment at Toronto Western Hospital using a microperimeter.\n\nParticipants receiving home-based VR biofeedback will complete 16 training sessions over approximately one month, for a total of 160 minutes of training. During each session, the participant will sit comfortably while wearing the VR headset. A visual target and sounds will help guide their eyes toward an area of their vision selected for training. The sound changes as the eyes move closer to the correct location, helping the participant learn where to look and how to keep their eyes more stable. Each 10-minute session will be divided into two five-minute periods with a break in between.\n\nThe main outcome of the study is fixation stability, which refers to a person's ability to keep their eyes steadily directed toward a target. The researchers will also measure distance and near vision, reading speed, contrast sensitivity, sensitivity of different areas of the retina, eye movements, and quality of life. Participants will be followed over time to determine whether any improvements continue after the training has finished.\n\nThe VR system can also record information about the home training sessions, including whether sessions were completed, their duration, and the participant's performance. This will allow the research team to study how practical home treatment is and how well participants are able to follow the training program.\n\nBiofeedback training is generally considered safe. Some people may experience tiredness, eye strain, or discomfort during training. VR headsets can also occasionally cause symptoms such as dizziness, nausea, fatigue, or disorientation, sometimes called cybersickness. To reduce this possibility, VR training is divided into short five-minute periods with a break between them. Participants will also be monitored for these symptoms, and training can be stopped if significant discomfort occurs.\n\nTo participate, patients must have stable low vision and enough remaining vision to perform the training. They must also be able to cooperate with the vision tests and training procedures. People with unstable eye disease, no remaining vision suitable for training, previous biofeedback training, epilepsy, dementia, or other conditions that could interfere with safe participation will not be included.\n\nAn important potential benefit of home-based treatment is",
+   "title": "Biofeedback Using Virtual Reality",
+   "url": "https://clinicaltrials.gov/study/NCT07988071",
    "us_states": [],
    "why_stopped": ""
   }
