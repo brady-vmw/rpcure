@@ -2,6 +2,24 @@
   "_about": "Verified news items, newest first. Each needs a date (YYYY-MM-DD), a plain-language summary, at least one source, and optionally the therapy id from therapies.json. Include setbacks as well as good news.",
   "items": [
     {
+      "date": "2026-12-07",
+      "therapy": "rtx-015",
+      "kind": "results",
+      "title": "Ray Therapeutics reports one-year results from early RTx-015 study",
+      "summary": "In the ENVISION study, nine adults with advanced RP received one of three doses of RTx-015 in one eye. Ray Therapeutics reports improved visual fields and low-light vision at all doses, lasting to 12 months, and says the treatment was well tolerated; it has not released the numbers, and the study had no untreated comparison group. A 60-person Phase 2/3 trial (PERCEPT) is now recruiting in the US.",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-7-ray-therapeutics-announces-positive-phase-12-results-for-rtx-015-in-retinitis-pigmentosa",
+      "source": "Ray Therapeutics press release (Business Wire), 7 December 2026"
+    },
+    {
+      "date": "2026-12-07",
+      "therapy": "ocu400",
+      "kind": "access",
+      "title": "Bahamas board authorizes expanded access to OCU400",
+      "summary": "Ocugen says the Bahamas' Longevity and Regenerative Therapies Board has given full approval for OCU400 to be supplied to eligible RP patients there through an expanded access program run by a local partner. OCU400 remains an experimental treatment; this is not a marketing approval, eligibility and cost were not stated, and Phase 3 results are expected in early 2027.",
+      "url": "https://finviz.com/news/430530/ocugen-receives-full-approval-under-the-bahamas-longevity-and-regenerative-therapies-act-to-supply-ocu400-for-treatment-of-retinitis-pigmentosa-patients",
+      "source": "Ocugen press release (GlobeNewswire), 7 December 2026"
+    },
+    {
       "date": "2026-12-02",
       "therapy": "bota-vec",
       "kind": "regulatory",

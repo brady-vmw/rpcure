@@ -54,9 +54,9 @@
         "NCT05203939",
         "NCT06574997"
       ],
-      "plain": "A one-time gene therapy injected under the retina. Instead of replacing your faulty gene, it adds a 'master regulator' gene (NR2E3) meant to rebalance the retina and keep it healthier, so it is being tested in RP caused by many different genes. The Phase 3 liMeliGhT trial finished enrolling 140 people, including children aged 3 and up, in March 2026. Ocugen expects the first results in the first quarter of 2027 and plans to apply for US approval after that. It is not approved.",
+      "plain": "A one-time gene therapy injected under the retina. Instead of replacing your faulty gene, it adds a 'master regulator' gene (NR2E3) meant to rebalance the retina and keep it healthier, so it is being tested in RP caused by many different genes. The Phase 3 liMeliGhT trial finished enrolling 140 people, including children aged 3 and up, in March 2026. Ocugen expects the first results in the first quarter of 2027 and plans to apply for US approval in the second quarter of 2027. In December 2026 a Bahamas regulatory board authorized Ocugen to supply OCU400 to eligible RP patients there through an expanded access program; this is access to an experimental treatment, not a marketing approval. It is not approved in the US or Europe.",
       "eligibility": "The Phase 3 trial is closed to new patients. It enrolled people aged 3 and older with RP from a wide range of genes, plus a separate group with RHO-related RP.",
-      "verified": "2026-11-13",
+      "verified": "2026-12-11",
       "sources": [
         {
           "title": "Ocugen: Phase 3 liMeliGhT enrollment complete (2 Mar 2026)",
@@ -69,6 +69,10 @@
         {
           "title": "Ocugen: third-quarter 2026 business update; topline data expected Q1 2027 (4 Nov 2026)",
           "url": "https://finviz.com/news/415235/ocugen-provides-business-update-with-third-quarter-2026-financial-results"
+        },
+        {
+          "title": "Ocugen: full approval in the Bahamas to supply OCU400 through expanded access; BLA planned 2Q 2027 (7 Dec 2026)",
+          "url": "https://finviz.com/news/430530/ocugen-receives-full-approval-under-the-bahamas-longevity-and-regenerative-therapies-act-to-supply-ocu400-for-treatment-of-retinitis-pigmentosa-patients"
         }
       ]
     },
@@ -202,9 +206,9 @@
         "NCT07901751",
         "NCT06460844"
       ],
-      "plain": "An optogenetic gene therapy given as one injection into the gel of the eye. It adds a light-sensitive protein to surviving retinal cells so they can respond to light after photoreceptors are lost, regardless of gene. The FDA gave it Regenerative Medicine Advanced Therapy (RMAT) status in April 2026, which means closer FDA guidance and a possible faster review. A Phase 2/3 trial is recruiting adults in the US, including at a Phoenix site. No efficacy results have been published yet.",
+      "plain": "An optogenetic gene therapy given as one injection into the gel of the eye. It adds a light-sensitive protein to surviving retinal cells so they can respond to light after photoreceptors are lost, regardless of gene. In the early ENVISION study, nine adults with advanced RP were treated in one eye at one of three doses; in December 2026 Ray Therapeutics reported improved visual fields and low-light vision at all doses, lasting to 12 months, and said it was well tolerated. The company has not released the detailed numbers, and the study had no untreated comparison group. The FDA gave it Regenerative Medicine Advanced Therapy (RMAT) status in April 2026, which means closer FDA guidance and a possible faster review. A 60-person Phase 2/3 trial (PERCEPT), comparing it with a sham injection, is recruiting adults with RP and severe vision loss in the US, including at a Phoenix site. It is not approved.",
       "eligibility": "Adults 18 and older with RP from any gene. Vision cut-offs are listed in the trial record. Earlier RTx-015 studies excluded anyone who had already received a gene therapy, retinal implant or eye cell therapy.",
-      "verified": "2026-11-11",
+      "verified": "2026-12-11",
       "sources": [
         {
           "title": "Healio: RTx-015 receives RMAT designation (7 Apr 2026)",
@@ -213,6 +217,14 @@
         {
           "title": "ClinicalTrials.gov record NCT07901751",
           "url": "https://clinicaltrials.gov/study/NCT07901751"
+        },
+        {
+          "title": "Ray Therapeutics: positive Phase 1/2 ENVISION results, PERCEPT initiated (7 Dec 2026)",
+          "url": "https://www.financialcontent.com/article/bizwire-2026-12-7-ray-therapeutics-announces-positive-phase-12-results-for-rtx-015-in-retinitis-pigmentosa"
+        },
+        {
+          "title": "Ophthalmology Times: RTx-015 shows sustained visual gains at 12 months (FLORetina-ICOOR, 7 Dec 2026)",
+          "url": "https://www.ophthalmologytimes.com/view/floretina-icoor-2026-rtx-015-optogenetic-therapy-shows-sustained-visual-gains-at-12-months-in-advanced-retinitis-pigmentosa"
         }
       ]
     },
