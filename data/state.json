@@ -2551,7 +2551,8 @@
    "pmid": "43165555",
    "pub_date": "2026",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
    ],
    "sort_date": "2026-12-10",
    "title": "Pathogenic impact of ABCA4 missense variants in the structurally uncharacterized ECD1 region: Implications for Stargardt disease.",
@@ -2578,6 +2579,26 @@
   }
  },
  "runs": [
+  {
+   "id": "2026-12-12",
+   "run_at": "2026-12-12T05:58:22+00:00",
+   "summary": {
+    "ai_summary": "",
+    "baseline": false,
+    "counts": {
+     "active_trials": 131,
+     "countries_recruiting": 26,
+     "phase3_active": 15,
+     "recruiting": 56,
+     "total_trials": 349
+    },
+    "new_papers": [],
+    "new_results": [],
+    "new_trials": [],
+    "status_changes": [],
+    "updated": []
+   }
+  },
   {
    "id": "2026-12-11",
    "run_at": "2026-12-11T17:18:06+00:00",
