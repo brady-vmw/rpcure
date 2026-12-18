@@ -2576,9 +2576,461 @@
    "sort_date": "2026-12-09",
    "title": "Refractive errors, visual impairment, and ocular biometric characteristics in patients with retinitis pigmentosa: a hospital-based cross-sectional study in Nepal.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43167654/"
+  },
+  "43175904": {
+   "abstract": "The specialty of veterinary ophthalmology has one dedicated journal, Veterinary Ophthalmology, and what is known about the field has largely been described from that journal. We mapped where ophthalmic research on dogs, cats and horses was published between 1996 and 2025. PubMed and Scopus were searched, and 54,794 records were screened on title and abstract by large language models applying written criteria, with accuracy checked against an independent author-classified sample. Of 6183 eligible articles, the 6128 indexed in Scopus were analysed. Annual output rose from 97 articles in 1996 to 303 in 2025, the last decade averaging twice the first. The articles appeared in 481 journals: Veterinary Ophthalmology published 1546 (25.2%), 221 journals published a single article each, and 69% of the growth over the period occurred outside the dedicated journal. Of the 103 most-cited articles, 78 appeared outside Veterinary Ophthalmology, in 37 journals. Dogs were studied in 56.0% of articles, horses in 19.6% and cats in 17.6%, and topics differed between species, led by equine recurrent uveitis, feline herpesvirus infection, and canine inherited retinal disease and glaucoma. Searching the dedicated journal alone reaches a minority of the evidence, so extending searches beyond that journal, and by species, may help.",
+   "added_date": "2026-12-12",
+   "authors": "Shim J",
+   "doi": "10.3390/ani16233867",
+   "epub_date": "2026 Dec 3",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [],
+   "journal": "Animals : an open access journal from MDPI",
+   "kind": "Research",
+   "pmid": "43175904",
+   "pub_date": "2026 Dec 3",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-03",
+   "title": "Ophthalmology Research on Dogs, Cats and Horses, 1996-2025: A Bibliometric Analysis of 6128 Articles.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43175904/"
+  },
+  "43176242": {
+   "abstract": "Inherited retinal diseases require delivery systems that can target specific cell populations despite anatomical barriers and progressive degeneration. Here, we describe a sequential workflow for the selection and validation of retinal gene-delivery platforms, combining rapid whole-mount screening with layer-resolved cryohistology. This workflow was used to evaluate lipid nanoparticles (LNPs) and various adeno-associated virus (AAV) vectors (AAV5, AAV6, AAV8, wild-type AAV9, and VP-modified AAV9) following intravitreal or subretinal administration in wild-type and Pde6b-knockout mice. We identified AAV8 as the most efficient capsid, while altering the VP1/VP2 stoichiometry in AAV9 capsids redistributed transgene expression across specific retinal layers in vivo, shifting it from limited outer-retinal transduction towards broader penetration of the inner nuclear and ganglion-cell layers. Comparison of viral and non-viral delivery systems showed that mRNA-LNPs mediated rapid, detectable GFP expression within 24 h, predominantly localised to the retinal pigment epithelium (RPE). In contrast, subretinal AAV8-GFP produced the broadest and most sustained signal in photoreceptors and the RPE at 28 days, supporting AAV as a suitable platform for sustained photoreceptor-directed expression. In Pde6b-knockout mice, advanced photoreceptor loss severely reduced outer-retinal AAV8 transduction, whereas RPE expression remained detectable, demonstrating that target-cell availability limits vector efficacy. Taken together, these findings demonstrate that the delivery platform, injection route, disease stage, and capsid protein stoichiometry critically determine retinal biodistribution. This workflow provides a strategy for refining cell-specific ocular gene therapy.",
+   "added_date": "2026-12-12",
+   "authors": "Brovin A, Klimko V, Panferov E et al.",
+   "doi": "10.3390/ijms272310804",
+   "epub_date": "2026 Nov 28",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [],
+   "journal": "International journal of molecular sciences",
+   "kind": "Lab or animal study",
+   "pmid": "43176242",
+   "pub_date": "2026 Nov 28",
+   "pubtypes": [
+    "Journal Article",
+    "Comparative Study"
+   ],
+   "sort_date": "2026-11-28",
+   "title": "Comparative Study of AAV and LNP Delivery Platforms for Retinal Gene Therapy in Pde6b-Deficient Mice.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43176242/"
+  },
+  "43176337": {
+   "abstract": "This study aimed to investigate the genetic landscape of inherited retinal dystrophies (IRDs) in the Pakistani population and to reclassify uncharacterized variants of uncertain significance (VUS). A retrospective chart review was conducted on 78 patients with IRD symptoms or a positive family history who presented at the Aga Khan University Hospital between 2020 and 2022. The Invitae® Next-Generation Sequencing Panel was utilized for genetic testing. Genetic results were evaluated for relevant genes, variants, and classifications. VUS cases underwent further assessment and reverse phenotyping for reclassification. Initially, the test yielded a definitive molecular diagnosis in 64.1% of the cohort (n = 50/78). Following reverse phenotyping, ACMG variant reclassification (n = 5), and clinical correlation (n = 3), the overall diagnostic yield reached 74.4% (n = 58/78). Mean age at diagnosis was 25.1 years (SD = 13.7); 52.1% had a family history of IRD, and 53.5% were born to consanguineous parents. The median age of symptom onset was 11 years. Causative variants were found in 36 genes, including ABCA4 (15.5%), USH2A (6.9%), RDH12 (5.2%), and AIPL1 (5.2%). Forty-nine participants had autosomal recessive IRDs, while 14 were carriers of additional isolated or syndromic IRDs. We report 36 IRD-associated genes and an overall diagnostic yield of 74.4% in the Pakistani population. High consanguinity rates in Pakistan drive the high prevalence of autosomal recessive IRDs. Multiple variants in unrelated families suggest high carrier frequencies and possible founder variants. Establishing this genetic landscape is a critical step towards providing sight-saving gene therapies for this underrepresented population.",
+   "added_date": "2026-12-12",
+   "authors": "Zakaria M, Akbar F, Fatima M et al.",
+   "doi": "10.3390/ijms272310899",
+   "epub_date": "2026 Dec 2",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [],
+   "journal": "International journal of molecular sciences",
+   "kind": "Research",
+   "pmid": "43176337",
+   "pub_date": "2026 Dec 2",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-02",
+   "title": "Disease-Causing Variants in Inherited Retinal Disease Genes in Pakistani Population: Experience from an Academic Medical Center.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43176337/"
+  },
+  "43176351": {
+   "abstract": "A molecular diagnosis in inherited retinal disease informs counseling, surveillance, and eligibility for genotype-directed treatment. Unresolved cases arise when an allele escapes detection, its relationship to the phenotype remains uncertain, or its consequence is inadequately represented by the available assay. This narrative review examines how clinical reanalysis, genome sequencing, long-read phasing, and retinal transcriptomics address these distinct problems. Diagnostic cohorts are compared according to their entry criteria, previous testing, and definitions of resolution. Studies of untranslated regions, cryptic splicing, structural rearrangements, and spliceosomal small nuclear RNA genes illustrate how pathogenic effects can extend beyond protein-coding sequence. Evidence from patient RNA, splice constructs, and retinal organoids is interpreted in relation to transcript choice, residual function, assay validation, and inheritance. ABCA4, USH2A, CEP290, and spliceosome-associated retinopathies illustrate how the resulting molecular defect determines the therapeutic objective. Clinical experience with sepofarsen, ultevursen, EDIT-101, and voretigene neparvovec further shows how study design, baseline retinal function, endpoint selection, and follow-up govern the interpretation of treatment effects. We propose an approach in which each additional test answers a defined diagnostic question, and each intervention is evaluated against an outcome appropriate to its mechanism and disease stage.",
+   "added_date": "2026-12-12",
+   "authors": "Capobianco M, Zeppieri M, Salvetat ML et al.",
+   "doi": "10.3390/ijms272310914",
+   "epub_date": "2026 Dec 2",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [],
+   "journal": "International journal of molecular sciences",
+   "kind": "Review",
+   "pmid": "43176351",
+   "pub_date": "2026 Dec 2",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "sort_date": "2026-12-02",
+   "title": "Closing the Diagnostic Gap in Inherited Retinal Diseases: Noncoding Variation, Functional Genomics, and Precision Therapy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43176351/"
+  },
+  "43182352": {
+   "abstract": "Familial exudative vitreoretinopathy (FEVR) is an inherited vitreoretinal disorder caused by abnormal peripheral retinal vascular development, whereas retinitis pigmentosa (RP) comprises a group of inherited retinal degenerations characterized by progressive photoreceptor loss. Although phenotypic overlap has been described among inherited retinal disorders, RP-like presentations associated with pathogenic TSPAN12 variants have rarely been reported. We report the case of a 52-year-old man with longstanding nyctalopia and high myopia who presented with findings strongly suggestive of RP. These findings included bilateral retinal vessel attenuation, optic disc pallor, sectoral perivascular bone-spicule pigmentation along the major retinal vascular arcades, and cystoid macular edema. Functional testing revealed asymmetric visual field loss-featuring dense temporal hemifield loss in the right eye and a ring-shaped scotoma with a preserved central island in the left eye-and severely reduced or non-measurable scotopic and photopic electroretinographic responses. Based on the clinical findings, an initial diagnosis of RP was made. However, genetic testing identified a heterozygous pathogenic deletion encompassing exons 3-8 of TSPAN12, a gene classically associated with autosomal dominant FEVR, prompting reinterpretation of the condition as a TSPAN12-associated retinal disease with an RP-like phenotype. To our knowledge, this specific deletion has not been previously reported, and no characteristic clinical or angiographic features of FEVR were identified within the imaged retina, distinguishing this case from prior reports of TSPAN12-associated disease. This case broadens the recognized phenotypic spectrum associated with pathogenic TSPAN12 variants and highlights the role of molecular genetic testing in characterizing inherited retinal disorders with overlapping clinical features.",
+   "added_date": "2026-12-14",
+   "authors": "Garcia M, Perez Zierenberg A, Ponce Cotto A et al.",
+   "doi": "10.7759/cureus.119605",
+   "epub_date": "2026 Nov 13",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [],
+   "journal": "Cureus",
+   "kind": "Case report",
+   "pmid": "43182352",
+   "pub_date": "2026 Nov",
+   "pubtypes": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "sort_date": "2026-11-13",
+   "title": "TSPAN12-Associated Retinal Disease Presenting With a Retinitis Pigmentosa-Like Phenotype: A Case Report.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43182352/"
+  },
+  "43182504": {
+   "abstract": "Unilateral retinitis pigmentosa represents a rare ophthalmologic diagnosis with poorly understood pathophysiological and genetic characteristics, in contrast to the more common bilateral form of retinitis pigmentosa (RP). In this report, we present a 43-year-old woman with an unremarkable past medical history who presented with a one-year history of progressive visual loss and night blindness. Her fundus and tomography examinations showed features of RP in the right eye and a normal left eye. The diagnosis was supported by the electroretinography findings.",
+   "added_date": "2026-12-14",
+   "authors": "Abbas M, Mohammad N",
+   "doi": "10.7759/cureus.119627",
+   "epub_date": "2026 Nov 13",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [],
+   "journal": "Cureus",
+   "kind": "Case report",
+   "pmid": "43182504",
+   "pub_date": "2026 Nov",
+   "pubtypes": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "sort_date": "2026-11-13",
+   "title": "Unilateral Pigmentary Retinopathy in a 43-Year-Old Woman: A Case Report.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43182504/"
+  },
+  "43184016": {
+   "abstract": "PURPOSE: To report an atypical retinitis pigmentosa phenotype in a patient with a homozygous BEST1 c.682G>A (p.Asp228Asn) variant and a concurrent heterozygous RP1L1 variant of uncertain significance. METHODS: Clinical evaluation with multimodal retinal imaging, full-field electroretinography, visual field testing, and inherited retinal disease genetic panel testing. RESULTS: A 38-year-old male with a history of high myopia presented with progressive nyctalopia, peripheral vision loss, and photophobia. Clinical imaging and full-field electroretinography (ERG) disclosed advanced rod-cone degeneration. Genetic testing revealed homozygous BEST1 c.682G>A (p.Asp228Asn) and a concurrent heterozygous RP1L1 c.5632G>T (p.Glu1878Ter) variant of uncertain significance. The absence of classic vitelliform macular lesions, coupled with diffuse retinal pigmentary degeneration and extinguished electroretinogram responses, supports a phenotype more consistent with retinitis pigmentosa (RP) rather than a typical bestrophinopathy presentation. CONCLUSION: This case further expands the recognized phenotypic spectrum of BEST1-associated disease by describing an RP phenotype in a patient with homozygous BEST1 c.682G>A (p.Asp228Asn), while emphasizing the importance of multimodal imaging, genetic testing, and cautious genotype-phenotype interpretation when additional variants, such as RP1L1, are identified.",
+   "added_date": "2026-12-14",
+   "authors": "Muthu PJ, Barrett S, Yannuzzi N",
+   "doi": "10.1097/ICB.0000000000002037",
+   "epub_date": "2026 Dec 14",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [
+    "BEST1"
+   ],
+   "journal": "Retinal cases & brief reports",
+   "kind": "Case report",
+   "pmid": "43184016",
+   "pub_date": "2026 Dec 14",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-14",
+   "title": "Retinitis Pigmentosa Phenotype in the Setting of a Homozygous BEST1 Variant: A Case Report.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43184016/"
+  },
+  "43187787": {
+   "abstract": "PURPOSE: To determine whether patients with progressive inherited retinal diseases (IRDs) have increased risks of sleep disorders compared with propensity score-matched controls. METHODS: A retrospective propensity score-matched cohort study using the TriNetX US Collaborative Network. We identified patients with retinitis pigmentosa (RP), non-RP progressive IRDs, or any progressive IRD who underwent sleep testing between 2016 and 2025 and matched them 1:1 with controls without IRDs. We matched patients on demographic characteristics, socioeconomic factors, comorbidities, medication use, and healthcare utilization. We used Kaplan-Meier analyses and Cox proportional hazards models to evaluate sleep disorders and sleep-related medication use over 5 years. RESULTS: The analysis included 802 RP-control pairs, 1,216 non-RP progressive IRD-control pairs, and 2,018 all progressive IRD-control pairs. Progressive IRDs were associated with increased risks of CRSDs (hazard ratio [HR], 2.56; 95% confidence interval [CI], 1.57-4.17; p < 0.001), insomnia (HR, 1.22; 95% CI, 1.08-1.37; p = 0.001), hypersomnia (HR, 1.21; 95% CI, 1.03-1.43; p = 0.023), and melatonin or melatonin receptor agonist prescriptions (HR, 1.30; 95% CI, 1.12-1.51; p < 0.001). The composite sleep disorder outcome was not significantly different between groups. RP and non-RP analyses showed similar CRSD enrichment. CONCLUSION: Progressive IRDs were associated with a selective increase in CRSDs and related treatment despite no increase in overall sleep disorder risk. These findings support an association between progressive retinal disease and circadian dysfunction and highlight the potential value of assessing circadian symptoms in affected patients.",
+   "added_date": "2026-12-14",
+   "authors": "Syed A, Muayad J, Chauhan MZ et al.",
+   "doi": "10.1007/s00417-026-07655-w",
+   "epub_date": "2026 Dec 15",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [],
+   "journal": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie",
+   "kind": "Research",
+   "pmid": "43187787",
+   "pub_date": "2026 Dec 15",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-15",
+   "title": "Sleep disorders in patients with progressive inherited retinal diseases.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43187787/"
+  },
+  "43188847": {
+   "abstract": "To treat patients with autosomal dominant retinitis pigmentosa (adRP) caused by diverse mutations in the Rhodopsin (RHO) gene, a recombinant adeno-associated viral vector (scAAV2/5-RHO820-shRNA820, a.k.a. OPGx-RHO) has been developed. The vector construct includes a short hairpin RNA (shRNA820) to specifically knockdown the expression of endogenous RHO, and a resistant version of human RHO (RHO820) packaged in a AAV2/5 capsid. This study evaluated the toxicity and efficacy of OPGx-RHO delivered by subretinal injection in dogs heterozygous for a naturally occurring dominant mutation in RHO. Twelve RHOT4R/+ mutant dogs divided into four groups of three received in their right eye a subretinal injection of 0.15 mL of OPGx-RHO at one of three concentrations (1.0 × 1011 vector genome [vg]/mL; 3.16 × 1011 vg/mL; 1.0 × 1012 vg/mL) resulting respectively in a low-(1.5 × 1010 vg), mid-(4.7 × 1010 vg) and high-(1.5 × 1011 vg) dose, or vehicle-control. The left eye was not injected. Dogs were maintained under dim red-light conditions from birth and until study completion to prevent any undesired light-induced degeneration. All eyes received a short light-exposure protocol that induces acute retinal degeneration at 11 weeks post injection to assess protection. Subretinal injections were well tolerated and were not associated with systemic toxicity. Both the low and mid doses were well-tolerated, with minimal subclinical perivascular retinal inflammation observed in 2 dogs treated with the mid dose. The high dose resulted in clinical or subclinical retinal inflammation in two dogs and was confirmed histologically. Electroretinography demonstrated trends toward rod- and cone-mediated functional rescue at all dose levels, although not statistically different from vehicle-treated controls. In-vivo imaging and histological analyses showed preservation of outer nuclear layer thickness and inner/outer segment structure in the mid- and high-dose groups. These findings support further clinical development of OPGx-RHO and define the no-observed-adverse-effect level as the mid dose of 4.74 × 1010 vg/eye.",
+   "added_date": "2026-12-15",
+   "authors": "Dufour VL, Sorenson H, Assenmacher CA et al.",
+   "doi": "10.1177/10430342261513651",
+   "epub_date": "2026 Dec 14",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [
+    "RHO"
+   ],
+   "journal": "Human gene therapy",
+   "kind": "Lab or animal study",
+   "pmid": "43188847",
+   "pub_date": "2026 Dec 14",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-14",
+   "title": "Toxicity and Efficacy of Subretinal Injection of an Adeno-Associated Viral Vector that Combines Rhodopsin Knockdown and Replacement in a Canine Model of RHO-Associated Autosomal Dominant Retinitis Pigmentosa.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43188847/"
+  },
+  "43188877": {
+   "abstract": "Inherited retinal diseases (IRDs) are a genetically heterogeneous group of disorders caused by mutations in more than 340 genes, limiting the applicability of gene-targeted therapies and creating the need for broader treatment strategies. Photoreceptor dysfunction is a hallmark of IRDs and often results in disrupted retinal metabolic homeostasis, as photoreceptors have exceptionally high metabolic demands and provide metabolic resources to surrounding retinal cells. Consequently, enhancing retinal metabolism has emerged as a promising gene-agnostic strategy for treating IRDs. We previously developed a modified arrestin1 (ArrGG) that relieves arrestin1-mediated inhibition of the glycolytic enzyme enolase1, thereby increasing glycolytic output and slowing retinal degeneration in the RhoP23H/+ mouse model. Here, we investigated the therapeutic potential of ArrGG as a gene-agnostic approach targeting endogenous metabolic enzyme activity across genetically distinct models of IRD. Using two complementary photoreceptor-enriched transcriptomic analyses, we found no widespread, reproducible transcriptional changes following ArrGG treatment. These findings support our hypothesis that ArrGG modulates photoreceptor metabolism without inducing substantial transcriptional remodeling. The therapeutic efficacy of ArrGG was evaluated in three IRD mouse models representing rapid rod degeneration (rd10), cone degeneration (GC1KO), and retinal pigment epithelium-associated retinal degeneration (rd6). ArrGG treatment was associated with preserved retinal function and slowed structural degeneration across all three models. Together, these findings support the potential of modulating endogenous metabolic enzyme activity to preserve photoreceptors across genetically distinct IRD models. This work suggests that ArrGG could be a promising gene-agnostic metabolic therapy for slowing retinal degeneration and preserving visual function in IRDs.",
+   "added_date": "2026-12-15",
+   "authors": "Peng R, Ates-Hicks K, Min SH et al.",
+   "doi": "10.1177/10430342261514592",
+   "epub_date": "2026 Dec 14",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [],
+   "journal": "Human gene therapy",
+   "kind": "Lab or animal study",
+   "pmid": "43188877",
+   "pub_date": "2026 Dec 14",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-14",
+   "title": "A Modified Arrestin1 Slows Retinal Degeneration Across Genetically Distinct Mouse Models of Inherited Retinal Disease.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43188877/"
+  },
+  "43189442": {
+   "abstract": "BACKGROUND: Inherited retinal diseases (IRDs) can impose sustained practical and psychological demands on families. We assessed caregiver burden and its associations with illness uncertainty, self-regulatory fatigue, and perceived posttraumatic growth among primary informal caregivers of children with IRDs. METHODS: In a cross-sectional outpatient survey in Beijing, China, primary informal caregivers completed four Chinese-language questionnaires. Internal consistency and factor structure were evaluated. Pearson correlations and hierarchical linear regressions were estimated with 95% confidence intervals (CIs). Post hoc sensitivity analyses considered clinical characteristics, and an exploratory indirect statistical association was estimated using 5,000 participant-level bootstrap resamples. RESULTS: The analysis included 263 caregivers, who had a mean age of 40.11 ± 7.21 years, and mean burden was 27.62 ± 14.43. Burden correlated with uncertainty (r = 0.280; 95% CI, 0.165-0.388) and fatigue (r = 0.319; 95% CI, 0.207-0.424). The final model explained 18.2% of burden variance (adjusted R2 = 0.153). Adjusted coefficients were B = 0.162 (95% CI, 0.076-0.248; β = 0.216) for uncertainty and B = 0.290 (95% CI, 0.156-0.424; β = 0.253) for fatigue. Both associations persisted after clinical adjustment. The exploratory indirect statistical association was 0.055 (95% bootstrap CI, 0.024-0.094). Perceived growth was not independently associated with burden. Total-score internal consistency was high, while domain-level convergent and discriminant evidence was limited. CONCLUSIONS: Illness uncertainty and self-regulatory fatigue were associated with greater caregiver burden across the specified analyses. These findings support assessing information needs and difficulties sustaining everyday care. They do not establish causal mediation or the effectiveness of any support intervention. Longitudinal evaluation and further validation of the administered questionnaires are needed.",
+   "added_date": "2026-12-15",
+   "authors": "Wang Y, Zhang W, Ma L et al.",
+   "doi": "10.3389/fped.2026.2007633",
+   "epub_date": "2026 Nov 30",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [],
+   "journal": "Frontiers in pediatrics",
+   "kind": "Research",
+   "pmid": "43189442",
+   "pub_date": "2026",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-11-30",
+   "title": "Caregiver burden, illness uncertainty, self-regulatory fatigue, and perceived posttraumatic growth in pediatric inherited retinal disease: a cross-sectional study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43189442/"
+  },
+  "43196740": {
+   "abstract": "Choroidal dystrophies represent a diverse spectrum of inherited retinal disorders. marked by gradual degenerative changes of the choroid, retinal pigment epithelium, and photoreceptors. This second part of our comprehensive review focuses on distinct choroidal dystrophies beyond central areolar choroidal dystrophy, including choroideremia, gyrate atrophy, posterior polar annular choroidal dystrophy, peripapillary choroidal dystrophy, and diffuse choroidal dystrophy. Through a systematic review of the literature, we explore the clinical presentation, genetic basis, diagnostic modalities, and management strategies of these rare entities. Choroideremia, an X-linked condition arising from CHM mutations, manifests as progressive night blindness and peripheral visual field constriction, whereas female carriers typically exhibit subtle, radially oriented autofluorescence changes. Gyrate atrophy is an autosomal recessive disease associated with OAT gene mutations, characterized clinically by hyperornithinemia and scalloped areas of chorioretinal atrophy, with systemic features such as muscle weakness and cognitive impairment. Posterior polar annular and peripapillary dystrophies exhibit unique patterns of localized chorioretinal degeneration, whereas diffuse choroidal dystrophy shows widespread atrophy predominantly involving the posterior pole. Recent advances in multimodal imaging alongside next-generation genetic testing have refined disease characterization and diagnosis. Despite overlapping phenotypes, each dystrophy demonstrates distinct clinical patterns, inheritance modes, and progression rates, emphasizing the need for individualized diagnosis and management. Understanding these diseases' genetic and phenotypic diversity is crucial for proper counseling, monitoring progression of the disease, and guiding future therapeutic interventions. Continued research into genotype-phenotype correlations and emerging therapies holds promise for improving patient outcomes.",
+   "added_date": "2026-12-16",
+   "authors": "Banerjee M, Robson AG, Padhy SK",
+   "doi": "10.4103/IJO.IJO_2254_25",
+   "epub_date": "2026 Dec 16",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [],
+   "journal": "Indian journal of ophthalmology",
+   "kind": "Research",
+   "pmid": "43196740",
+   "pub_date": "2026 Dec 16",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-16",
+   "title": "Choroidal dystrophies: A comprehensive review - Part II.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43196740/"
+  },
+  "43198602": {
+   "abstract": "Whole-exome sequencing identified a heterozygous variant ARL2 (c.44G>T, p.Arg15Leu) in this Chinese family. Notably, not all variant carriers in the family exhibited the associated ocular phenotypes. Retrospective analysis of our local historical WES dataset identified a relatively high population carrier frequency of the ARL2:c.44G>T variant. Collectively, these findings suggested that the variant ARL2:c.44G>T may not be strongly implicated in the pathogenesis of MRCS.",
+   "added_date": "2026-12-16",
+   "authors": "Liu Y, Wang Y, Xu Y et al.",
+   "doi": "10.1111/cge.70291",
+   "epub_date": "2026 Dec 16",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [],
+   "journal": "Clinical genetics",
+   "kind": "Research",
+   "pmid": "43198602",
+   "pub_date": "2026 Dec 16",
+   "pubtypes": [
+    "Letter"
+   ],
+   "sort_date": "2026-12-16",
+   "title": "Comment on \"Whole-Exome Sequencing Identified ARL2 as a Novel Candidate Gene for MRCS (Microcornea, Rod-Cone Dystrophy, Cataract, and Posterior Staphyloma) Syndrome\".",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198602/"
+  },
+  "43201794": {
+   "abstract": "PURPOSE: To evaluate the relationship between macular optical coherence tomography angiography (OCTA)-derived vascular metrics and visual function across the disease spectrum of cone-rod dystrophy (CRD) and macular dystrophy (MD) and to compare these associations with conventional structural and electrophysiological measures. METHODS: This cross-sectional study included genetically confirmed CRD and MD patients and healthy controls. Central visual function was assessed using best corrected visual acuity (BCVA) as a continuous measure. One eye per participant (the worse-seeing eye) was included to avoid inter-eye correlation. Macular OCTA vessel density at the level of whole-retinal thickness, superficial capillary plexus (SCP), and deep capillary plexus (DCP), as well as branch point density, were quantified. Structural OCT parameters including central subfield thickness (CST) and macular volume, as well as full-field electroretinography (ffERG) 30-Hz flicker amplitude ratio, were also analyzed. Associations between imaging parameters and BCVA were assessed using Spearman's correlation analysis. Primary analyses were performed in the combined cohort, with disease-only sensitivity analyses performed to assess the influence of between-group separation. The Benjamini-Hochberg false discovery rate (FDR) correction was applied to the six imaging correlations in the combined cohort. RESULTS: In the combined cohort, reduced macular OCTA vessel density was significantly associated with worse visual acuity, with a strong correlation observed at the whole-retina level (r = -0.81, p < 0.001). Similar but weaker associations were observed in SCP (r = -0.70, p = 0.014) and DCP (r = -0.67, p = 0.010). Branch point density also demonstrated a strong correlation with BCVA (r = -0.79, p = 0.001). All four OCTA associations remained significant after FDR correction. Structural OCT parameters also showed significant associations with visual acuity. Macular volume correlated strongly with BCVA (r = -0.86, p < 0.001), whereas CST was also associated with BCVA (r = -0.72, p = 0.005). Both associations remained significant after FDR correction. In disease-only sensitivity analyses, OCTA associations were attenuated; whole-retina vessel density (r = -0.53, p = 0.122) and branch point density (r = -0.45, p = 0.196) retained moderate correlations with BCVA but did not reach statistical significance. In contrast, the normalized ffERG 30-Hz flicker amplitude ratio was not significantly associated with BCVA (r = 0.061, p = 0.888). CONCLUSIONS: CRD and MD eyes demonstrate reduced macular OCTA vascular metrics compared with healthy controls. OCTA-derived vascular metrics were strongly associated with visual acuity in the combined cohort, although these associations were attenuated in disease-only analyses. Whole-retina vessel density and branch point density may provide complementary quantitative information alongside conventional structural OCT, but larger longitudinal studies are required to establish their value as markers of disease severity or for monitoring in these patients.",
+   "added_date": "2026-12-17",
+   "authors": "Zhang P, Chan HH, Dey S et al.",
+   "doi": "10.1155/joph/3588844",
+   "epub_date": "2026 Dec 16",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [],
+   "journal": "Journal of ophthalmology",
+   "kind": "Research",
+   "pmid": "43201794",
+   "pub_date": "2026",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-16",
+   "title": "Association Between Macular OCTA-Derived Vascular Metrics and Central Visual Function in Cone-Rod and Macular Dystrophy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43201794/"
+  },
+  "43203454": {
+   "abstract": "IMPORTANCE: Leber congenital amaurosis type 1 (LCA1), caused by biallelic sequence variations in GUCY2D, is a blinding inherited retinal disease with infantile onset and no approved treatments, making long-term evidence of gene therapy safety and durability essential. OBJECTIVE: To report 3-year safety and functional outcomes from a phase 1/2 trial of ATSN-101, a subretinal gene therapy for LCA1. DESIGN, SETTING, AND PARTICIPANTS: This phase 1/2, open-label, unilateral dose-escalation study was conducted at 2 US academic medical centers and enrolled participants with genetically confirmed biallelic GUCY2D sequence variations. Patients received a single subretinal injection of ATSN-101 between November 11, 2019, and May 26, 2022, and 3-year safety and functional data are reported through a cutoff date of August 6, 2025. INTERVENTIONS: Single unilateral subretinal injection of ATSN-101 at low (1.0 × 1010 vector genomes [vg]/eye), middle (3.0 × 1010 vg/eye), or high (1.0 × 1011 vg/eye) dose. MAIN OUTCOMES AND MEASURES: The primary outcome was incidence of treatment-emergent adverse events (TEAEs). Secondary outcomes were change from baseline in full-field stimulus test (FST) sensitivity and best-corrected visual acuity (BCVA). Exploratory outcome encompassed 9 measures, including Multi-Luminance Mobility Test (MLMT) performance in 6 participants. RESULTS: Of 15 enrolled participants, 10 (67%) were female, and the median (IQR) age was 21 (18-32) years. From year 1 to year 3, 12 TEAEs were observed, with no serious TEAEs reported. In high-dose recipients, mean change from baseline in dark-adapted FST (white stimulus) in treated eyes was 20.3 decibels [dB] (95% CI, 6.6-34.0) at year 1 and 19.0 dB (95% CI, 5.3-32.6) at year 3 vs 1.1 dB (95% CI, -3.7 to 5.9) and 1.8 dB (95% CI, -0.5 to 4.1) in untreated eyes. The difference between treated and untreated eyes was 19.2 dB (95% CI, 4.0-35.7; P = .02) at year 1 and 17.2 dB (95% CI, 3.2-31.1; P = .02) at year 3. At year 3, 5 of 6 high-dose participants who completed MLMT achieved the maximum score in the treated eye. Cumulative BCVA change did not appear to differ between treated and untreated eyes (treated eyes: 164.6 [233.7] letter-days; untreated eyes: 18.6 [44.5] letter-days; difference, 146.1 letter-days; 95% CI, -41.1 to 333.2; P = .11). CONCLUSIONS AND RELEVANCE: In this post hoc analysis of a phase 1/2 nonrandomized clinical trial, no additional safety concerns were identified between 1 and 3 years after a single subretinal injection of ATSN-101 for LCA1 among 15 participants. No worsening in FST or BCVA was noted during this longer follow-up, suggesting persistent safety and functional improvements that support advancement to a phase 3 clinical trial. TRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT03920007.",
+   "added_date": "2026-12-17",
+   "authors": "Aleman TS, Cideciyan AV, Yang P et al.",
+   "doi": "10.1001/jamaophthalmol.2026.5778",
+   "epub_date": "2026 Dec 17",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [],
+   "journal": "JAMA ophthalmology",
+   "kind": "Research",
+   "pmid": "43203454",
+   "pub_date": "2026 Dec 17",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-17",
+   "title": "Safety and Outcomes 3 Years After Subretinal Gene Therapy for Leber Congenital Amaurosis Type 1: Post Hoc Analysis of a Nonrandomized Clinical Trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43203454/"
+  },
+  "43205627": {
+   "abstract": "Leber congenital amaurosis type 2 (LCA2) is an autosomal recessive retinal dystrophy caused by mutations in the RPE65 gene. Despite considerable phenotypic rescue, it is well established that there is a progressive photoreceptor degeneration in patients who received AAV-based RPE65 gene replacement therapy. In this study, we utilized a combination gene therapy approach with an anti-apoptotic myeloid cell leukemia-1 (MCL-1) factor along with RPE65 and assessed its long-term therapeutic efficacy. Subretinal administration of engineered AAV2 vectors carrying codon-optimized RPE65 in combination with codon-optimized MCL-1 sustained vision rescue up to 34 weeks in RPE65rd12 mice. Immunohistochemical and western blot analyses of apoptotic markers indicated reduced photoreceptor degeneration in combination-treated group as compared to RPE65 gene therapy alone as evidenced by downregulation of Bax expression [ by∼1.4-fold] and decreased the Bax/Bcl-2 ratio [by ∼ 2-fold], a key indicator of apoptosis suppression. These findings were further corroborated by TUNEL staining. In conclusion, combined delivery of RPE65 and MCL-1 helps in preservation of photoreceptor health and thus phenotypic rescue in the murine model of LCA2.",
+   "added_date": "2026-12-17",
+   "authors": "Chandna R, Dey A, Kumar G N et al.",
+   "doi": "10.1016/j.exer.2026.111370",
+   "epub_date": "2026 Dec 17",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [
+    "RPE65"
+   ],
+   "journal": "Experimental eye research",
+   "kind": "Research",
+   "pmid": "43205627",
+   "pub_date": "2026 Dec 17",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-17",
+   "title": "MCL-1 gene augmentation preserves photoreceptors and improves therapeutic outcomes in RPE65-based LCA2 gene therapy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205627/"
+  },
+  "43206906": {
+   "abstract": "BACKGROUND: Primary cilia are specialized sensory and signaling organelles present in most vertebrate cell types. Intraciliary trafficking, particularly intraflagellar transport and the passage of ciliary cargoes through the transition zone barrier, has been extensively reviewed. Less well understood are the mechanisms that select nascent membrane cargoes for ciliary targeting, retrieve activated cargoes from the ciliary membrane for recycling or degradation, and remodel ciliary membranes during assembly and disassembly. These processes involve endosome-regulated vesicular trafficking. Main body Here, we review how endosome-mediated trafficking contributes to ciliary cargo delivery and sorting, periciliary endocytosis, and membrane remodeling during ciliogenesis and ciliary resorption. We further highlight the photoreceptor outer segment, a highly specialized sensory cilium whose extraordinary membrane expansion, continuous renewal, and polarized protein composition impose unique demands on selective ciliary trafficking. Disruption of these trafficking processes in photoreceptors contributes to retinal degenerative disorders, including retinitis pigmentosa, a prominent manifestation of many ciliopathies. We also discuss the role of endosomal sorting in ciliary delivery of the polycystin complex in polycystic kidney disease and briefly review evidence that endosome-cilium trafficking may contribute to other disorders. CONCLUSION: Together, these studies support an endosome-cilium axis in which endosomal compartments may function not only as trafficking intermediates but also as regulatory hubs that help establish and maintain ciliary composition, membrane dynamics, and functional homeostasis. Defining how ciliary cargoes are selected and delivered through endosome-associated pathways, and how these processes are altered in disease, will be important for advancing our understanding of ciliary biology and cilia-associated disorders.",
+   "added_date": "2026-12-17",
+   "authors": "Otsu W, Saito M, Sung CH",
+   "doi": "10.1186/s12929-026-01306-2",
+   "epub_date": "2026 Dec 17",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [],
+   "journal": "Journal of biomedical science",
+   "kind": "Review",
+   "pmid": "43206906",
+   "pub_date": "2026 Dec 17",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "sort_date": "2026-12-17",
+   "title": "The cilia-endosome axis in health and disease.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43206906/"
+  },
+  "43210165": {
+   "abstract": "",
+   "added_date": "2026-12-18",
+   "authors": "Reith M, Mazzola P, Lin S et al.",
+   "doi": "10.1167/iovs.67.14.22",
+   "epub_date": "",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [],
+   "journal": "Investigative ophthalmology & visual science",
+   "kind": "Research",
+   "pmid": "43210165",
+   "pub_date": "2026 Dec 9",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-09",
+   "title": "Multicenter Study of Retinal Dystrophies Caused by Variants in RNU4ATAC.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210165/"
+  },
+  "43210220": {
+   "abstract": "",
+   "added_date": "2026-12-18",
+   "authors": "Lam BL, Batabyal S, Ho AC et al.",
+   "doi": "10.1167/tvst.15.12.11",
+   "epub_date": "",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [],
+   "journal": "Translational vision science & technology",
+   "kind": "Research",
+   "pmid": "43210220",
+   "pub_date": "2026 Dec 9",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-09",
+   "title": "Natural History of Retinitis Pigmentosa: Visual Acuity and Retinal Thickness.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210220/"
+  },
+  "43210240": {
+   "abstract": "",
+   "added_date": "2026-12-18",
+   "authors": "Swaroop A",
+   "doi": "10.1167/iovs.67.14.7",
+   "epub_date": "",
+   "first_seen": "2026-12-18T17:18:22+00:00",
+   "genes": [],
+   "journal": "Investigative ophthalmology & visual science",
+   "kind": "Research",
+   "pmid": "43210240",
+   "pub_date": "2026 Dec 4",
+   "pubtypes": [
+    "Lecture"
+   ],
+   "sort_date": "2026-12-04",
+   "title": "Genes, Networks, and Karma in Retinal Development and Disease: The 2024 Friedenwald Award Lecture.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210240/"
   }
  },
  "runs": [
+  {
+   "id": "2026-12-18",
+   "run_at": "2026-12-18T17:18:22+00:00",
+   "summary": {
+    "ai_summary": "",
+    "baseline": false,
+    "counts": {
+     "active_trials": 129,
+     "countries_recruiting": 26,
+     "phase3_active": 15,
+     "recruiting": 56,
+     "total_trials": 349
+    },
+    "new_papers": [
+     "43206906",
+     "43205627",
+     "43203454",
+     "43201794",
+     "43198602",
+     "43196740",
+     "43187787",
+     "43188877",
+     "43188847",
+     "43184016",
+     "43210220",
+     "43210165",
+     "43210240",
+     "43175904",
+     "43176351",
+     "43176337",
+     "43189442",
+     "43176242",
+     "43182504",
+     "43182352"
+    ],
+    "new_results": [],
+    "new_trials": [],
+    "status_changes": [
+     {
+      "from": "ACTIVE_NOT_RECRUITING",
+      "nct_id": "NCT03963154",
+      "to": "UNKNOWN"
+     },
+     {
+      "from": "ACTIVE_NOT_RECRUITING",
+      "nct_id": "NCT04805658",
+      "to": "ENROLLING_BY_INVITATION"
+     },
+     {
+      "from": "ACTIVE_NOT_RECRUITING",
+      "nct_id": "NCT04611503",
+      "to": "COMPLETED"
+     }
+    ],
+    "updated": [
+     "NCT07408232",
+     "NCT07681778",
+     "NCT07943312"
+    ]
+   }
+  },
   {
    "id": "2026-12-12",
    "run_at": "2026-12-12T05:58:22+00:00",
@@ -17812,7 +18264,7 @@
   },
   "NCT03963154": {
    "acronym": "",
-   "active": true,
+   "active": false,
    "approaches": [
     "Cell therapy"
    ],
@@ -17863,16 +18315,16 @@
     "PHASE1",
     "PHASE2"
    ],
-   "prev_status": null,
+   "prev_status": "ACTIVE_NOT_RECRUITING",
    "primary_completion": "2023-06-22",
    "results_seen_at": null,
    "sex": "ALL",
    "sponsor": "Centre d'Etude des Cellules Souches",
    "sponsor_class": "OTHER",
    "start_date": "2019-08-19",
-   "status": "ACTIVE_NOT_RECRUITING",
-   "status_changed_at": null,
-   "status_label": "Underway, not enrolling",
+   "status": "UNKNOWN",
+   "status_changed_at": "2026-12-18T17:18:22+00:00",
+   "status_label": "Status unknown",
    "study_type": "INTERVENTIONAL",
    "summary": "Phase I/II open-label, safety, tolerability and preliminary efficacy study of implantation into one eye of hESC-derived RPE (Human Embryonic Stem Cell Derived Retinal Pigment Epithelium (RPE)) in patients with retinitis pigmentosa due to monogenic mutation.\n\nStudy non randomized single group assignment consisting in 2 sequential cohorts of patients:\n\n* First cohort of 2 patients with very advanced loss of visual acuity (legally blind)\n* Second cohort of 10 patients with less advanced loss of visual acuity:",
    "title": "Interventional Study of Implantation of hESC-derived RPE in Patients With RP Due to Monogenic Mutation",
@@ -21120,11 +21572,11 @@
   },
   "NCT04611503": {
    "acronym": "Pigment",
-   "active": true,
+   "active": false,
    "approaches": [
     "Gene therapy"
    ],
-   "completion": "2027-07",
+   "completion": "2026-12-15",
    "conditions": [
     "Retinitis Pigmentosa"
    ],
@@ -21150,7 +21602,7 @@
    ],
    "is_treatment": true,
    "keywords": [],
-   "last_update": "2024-04-18",
+   "last_update": "2026-12-18",
    "lead": "subretinal injection of rAAV.hPDE6A",
    "locations": [
     {
@@ -21173,16 +21625,16 @@
     "PHASE1",
     "PHASE2"
    ],
-   "prev_status": null,
-   "primary_completion": "2027-07",
+   "prev_status": "ACTIVE_NOT_RECRUITING",
+   "primary_completion": "2026-12-15",
    "results_seen_at": null,
    "sex": "ALL",
    "sponsor": "STZ eyetrial",
    "sponsor_class": "OTHER",
    "start_date": "2019-09-24",
-   "status": "ACTIVE_NOT_RECRUITING",
-   "status_changed_at": null,
-   "status_label": "Underway, not enrolling",
+   "status": "COMPLETED",
+   "status_changed_at": "2026-12-18T17:18:22+00:00",
+   "status_label": "Completed",
    "study_type": "INTERVENTIONAL",
    "summary": "The PDE6A gene encodes a subunit of the rod phosphodiesterase. The loss of this enzyme function leads to a chronically elevated cGMP level which causes an increased calcium inflow into the cell and thereby the hyperactivation of cell death pathways. The goal of the PIGMENT study is to develop, produce and investigate a recombinant adeno-associated viral (AAV) gene transfer vector for the curative therapy of PDE6A-linked retinitis pigmentosa in patients, in order to counteract their disease progression and to stop further impairment of visual function. The vector is given with a single subretinal injection.",
    "title": "PDE6A Gene Therapy for Retinitis Pigmentosa",
@@ -22532,7 +22984,9 @@
     "Retinitis Pigmentosa"
    ],
    "countries": [
-    "Norway"
+    "Italy",
+    "Norway",
+    "Sweden"
    ],
    "eligibility_text": "Inclusion Criteria:\n\n* Clinical diagnosis of retinitis pigmentosa caused by a disease-causing mutation involving the PRPF31 gene\n* Or disease-causing mutation involving the PRPF31 gene without the clinical diagnosis of retinitis pigmentosa\n\nExclusion Criteria:\n\n* Under 18 years\n* Other types of retinitis pigmentosa",
    "enrollment": 30,
@@ -22557,13 +23011,27 @@
     "RP",
     "PRPF31"
    ],
-   "last_update": "2025-03-21",
+   "last_update": "2026-12-16",
    "lead": "Clinical examinations",
    "locations": [
+    {
+     "city": "Milan",
+     "country": "Italy",
+     "facility": "ASST Santi Paolo e Carlo, Milan, Italy",
+     "state": "",
+     "status": ""
+    },
     {
      "city": "Oslo",
      "country": "Norway",
      "facility": "Department of Ophthalmology, Oslo University Hospital",
+     "state": "",
+     "status": ""
+    },
+    {
+     "city": "Lund",
+     "country": "Sweden",
+     "facility": "Lund University Hospital",
      "state": "",
      "status": ""
     }
@@ -22577,16 +23045,16 @@
    "phase_label": "Observational",
    "phase_rank": -1,
    "phases": [],
-   "prev_status": null,
+   "prev_status": "ACTIVE_NOT_RECRUITING",
    "primary_completion": "2028-04-01",
    "results_seen_at": null,
    "sex": "ALL",
    "sponsor": "Oslo University Hospital",
    "sponsor_class": "OTHER",
    "start_date": "2021-02-01",
-   "status": "ACTIVE_NOT_RECRUITING",
-   "status_changed_at": null,
-   "status_label": "Underway, not enrolling",
+   "status": "ENROLLING_BY_INVITATION",
+   "status_changed_at": "2026-12-18T17:18:22+00:00",
+   "status_label": "Enrolling by invitation",
    "study_type": "OBSERVATIONAL",
    "summary": "Observational study of patients with retinitis pigmentosa type 11",
    "title": "Natural History Study of Retinitis Pigmentosa Type 11",
@@ -34096,9 +34564,16 @@
     "RP",
     "Eye Diseases"
    ],
-   "last_update": "2026-09-24",
+   "last_update": "2026-12-17",
    "lead": "Phase 1b/2: Cohort 1 - OCT-980 Tablet",
    "locations": [
+    {
+     "city": "Boston",
+     "country": "United States",
+     "facility": "Massachusetts Eye and Ear",
+     "state": "Massachusetts",
+     "status": "RECRUITING"
+    },
     {
      "city": "Portland",
      "country": "United States",
@@ -34141,6 +34616,7 @@
    "title": "A Phase 1/2 Study in Healthy Volunteers and Participants With Autosomal Dominant Retinitis Pigmentosa (RHO-adRP)",
    "url": "https://clinicaltrials.gov/study/NCT07408232",
    "us_states": [
+    "Massachusetts",
     "Oregon",
     "Texas"
    ],
@@ -34492,7 +34968,7 @@
     "Leber Congenital Amaurosis",
     "OPGx-RDH12"
    ],
-   "last_update": "2026-12-02",
+   "last_update": "2026-12-18",
    "lead": "OPGx-RDH12",
    "locations": [
     {
@@ -34505,7 +34981,7 @@
     {
      "city": "Philadelphia",
      "country": "United States",
-     "facility": "Perelman School of Medicine, University of Pennsylvania",
+     "facility": "University of Pennsylvania",
      "state": "Pennsylvania",
      "status": "NOT_YET_RECRUITING"
     },
@@ -34514,7 +34990,7 @@
      "country": "United States",
      "facility": "Retina Foundation of the Southwest",
      "state": "Texas",
-     "status": "NOT_YET_RECRUITING"
+     "status": "RECRUITING"
     },
     {
      "city": "Houston",
@@ -35453,7 +35929,7 @@
    ],
    "is_treatment": true,
    "keywords": [],
-   "last_update": "2026-12-10",
+   "last_update": "2026-12-14",
    "lead": "GA001",
    "locations": [
     {
