@@ -2,6 +2,33 @@
   "_about": "Verified news items, newest first. Each needs a date (YYYY-MM-DD), a plain-language summary, at least one source, and optionally the therapy id from therapies.json. Include setbacks as well as good news.",
   "items": [
     {
+      "date": "2026-12-17",
+      "therapy": null,
+      "kind": "trial milestone",
+      "title": "First person treated in Opus Genetics' Phase 3 trial of OPGx-LCA5",
+      "summary": "Opus Genetics says the first participant has received OPGx-LCA5, a one-time gene therapy for Leber congenital amaurosis caused by the LCA5 gene (not RP), in a Phase 3 trial planned for 8 people. Each person is compared with their own six months of untreated measurements, and first results are expected by the end of 2027.",
+      "url": "https://www.ophthalmologytimes.com/view/first-participant-dosed-in-phase-3-trial-of-opgx-lca5-gene-therapy-for-lca5-associated-inherited-retinal-disease",
+      "source": "Ophthalmology Times, 18 December 2026 (based on Opus Genetics release of 17 December 2026)"
+    },
+    {
+      "date": "2026-12-15",
+      "therapy": "mco-010",
+      "kind": "regulatory",
+      "title": "Nanoscope opens a Japan branch while MOGENRY is under priority review there",
+      "summary": "Nanoscope has received a license that would let it hold a Japanese approval for MOGENRY (MCO-010) directly, and says it will prepare a launch with its partner Nippon Shinyaku. This is not an approval: MOGENRY remains under priority review in Japan, and no decision date has been announced.",
+      "url": "https://eyewire.news/news/nanoscope-opens-tokyo-branch-secures-japanese-marketing-authorization-holder-license",
+      "source": "Eyewire News, 15 December 2026"
+    },
+    {
+      "date": "2026-12-10",
+      "therapy": null,
+      "kind": "research",
+      "title": "Large US registry study: thinner central retina linked to faster loss of sharp vision in RP",
+      "summary": "Researchers analyzed records of about 74,700 people with RP in the American Academy of Ophthalmology's IRIS Registry. On average, eye-chart vision fell by about 1.6 letters a year, and eyes with the thinnest central retina on scans lost vision roughly two to three times faster than eyes with the thickest; the study was announced by Nanoscope Therapeutics and did not report patients' genes.",
+      "url": "https://www.ophthalmologytimes.com/view/thinner-retina-predicts-faster-vision-loss-in-retinitis-pigmentosa",
+      "source": "Ophthalmology Times, 15 December 2026; study in Translational Vision Science & Technology"
+    },
+    {
       "date": "2026-12-07",
       "therapy": "rtx-015",
       "kind": "results",

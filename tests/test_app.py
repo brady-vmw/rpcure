@@ -66,6 +66,9 @@ assert trials1[5]["approaches"] == ["Cell therapy"]
 assert trials1[7]["approaches"] == ["RNA / antisense"]
 assert [p["kind"] for p in norm_p] == ["Human trial results", "Lab or animal study", "Review", "Preprint (not yet peer-reviewed)"], [p["kind"] for p in norm_p]
 assert not fetcher.is_relevant_paper(dict(norm_p[3], abstract="mentions retinitis pigmentosa once"))
+assert fetcher.paper_kind(["Letter"], 'Comment on "A novel candidate gene for rod-cone dystrophy"', "Clin Genet") == "News or commentary"
+assert fetcher.paper_kind(["Journal Article"], "Choroidal dystrophies: A comprehensive review - Part II.", "Indian J Ophthalmol") == "Review"
+assert fetcher.paper_kind(["Journal Article"], "Natural history of RP: review of visual acuity", "TVST") == "Research"
 assert not fetcher.is_relevant_trial(fetcher.normalize_trial(raw[6]))  # melanoma RP2
 assert norm_p[0]["title"].startswith("Long-term outcomes of RPGR")
 

@@ -380,7 +380,7 @@ def paper_kind(pubtypes, title, journal):
     t = title.lower()
     if "preprint" in pt or re.search(r"rxiv", journal or "", re.I):
         return "Preprint (not yet peer-reviewed)"
-    if pt & {"news", "newspaper article", "editorial", "comment", "interview"}:
+    if pt & {"news", "newspaper article", "editorial", "comment", "interview", "letter"}:
         return "News or commentary"
     if pt & {"clinical trial", "randomized controlled trial", "clinical trial, phase i",
              "clinical trial, phase ii", "clinical trial, phase iii", "controlled clinical trial"}:
@@ -389,6 +389,8 @@ def paper_kind(pubtypes, title, journal):
         return "Review"
     if "case reports" in pt or re.search(r"case (report|series)", t):
         return "Case report"
+    if re.search(r"\b(a|comprehensive|narrative|systematic|scoping) review\b", t):
+        return "Review"
     if re.search(r"\bmice\b|\bmouse\b|\brat\b|\brats\b|zebrafish|\bdog\b|canine|porcine|\bpig\b|organoid|"
                  r"in vitro|cell line|murine|drosophila|\byeast\b", t):
         return "Lab or animal study"

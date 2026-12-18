@@ -14,9 +14,9 @@
         "NCT04945772",
         "NCT06162585"
       ],
-      "plain": "A one-time injection into the eye, given in a doctor's office, that gives surviving inner retinal cells a light-sensing protein so they can respond to light after rods and cones are gone. It does not depend on which gene caused your RP. In the 27-person RESTORE trial of people with severe vision loss, treated eyes gained vision on the eye chart at one year, which met the trial's main goal. Follow-up data presented in October 2026 showed those gains were maintained through about four years, with no serious side effects reported. The FDA accepted Nanoscope's application on 9 September 2026 and is expected to decide in the first half of 2027. It is also under review in Japan. It is not approved yet.",
+      "plain": "A one-time injection into the eye, given in a doctor's office, that gives surviving inner retinal cells a light-sensing protein so they can respond to light after rods and cones are gone. It does not depend on which gene caused your RP. In the 27-person RESTORE trial of people with severe vision loss, treated eyes gained vision on the eye chart at one year, which met the trial's main goal. Follow-up data presented in October 2026 showed those gains were maintained through about four years, with no serious side effects reported. The FDA accepted Nanoscope's application on 9 September 2026 and is expected to decide in the first half of 2027. It is also under priority review in Japan, where Nippon Shinyaku would sell it if approved; no Japanese decision date has been announced. It is not approved yet.",
       "eligibility": "No trial is enrolling now. RESTORE (completed) enrolled adults with advanced RP and severe vision loss, regardless of gene.",
-      "verified": "2026-12-04",
+      "verified": "2026-12-18",
       "sources": [
         {
           "title": "Healio: FDA accepts application for Nanoscope's Mogenry (9 Sep 2026)",
@@ -37,6 +37,14 @@
         {
           "title": "Nanoscope: MOGENRY under review by the FDA and Japan's PMDA (3 Dec 2026)",
           "url": "https://nanostherapeutics.com/2026/12/03/nanoscope-to-present-four-year-retinitis-pigmentosa-data-and-geographic-atrophy-program-at-floretina-2026-in-florence-italy/"
+        },
+        {
+          "title": "Eyewire News: Nanoscope opens Tokyo branch; MOGENRY under priority review in Japan, launch to be coordinated with Nippon Shinyaku (15 Dec 2026)",
+          "url": "https://eyewire.news/news/nanoscope-opens-tokyo-branch-secures-japanese-marketing-authorization-holder-license"
+        },
+        {
+          "title": "Nanoscope: FDA decision anticipated in the first half of 2027 (Business Wire, 17 Dec 2026)",
+          "url": "https://finance.yahoo.com/healthcare/articles/nanoscope-therapeutics-present-45th-annual-120400024.html"
         }
       ]
     },
