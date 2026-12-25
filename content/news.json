@@ -2,6 +2,24 @@
   "_about": "Verified news items, newest first. Each needs a date (YYYY-MM-DD), a plain-language summary, at least one source, and optionally the therapy id from therapies.json. Include setbacks as well as good news.",
   "items": [
     {
+      "date": "2026-12-22",
+      "therapy": null,
+      "kind": "research",
+      "title": "Foundation Fighting Blindness and Sepul Bio team up on trial outreach through the patient registry",
+      "summary": "Sepul Bio, whose late-stage trials include ultevursen for USH2A-related RP and a Phase 3 trial for CEP290-related LCA10, will use the Foundation's My Retina Tracker registry to tell people about its trials. The Foundation handles all contact with registrants, and Sepul Bio does not receive their personal details.",
+      "url": "https://www.fightingblindness.org/news/foundation-and-sepul-bio-partner-through-patient-registry-to-advance-ird-treatments-5095",
+      "source": "Foundation Fighting Blindness, 22 December 2026"
+    },
+    {
+      "date": "2026-12-17",
+      "therapy": null,
+      "kind": "results",
+      "title": "Early AAVB-081 gene therapy results in Usher syndrome type 1B",
+      "summary": "AAVantgarde Bio reported that in its first trial of AAVB-081, a gene therapy for RP caused by the MYO7A gene (Usher type 1B), 7 of 12 people given the low or medium dose gained at least 5 letters on the eye chart in the treated eye, with gains lasting up to 2 years and no serious side effects. These are meeting and company figures, not yet peer reviewed, from a small study with no comparison group.",
+      "url": "https://www.ophthalmologytimes.com/view/aavb-081-gene-therapy-acuity-gains-usher-syndrome-type-1b",
+      "source": "Ophthalmology Times, 17 December 2026 (presented at FLORetina-ICOOR 2026)"
+    },
+    {
       "date": "2026-12-17",
       "therapy": null,
       "kind": "trial milestone",
