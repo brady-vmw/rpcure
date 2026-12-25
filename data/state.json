@@ -2871,9 +2871,9 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43203454/"
   },
   "43205627": {
-   "abstract": "Leber congenital amaurosis type 2 (LCA2) is an autosomal recessive retinal dystrophy caused by mutations in the RPE65 gene. Despite considerable phenotypic rescue, it is well established that there is a progressive photoreceptor degeneration in patients who received AAV-based RPE65 gene replacement therapy. In this study, we utilized a combination gene therapy approach with an anti-apoptotic myeloid cell leukemia-1 (MCL-1) factor along with RPE65 and assessed its long-term therapeutic efficacy. Subretinal administration of engineered AAV2 vectors carrying codon-optimized RPE65 in combination with codon-optimized MCL-1 sustained vision rescue up to 34 weeks in RPE65rd12 mice. Immunohistochemical and western blot analyses of apoptotic markers indicated reduced photoreceptor degeneration in combination-treated group as compared to RPE65 gene therapy alone as evidenced by downregulation of Bax expression [ by∼1.4-fold] and decreased the Bax/Bcl-2 ratio [by ∼ 2-fold], a key indicator of apoptosis suppression. These findings were further corroborated by TUNEL staining. In conclusion, combined delivery of RPE65 and MCL-1 helps in preservation of photoreceptor health and thus phenotypic rescue in the murine model of LCA2.",
+   "abstract": "Leber congenital amaurosis type 2 (LCA2) is an autosomal recessive retinal dystrophy caused by mutations in the RPE65 gene. Despite considerable phenotypic rescue, it is well established that there is a progressive photoreceptor degeneration in patients who received AAV-based RPE65 gene replacement therapy. In this study, we utilized a combination gene therapy approach with an anti-apoptotic myeloid cell leukemia-1 (MCL-1) factor along with RPE65 and assessed its long-term therapeutic efficacy. Subretinal administration of engineered AAV2 vectors carrying codon-optimized RPE65 in combination with codon-optimized MCL-1 sustained vision rescue up to 34-weeks in Rpe65rd12 mice. Immunohistochemical and western blot analyses of apoptotic markers indicated reduced photoreceptor degeneration in combination-treated group as compared to RPE65 gene therapy alone as evidenced by decreased the Bax/Bcl-2 ratio [by ∼ 2-fold], a key indicator of apoptosis suppression. These findings were further corroborated by TUNEL staining. In conclusion, combined delivery of RPE65 and MCL-1 helps in preservation of photoreceptor health and thus phenotypic rescue in the murine model of LCA2.",
    "added_date": "2026-12-17",
-   "authors": "Chandna R, Dey A, Kumar G N et al.",
+   "authors": "Chandna R, Dey A, Narendra Kumar G et al.",
    "doi": "10.1016/j.exer.2026.111370",
    "epub_date": "2026 Dec 17",
    "first_seen": "2026-12-18T17:18:22+00:00",
@@ -2912,7 +2912,7 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43206906/"
   },
   "43210165": {
-   "abstract": "",
+   "abstract": "PURPOSE: This study aimed to explore the genotype–phenotype correlations of biallelic RNU4ATAC variants in patients presenting with inherited retinal disease with a particular focus on the role of ophthalmological findings and genetic diagnosis in recognizing syndromic disease. METHODS: A multicenter, retrospective study was conducted with 15 individuals harboring biallelic RNU4ATAC variants. In all but three cases, genetic testing was initiated following ophthalmological evaluation at an inherited retinal disease center. Ophthalmological data were collected, including best-corrected visual acuity, optical coherence tomography, fundus autofluorescence photography, ERG, and follow-up data. A general medical history was also reviewed to assess the presence of syndromic features. RESULTS: Biallelic pathogenic RNU4ATAC variants were genetically confirmed in all included individuals. The ophthalmological diagnosis was rod–cone dystrophy in all cases, confirmed by ERG. Optical coherence tomography showed perifoveal atrophy of the outer retina to varying degrees and macular edema in approximately one-half of the cases. Fundus autofluorescence showed a speckled autofluorescence pattern from the mid to the far periphery. A broad spectrum of systemic symptoms under the clinical diagnoses of Roifman or Lowry–Wood syndromes, or RNU4ATAC-opathy were reported. CONCLUSIONS: All reported cases showed a progressive rod–cone dystrophy, which was limited to sectoral involvement in two cases. In all but three cases, genetic testing was initiated based on the ophthalmological presentation, and the genetic diagnosis in conjunction with the retinal phenotype was instrumental in establishing the subsequent syndromic diagnosis. Further genotype–phenotype association studies are necessary for a better understanding of the RNU4ATAC-associated disease spectrum.",
    "added_date": "2026-12-18",
    "authors": "Reith M, Mazzola P, Lin S et al.",
    "doi": "10.1167/iovs.67.14.22",
@@ -2931,7 +2931,7 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43210165/"
   },
   "43210220": {
-   "abstract": "",
+   "abstract": "PURPOSE: Retinitis pigmentosa (RP) is a hereditary retinal disorder characterized by progressive and irreversible photoreceptor degeneration leading to vision loss. This study examined the natural history of RP, specifically focusing on retinal central subfield thickness (CST) and visual acuity (VA). Understanding the natural progression of RP is important for establishing appropriate end points and interpreting treatment effects. METHODS: A retrospective, longitudinal analysis of VA and retinal thickness of the RP subjects in the Qdata RP dataset of the AAO IRIS Registry, as accessed on January 31, 2025, by Verana Health. Our search returned 74,703 RP patients with VA information and 11,141 patients with CST data over a 12-year period. The selection of patients was based on diagnostic criteria requiring either SNOMED-CT codes indicating RP, International Classification of Diseases codes for pigmentary retinal dystrophy, or clinical notes confirming an RP diagnosis. RESULTS: In the RP population at large, the VA declined at a rate of 0.033 logarithm of the minimum angle of resolution (logMAR) per year. Eyes with the thinnest CST (<195 µm) had the poorest baseline VA (0.786 logMAR) and the fastest subsequent VA decline (0.067 logMAR/year). As the baseline CST increased, both the baseline VA impairment and the annual rate of VA decline progressively decreased. The estimated time to a 0.06 logMAR VA loss increased from 0.9 years in eyes with a CST of less than 195 µm to 2.5 years in eyes with a CST of greater than 255 µm. CONCLUSIONS: The retinal thickness declined over time, which was associated with a decrease in VA. The findings demonstrate that the baseline CST provides structural stratification of subsequent VA progression, with thinner retinas associated with more rapid functional decline. TRANSLATIONAL RELEVANCE: The stage-dependent rate of decline of visual acuity and retinal thickness from the longitudinal analysis of patients in the retinitis pigmentosa dataset informs the design and analysis of clinical trials and provides essential information for patient counseling.",
    "added_date": "2026-12-18",
    "authors": "Lam BL, Batabyal S, Ho AC et al.",
    "doi": "10.1167/tvst.15.12.11",
@@ -2950,7 +2950,7 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43210220/"
   },
   "43210240": {
-   "abstract": "",
+   "abstract": "The Friedenwald Award not only recognizes the research I have been involved in but also celebrates the contributions of my outstanding mentors, collaborators, students, and fellows. I will therefore reflect on my scientific journey, giving credit to my network of colleagues who share this honor with me. My research in retinal development and disease has evolved over decades and focused broadly on specific biological questions that I have been passionate about. Along the way, we have developed, optimized, and utilized an array of technologies ranging from subtraction cloning and microarrays to whole genome sequencing, omics, and stem cell–derived organoids. Rather than describing various projects that I have had the privilege to participate in, I will highlight key research findings, focusing on both personal as well as gene networks. Finally, I will attempt to simplify the complexities of retinal diseases, such as age-related macular degeneration, using interaction networks involving genes, age, and environment (karma).",
    "added_date": "2026-12-18",
    "authors": "Swaroop A",
    "doi": "10.1167/iovs.67.14.7",
@@ -2967,9 +2967,175 @@
    "sort_date": "2026-12-04",
    "title": "Genes, Networks, and Karma in Retinal Development and Disease: The 2024 Friedenwald Award Lecture.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43210240/"
+  },
+  "43210243": {
+   "abstract": "PURPOSE: Mutations in RHO, encoding rhodopsin, are the most common cause of autosomal dominant retinitis pigmentosa, a leading inherited retinal degenerative disease. Gene augmentation strategies aimed at increasing wild-type (WT) rhodopsin expression in models of RHO-associated disease are limited by the paradox that rhodopsin overexpression itself induces photoreceptor degeneration. However, the mechanism underlying this toxicity remains unknown. METHODS: Here, we tested the hypothesis that rhodopsin overexpression disrupts outer segment architecture by altering the stoichiometric balance between rhodopsin, which forms the disc membrane, and the peripherin-2/ROM1 complex, which defines the disc perimeter. To restore this balance, we overexpressed peripherin-2 in rhodopsin-overexpressing mice. RESULTS: Although peripherin-2 overexpression corrected the outer segment structural abnormalities induced by excess rhodopsin, it failed to prevent photoreceptor degeneration. CONCLUSIONS: These findings demonstrate that the retinal degeneration caused by rhodopsin overexpression is not driven primarily by defects in outer segment architecture and instead arises through structure-independent mechanisms. Our results have important implications for the design of gene augmentation therapies for RHO-associated retinal degeneration.",
+   "added_date": "2026-12-18",
+   "authors": "Lewis TR, Castillo CM, Zeibak S et al.",
+   "doi": "10.1167/iovs.67.14.10",
+   "epub_date": "",
+   "first_seen": "2026-12-25T17:19:52+00:00",
+   "genes": [],
+   "journal": "Investigative ophthalmology & visual science",
+   "kind": "Research",
+   "pmid": "43210243",
+   "pub_date": "2026 Dec 7",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-07",
+   "title": "Photoreceptor Degeneration Induced by Rhodopsin Overexpression Can Be Driven by a Mechanism Other Than Outer Segment Structural Defects.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210243/"
+  },
+  "43214602": {
+   "abstract": "PURPOSE: To determine whether high-resolution OCT with 2.7-μm axial resolution can reveal changes in the retinal pigment epithelium (RPE) that correspond with the hyperautofluorescent (hyperAF) ring in retinitis pigmentosa (RP). DESIGN: Prospective, cross-sectional study. SUBJECTS: Seventeen eyes from 9 patients with RP. METHODS: Patients were imaged using a commercial fundus autofluorescence (FAF) device and a prototype high-resolution OCT system. En face OCT images of the RPE were generated via mean projection of a 6.3-μm-thick slab (5.4-11.7 μm anterior to the Bruch membrane). B-scans were reviewed using a linear-scale display to identify RPE hyperreflectivity. The hyperAF rings on FAF and hyperreflective rings on en face OCT were traced. Quantitative comparison of the rings on both modalities was performed by measuring ring dimensions and spatial overlap. MAIN OUTCOME MEASURES: Demonstration of hyperreflectivity within the RPE on en face OCT corresponding to the hyperAF ring on FAF; ring dimensions (horizontal and vertical lengths and area); and spatial overlap calculated using Dice similarity coefficients. RESULTS: Nine patients were included (mean age [standard deviation (SD)], 36.6 [15.4] years; 3 [33%] female patients). One of the initial 18 eyes was excluded because of motion artifacts, leaving 17 eyes for analysis. Among the 17 eyes, 11 eyes (65%) exhibited hyperAF rings. En face OCT images at the RPE plane revealed corresponding hyperreflective RPE rings, and B-scan analysis showed hyperreflectivity within the RPE. The mean (SD) horizontal and vertical dimensions of hyperAF rings on FAF were 3.01 (1.38) and 2.28 (1.09) mm, respectively. Hyperreflective RPE rings on OCT measured 2.97 (1.41) and 2.23 (1.05) mm. There was a strong linear correlation between hyperAF and hyperreflective RPE ring measurements (R 2 = 0.96 horizontal, R 2 = 0.98 vertical, R 2 = 0.99 area; P < 0.001 for all). The mean (SD) Dice similarity coefficient was 0.90 (0.09), indicating substantial spatial correspondence. CONCLUSIONS: OCT with 2.7-μm axial resolution captures hyperreflectivity within the RPE that corresponds closely to the classical hyperAF ring in RP. As OCT resolution improves, its ability to capture both photoreceptor and RPE changes may enhance its role in monitoring disease progression in RP. FINANCIAL DISCLOSURES: Proprietary or commercial disclosure may be found in the Footnotes and Disclosures at the end of this article.",
+   "added_date": "2026-12-19",
+   "authors": "Hwang Y, Jamil MU, Takahashi H et al.",
+   "doi": "10.1016/j.xops.2026.101445",
+   "epub_date": "2026 Oct 27",
+   "first_seen": "2026-12-25T17:19:52+00:00",
+   "genes": [],
+   "journal": "Ophthalmology science",
+   "kind": "Research",
+   "pmid": "43214602",
+   "pub_date": "2027 Jan",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-10-27",
+   "title": "Reflectivity of the Hyperautofluorescent Ring in Retinitis Pigmentosa on High-Resolution OCT.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43214602/"
+  },
+  "43225097": {
+   "abstract": "PURPOSE: Assessing visual function in patients with ultra-low vision (ULV), particularly those with retinitis pigmentosa (RP), remains a significant challenge in therapeutic development. Full-field stimulus test (FST) provides a quantitative measure of retinal light sensitivity and may serve as a valuable clinical endpoint. We investigated FST in ULV RP by examining its associations with functional measures and daily activity-based tasks. DESIGN: Observational, cross-sectional study. PARTICIPANTS: Patients with RP and visual acuity (VA) in the worse-seeing eye counting fingers (CF) or worse were enrolled. METHODS: After dilation and 45-minute dark adaptation, FST was performed monocularly with brief full-field white-light flashes across 3 visits. Visual acuity was classified into 4 groups: no light perception (NLP), light perception (LP), hand motion (HM), and CF or better. We assessed functional vision using 2 tabletop object-recognition and exploration tasks, 2 mobility tasks, and 3 vision-related questionnaires. Full-field stimulus test thresholds were compared across VA groups, and associations with functional outcomes were analyzed. MAIN OUTCOME MEASURES: Full-field stimulus test thresholds and their associations with functional vision outcomes. RESULTS: Thirty-five patients (70 eyes; median age, 62 years; range, 39 to -84) were included. Median FST thresholds (log cd⋅s/m2) by VA group were as follows: NLP, 1.13 (-0.63 to -2.54); LP, -0.27 (-2.70 to -2.91); HM, -1.13 (-6.24 to 0.51); and CF or better, -2.82 (-5.67 to -1.73) (P < 0.001). Measurable FST thresholds were obtained in 9 of 14 NLP eyes (64.3%). Full-field stimulus test thresholds showed significant correlations with tabletop performance (ρ = -0.70 to -0.46) and mobility performance (ρ = -0.65), whereas no significant association was observed with questionnaire scores. Test-retest variability across 3 visits showed no systematic bias, with a coefficient of repeatability of ±0.66 to ±1.14 log cd·s/m2. Receiver-operating characteristic analyses identified FST cutoffs of -1.75 to -0.87 log cd·s/m2 at which patients first achieved nonzero functional task performance. CONCLUSIONS: Full-field stimulus test quantifies residual visual function in ULV RP and correlates strongly with performance-based measures of functional vision in daily life. These findings support FST as a clinically meaningful endpoint for therapeutic trials in advanced RP and other severe visual impairments and highlight the value of anchoring FST thresholds to functional task performance. FINANCIAL DISCLOSURES: Proprietary or commercial disclosure may be found in the Footnotes and Disclosures at the end of this article.",
+   "added_date": "2026-12-22",
+   "authors": "Yang L, Katada Y, Fujinami K et al.",
+   "doi": "10.1016/j.xops.2026.101458",
+   "epub_date": "2026 Nov 5",
+   "first_seen": "2026-12-25T17:19:52+00:00",
+   "genes": [],
+   "journal": "Ophthalmology science",
+   "kind": "Research",
+   "pmid": "43225097",
+   "pub_date": "2027 Jan",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-11-05",
+   "title": "Full-Field Stimulus Test for Visual Function Assessment in Ultra-Low Vision with Retinitis Pigmentosa.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43225097/"
+  },
+  "43229219": {
+   "abstract": "OBJECTIVE: To characterize the clinical and genetic findings in three affected siblings from a consanguineous family with a novel homozygous CRX variant and an early-onset retinal dystrophy (EORD) phenotype, and to review previously reported cases of recessive CRX-associated retinal disorders. METHODS: Comprehensive ophthalmic examinations, including visual acuity testing, fundus photography, optical coherence tomography, and full-field electroretinography when available, were performed in all participants. Whole-exome sequencing (WES) was carried out on the affected individuals, followed by variant validation and familial segregation analysis. Previously reported biallelic CRX variants and their associated phenotypes were compiled from the literature for comparative analysis. RESULTS: WES identified a novel homozygous missense variant in CRX (NM_000554.6:c.158 A > G; p.Glu53Gly) located within the homeobox domain. Segregation analysis in this consanguineous family confirmed homozygosity in all three affected siblings and heterozygosity in two unaffected siblings, consistent with autosomal recessive inheritance. Affected individuals exhibited an EORD phenotype characterized by early visual decline, macular atrophy, peripheral pigmentary changes, and severe outer retinal atrophy. Review of previously reported cases revealed that recessive CRX variants are extremely rare, with most affected individuals presenting with Leber congenital amaurosis or retinitis pigmentosa phenotypes. CONCLUSION: This study expands the clinical spectrum of recessive CRX-associated retinal disease by identifying an EORD phenotype caused by a homozygous CRX variant. These findings underscore the functional importance of the homeobox domain and highlight the need for further studies to clarify genotype-phenotype correlations.",
+   "added_date": "2026-12-22",
+   "authors": "Mulayim MF, Acar B, Bahap Y et al.",
+   "doi": "10.1186/s13023-026-04646-2",
+   "epub_date": "2026 Oct 5",
+   "first_seen": "2026-12-25T17:19:52+00:00",
+   "genes": [
+    "CRX"
+   ],
+   "journal": "Orphanet journal of rare diseases",
+   "kind": "Case report",
+   "pmid": "43229219",
+   "pub_date": "2026 Oct 5",
+   "pubtypes": [
+    "Journal Article",
+    "Case Reports"
+   ],
+   "sort_date": "2026-10-05",
+   "title": "Expanding the clinical spectrum of recessive CRX-associated retinal disease: an early-onset retinal dystrophy phenotype.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43229219/"
+  },
+  "43231826": {
+   "abstract": "Retinal prostheses offer a transformative approach to restoring vision in individuals with degenerative retinal diseases such as Retinitis Pigmentosa (RP) and Age-related Macular Degeneration (AMD). These devices bypass dysfunctional photoreceptors by directly stimulating retinal ganglion cells (RGCs) using microelectrode arrays (MEAs). However, conventional MEAs suffer from percept instability, spatial overlap, and desensitization, limiting their efficacy. In this study, finite element modeling (FEM) and biophysical simulations were employed to optimize the threshold electric field for localized RGC activation. We demonstrate that spatial selectivity can be achieved via distinct current modulation protocols: central retinal stimulation is elicited by a $\\mathbf{1: 2 2} \\mu \\mathbf{A}$ ratio between the central $(C_{1}-C_{4})$ and peripheral $(P_{1}-P_{8})$ electrode sets, whereas peripheral activation requires a $30: 1 \\mu \\mathbf{A}$ distribution across these respective groups. Electrophysiological experiments validate controlled stimulation with an adaptive stimulation scheme to provide significant insights into the spatial activation patterns within the retina region, enhance selective neuronal activation, reduce spatial crosstalk, and provide a robust framework for personalized vision restoration therapies.",
+   "added_date": "2026-12-23",
+   "authors": "Asghar SA, Mahadevappa M",
+   "doi": "10.1109/EMBC60369.2026.11837022",
+   "epub_date": "",
+   "first_seen": "2026-12-25T17:19:52+00:00",
+   "genes": [],
+   "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+   "kind": "Research",
+   "pmid": "43231826",
+   "pub_date": "2026 Jul",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-07-01",
+   "title": "Finite Element Modeling and Electrophysiological Insights for Retinal Prostheses.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43231826/"
+  },
+  "43235728": {
+   "abstract": "PURPOSE: To describe the experiences of adults with Usher syndrome (USH) related to the process of applying for accompanying person service according to the Swedish Act Concerning Support and Service for Persons with Certain Functional Impairments (1993:387), the rejection of such an application and the adults' lives thereafter. METHODS: The study adopted a Phenomenological Interpretative Analysis (IPA). Data collection was divided into two rounds of individual semi-structured interviews conducted digitally or in a face-to-face setting. Five adults with USH of mixed ages participated in the first round, and four participated in the second round. RESULTS: The analysis resulted in six subgroup themes: Lacking freedom to decide for myself, Fighting for my rights, Being in an unequal position in relation to others, Being worried, Being socially isolated and Psychological and physical health at risk, with a main theme, Lack of empowerment over my life. CONCLUSION: The findings indicate that the rejection of accompanying person service negatively affected the participants, and according to them, it put their health and well-being at risk. This conclusion underlines the importance of accompanying person service or similar public services for the well-being of individuals with deafblindness who view themselves as in need of such support.",
+   "added_date": "2026-12-24",
+   "authors": "Varga E, Wahlqvist M, Andersson L et al.",
+   "doi": "10.1080/17482631.2026.2781731",
+   "epub_date": "2026 Dec 23",
+   "first_seen": "2026-12-25T17:19:52+00:00",
+   "genes": [],
+   "journal": "International journal of qualitative studies on health and well-being",
+   "kind": "Research",
+   "pmid": "43235728",
+   "pub_date": "2026 Dec 31",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-31",
+   "title": "A life without accompanying person service to the level applied for: experiences of adults with Usher syndrome.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43235728/"
+  },
+  "43235965": {
+   "abstract": "Variants in the RS1 gene cause X-linked retinoschisis (XLRS), an inherited retinal disease characterised by splitting of the retinal layers. Animal models have been valuable for studying XLRS pathomechanisms, but have translational limitations, and human-relevant models are needed to understand the underlying biology. Here we generated retinal organoids from induced pluripotent stem cells of two XLRS patients with severe early-onset disease, carrying either the missense variant c.214G>A (p.E72K) or a deletion of exon 3, c.78+365_c.184+607del (del.ex3), using a Matrigel-embedding protocol. Both patient-derived organoids showed markedly reduced RS1 protein, while retinal lamination, synapse formation, and bipolar and Müller glia development were preserved. The reduction in RS1 was accompanied by disrupted photoreceptor development: brush borders were shorter, PRPH2-positive outer-segment-like structures fewer, and rhodopsin-positive cells reduced by day 150. The two variants produced indistinguishable phenotypes despite affecting different protein domains. Notably, retinoschisis itself was not observed in either line, indicating that current organoid models capture early consequences of RS1 deficiency but not the advanced structural pathology.",
+   "added_date": "2026-12-24",
+   "authors": "Heredero Berzal A, Ten Asbroek ALMA, Ten Brink JB et al.",
+   "doi": "10.1242/dmm.053062",
+   "epub_date": "2026 Dec 24",
+   "first_seen": "2026-12-25T17:19:52+00:00",
+   "genes": [],
+   "journal": "Disease models & mechanisms",
+   "kind": "Lab or animal study",
+   "pmid": "43235965",
+   "pub_date": "2026 Dec 24",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-24",
+   "title": "Patient-derived retinal organoids carrying the RS1 variants p.E72K and exon 3 deletion show impaired photoreceptor development.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43235965/"
   }
  },
  "runs": [
+  {
+   "id": "2026-12-25",
+   "run_at": "2026-12-25T17:19:52+00:00",
+   "summary": {
+    "ai_summary": "",
+    "baseline": false,
+    "counts": {
+     "active_trials": 129,
+     "countries_recruiting": 26,
+     "phase3_active": 15,
+     "recruiting": 56,
+     "total_trials": 349
+    },
+    "new_papers": [
+     "43225097",
+     "43214602",
+     "43235728",
+     "43235965",
+     "43210243",
+     "43229219",
+     "43231826"
+    ],
+    "new_results": [],
+    "new_trials": [],
+    "status_changes": [],
+    "updated": [
+     "NCT06212297"
+    ]
+   }
+  },
   {
    "id": "2026-12-18",
    "run_at": "2026-12-18T17:18:22+00:00",
@@ -29198,7 +29364,7 @@
    "keywords": [
     "RPE65 Mutations"
    ],
-   "last_update": "2025-06-29",
+   "last_update": "2026-12-22",
    "lead": "LX101",
    "locations": [
     {
