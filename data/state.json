@@ -3103,9 +3103,302 @@
    "sort_date": "2026-12-24",
    "title": "Patient-derived retinal organoids carrying the RS1 variants p.E72K and exon 3 deletion show impaired photoreceptor development.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43235965/"
+  },
+  "43241948": {
+   "abstract": "OBJECTIVE: Voretigene neparvovec (VN) is approved for the treatment of inherited retinal disease caused by biallelic RPE65 mutations. This study reports the 3-year visual outcomes and treatment-related complications in paediatric patients treated with VN. METHODS AND ANALYSIS: Children aged ≤16 years with genetically confirmed biallelic RPE65-mediated retinal dystrophy underwent standardised 25-gauge pars plana vitrectomy followed by subretinal injection of 0.3 mL of VN. Best-corrected visual acuity (BCVA) and chorioretinal atrophy (CRA) were assessed over 36 months. RESULTS: Six male patients (12 eyes) were treated at a mean age of 7.8 years (range, 3-16). Mean BCVA improved significantly from 1.0±0.8 logarithm of the minimal angle of resolution (logMAR) at baseline to 0.5±0.3 logMAR at 36 months (mean gain 0.5 logMAR; p=0.0024). BCVA remained stable between 12 and 36 months (0.6±0.3 vs 0.5±0.3 logMAR). Injection site-related CRA developed in 11/12 eyes and increased significantly in size from baseline to 36 months (1.0±1.8 mm2 to 3.9±4.9 mm2, p=0.002). Between 12 and 36 months, CRA enlargement was lower but significant (2.9±3.4 mm2 to 3.9±4.9 mm2; p=0.02). CRA progression outside the injection site but within the bleb area was detected in three eyes. CONCLUSIONS: In this small paediatric cohort, BCVA improvement following VN treatment was sustained over 3 years despite injection site-related CRA enlargement, most pronounced within the first 12 months. These findings suggest durable visual benefit while highlighting the need for long-term monitoring of retinal structural changes.",
+   "added_date": "2026-12-25",
+   "authors": "Daruich A, Rateaux M, de Vergnes N et al.",
+   "doi": "10.1136/bmjophth-2026-003174",
+   "epub_date": "2026 Dec 25",
+   "first_seen": "2027-01-01T17:19:57+00:00",
+   "genes": [],
+   "journal": "BMJ open ophthalmology",
+   "kind": "Research",
+   "pmid": "43241948",
+   "pub_date": "2026 Dec 25",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-25",
+   "title": "Durable visual acuity improvement at 3 years following voretigene neparvovec in children.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43241948/"
+  },
+  "43243198": {
+   "abstract": "Lacrimo-auriculo-dento-digital (LADD) syndrome is an autosomal dominant genetic disorder mainly associated with pathogenic variants in genes involved in fibroblast growth factor signaling, particularly FGF10, and is characterized by lacrimal, auricular, dental, and digital abnormalities. Retinitis pigmentosa is a progressive inherited retinal dystrophy that causes nyctalopia, visual field constriction, and deterioration of visual function. We report the case of an Ecuadorian patient with a clinical phenotype compatible with LADD syndrome and retinitis pigmentosa, in whom heterozygous variants of uncertain significance were identified in FGF10 and RP1. The coexistence of both variants may contribute to the observed phenotype; however, the absence of functional evidence and family segregation analysis prevents establishing a definitive causal relationship or confirming the presence of two independent genetic disorders. This case highlights the importance of a comprehensive clinical, ophthalmologic, and genetic evaluation in patients with complex phenotypes and inconclusive molecular findings during diagnostic assessment and subsequent genetic counseling.",
+   "added_date": "2026-12-26",
+   "authors": "Ortiz A, Troya F, Rodas A",
+   "doi": "10.1016/j.oftale.2026.502702",
+   "epub_date": "2026 Dec 26",
+   "first_seen": "2027-01-01T17:19:57+00:00",
+   "genes": [],
+   "journal": "Archivos de la Sociedad Espanola de Oftalmologia",
+   "kind": "Case report",
+   "pmid": "43243198",
+   "pub_date": "2026 Dec 26",
+   "pubtypes": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-26",
+   "title": "Genetic Findings and Genotype-Phenotype Correlation in a Patient with Levy-Hollister Syndrome and Retinitis Pigmentosa.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43243198/"
+  },
+  "43243200": {
+   "abstract": "We describe a case of rosette-shaped intraocular lens (IOL) deposits in a highly myopic 54-year-old patient with a history of high myopia and rod-cone dystrophy. A comprehensive ophthalmologic evaluation was performed, including corrected-distance visual acuity (CDVA), slit-lamp biomicroscopy, dilated fundus examination, and spectral domain optical coherence tomography (SD-OCT). Slit-lamp biomicroscopy revealed multiple, well-demarcated, rosette-shaped deposits on the anterior surface of the IOL. There were no signs of intraocular inflammation. Fundus examination demonstrated advanced chorioretinal atrophy in both eyes. SD-OCT showed chronic macular edema in the right eye and extensive macular atrophy in the left eye. Recognition of this distinct morphological pattern is important to differentiate it from other causes of IOL opacification or inflammatory deposits and to guide appropriate clinical management.",
+   "added_date": "2026-12-26",
+   "authors": "Axinte A, Bratu DI, Gericke A et al.",
+   "doi": "10.1016/j.oftale.2026.502699",
+   "epub_date": "2026 Dec 26",
+   "first_seen": "2027-01-01T17:19:57+00:00",
+   "genes": [],
+   "journal": "Archivos de la Sociedad Espanola de Oftalmologia",
+   "kind": "Case report",
+   "pmid": "43243200",
+   "pub_date": "2026 Dec 26",
+   "pubtypes": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-26",
+   "title": "Rosette-Shaped Deposits on the Anterior Surface of an Intraocular Lens in a Highly Myopic Patient with Rod-cone Dystrophy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43243200/"
+  },
+  "43246142": {
+   "abstract": "BACKGROUND/OBJECTIVES: Extensive macular atrophy with pseudodrusen-like appearance (EMAP) is a rare, rapidly progressive degenerative macular disease with no established disease-modifying therapy. We evaluated the short-term ocular safety and exploratory functional outcomes of off-label intravitreal adalimumab in patients with EMAP. The intravitreal route and EMAP indication are not approved uses of adalimumab. The dose and regimen (2 mg/0.05 mL at baseline (M0), month 2 (M2), and month 4 (M4)) were selected based on our previously published prospective pilot experience in retinitis pigmentosa using the same regimen. METHODS: This prospective, exploratory, single-arm, investigator-initiated clinical study included patients with clinically diagnosed EMAP who received three intravitreal injections of adalimumab (2 mg/0.05 mL) at M0, M2, and M4, with follow-up at month 6. The protocol received ethics approval before enrollment and study intervention. Enrollment and treatment began in August 2025. The study was subsequently registered at ClinicalTrials.gov and remains ongoing for longer-term follow-up; the present report describes the completed six-month analysis. Outcomes included best-corrected visual acuity (BCVA, logMAR), automated perimetry, optical coherence tomography (OCT), and full-field electroretinography (ERG). RESULTS: Paired BCVA was available for 32 eyes from 16 of the 17 unique participants identified in the reconciled worksheet. Mean BCVA was 1.106 ± 0.714 logMAR at M0 and 0.991 ± 0.439 at month 6. The finite-cluster-corrected GEE yielded p = 0.221. No serious adverse events occurred during follow-up. CONCLUSIONS: The analysis did not detect a statistically significant change in BCVA. The small cohort, six-month observation period, and uncontrolled design limit conclusions about ocular safety and preclude inference about functional preservation or disease modification.",
+   "added_date": "2026-12-28",
+   "authors": "Siqueira RC, Pinho TS, Brito TQ et al.",
+   "doi": "10.7759/cureus.120197",
+   "epub_date": "2026 Nov 24",
+   "first_seen": "2027-01-01T17:19:57+00:00",
+   "genes": [],
+   "journal": "Cureus",
+   "kind": "Research",
+   "pmid": "43246142",
+   "pub_date": "2026 Nov",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-11-24",
+   "title": "Off-Label Intravitreal Adalimumab in Extensive Macular Atrophy With Pseudodrusen-Like Appearance (EMAP): Ocular Safety and Exploratory Outcomes in a Prospective Single-Arm Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43246142/"
+  },
+  "43249242": {
+   "abstract": "OBJECTIVE: To gather data from 10 Bardet-Biedl syndrome type 10 (BBS10) patients in the age range most amenable to subretinal gene therapy treatment to determine which are obtainable and reproducible. DESIGN: Prospective observational natural history study. PARTICIPANTS: Ten patients with biallelic BBS10 mutations with 2 visits within 6 to 12 months from 2023 to 2026 at the Department of Ophthalmology and Visual Sciences at University of Iowa Health Care. TESTING: Visual acuity, Goldmann visual field, microperimetry, OCT, electroretinography, flash visual evoked potential, fundus autofluorescence, fundus photography, and a virtual reality (VR)-based obstacle course. MAIN OUTCOME MEASURES: Longitudinal and age-related changes in structural and functional measures of retinal degeneration and the feasibility and reproducibility of potential clinical trial end points. RESULTS: Ten participants (6 males and 4 females; age range, 3‑18 years) completed both study visits. Visual acuity remained stable despite progressive structural changes. Goldmann visual field did not change between visits, but was more constricted in the oldest age group; the youngest children could not perform the test. No participant could perform microperimetry. Linear mixed model analysis identified significant foveal thinning and increased inner retinal thickness on OCT between visits. Electroretinography waveforms were only discernible in the youngest age group. Flash visual evoked potential amplitude declined significantly across age groups but not between visits. Fundus photography and autofluorescence demonstrated progressive retinal abnormalities between age groups, but no change between visits. A VR-based mobility assessment detected measurable differences in functional performance. CONCLUSIONS: This natural history study identified reproducible structural and functional changes in BBS10 retinal degeneration. Progressive foveal thinning and increased inner retinal thickness on OCT were sensitive to change between visits. Declining flash visual evoked potential amplitudes between age groups was the most feasible method for assessing disease progression between age groups. Additionally, a novel VR-based multiluminance mobility assessment demonstrated potential as a future functional end point. These findings provide a framework for selecting clinically meaningful outcome measures for BBS10 interventional trials. FINANCIAL DISCLOSURES: Proprietary or commercial disclosure may be found in the Footnotes and Disclosures at the end of this article.",
+   "added_date": "2026-12-28",
+   "authors": "Rankin TJ, Pfeifer W, Brandauer E et al.",
+   "doi": "10.1016/j.xops.2026.101456",
+   "epub_date": "2026 Nov 3",
+   "first_seen": "2027-01-01T17:19:57+00:00",
+   "genes": [],
+   "journal": "Ophthalmology science",
+   "kind": "Research",
+   "pmid": "43249242",
+   "pub_date": "2027 Jan",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-11-03",
+   "title": "Trial End Points and Natural History in Patients with Bardet-Biedl Syndrome Type 10.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43249242/"
+  },
+  "43250351": {
+   "abstract": "Retinitis pigmentosa type 25 (RP25), a common and severe autosomal recessive retinal dystrophy, is caused by mutations in the EYS gene and damages multiple layers of the retina, including photoreceptors and the retinal pigment epithelium (RPE). While EYS drives photoreceptor structure and transport, its role in the RPE and the RPE's contribution to RP25 pathogenesis remain poorly understood. We generated an RPE cell model from human induced pluripotent stem cells from RP25 patients (homozygous c.8834 G>A; p.Gly2945Glu mutation (RP25-1), and a compound heterozygous c.3567delA/c.4829-4832delCATT; p.Gly1190Aspfs*39/p.Ser1610Phefs*7 mutations) to assess morphological and functional characteristics of a pathological phenotype associated with EYS mutations. To assess the metabolic status, we implemented a novel metabolic imaging method, METAPHOR, based on endogenous NAD(P)H and FAD autofluorescence. We developed a non-viral delivery platform utilizing ionizable lipid nanoparticles (iLNPs) to encapsulate the wild-type EYS cDNA plasmid and assess functional rescue in these patient-derived RPE cells. All RP25-derived RPE cells displayed downregulation of gene expression, epithelial-mesenchymal transition and metabolic alteration, with other effects that were mutation-dependent: while RP25-1 RPE cells showed deficits in epithelial compaction, migration, and barrier function, along with elongated primary cilia, RP25-2 RPE cells exhibited multilayered overgrowth, impaired migratory capacity, and enhanced phagocytosis. Notably, delivery of the wild-type EYS via iLNPs partially improved RPE morphology, barrier and migration functions. Together, these findings link EYS-associated RPE dysfunction to RP25 disease, and highlight iLNP-based gene delivery as a promising therapeutic avenue for large-gene retinal dystrophies.",
+   "added_date": "2026-12-28",
+   "authors": "Isla-Magrané H, Sesma E, Attolini CS et al.",
+   "doi": "10.1016/j.biopha.2026.120143",
+   "epub_date": "2026 Dec 28",
+   "first_seen": "2027-01-01T17:19:57+00:00",
+   "genes": [],
+   "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+   "kind": "Research",
+   "pmid": "43250351",
+   "pub_date": "2026 Dec 28",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-28",
+   "title": "Retinal pigment epithelium dysfunction and partial non-viral gene rescue in patient-derived models of retinitis pigmentosa type 25.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43250351/"
+  },
+  "43252465": {
+   "abstract": "BACKGROUND: As gene editing treatments for inherited retinal diseases (IRDs) are developed, it is crucial to acknowledge the potential barriers to accessing these treatments and their impact on health equity. The purpose of this qualitative study is to characterize the attitudes of individuals with an IRD and their family members toward gene editing, with particular attention to how they expect issues of access might hinder the implementation of IRD gene editing therapies. METHODS: Twenty-six individuals with either a personal history or a family member with an IRD completed a semistructured interview on attitudes toward gene editing and future accessibility concerns. Interview data were systematically coded and developed into themes using inductive thematic analysis. RESULTS: Participants generally viewed gene editing therapy as beneficial. When asked, most participants expressed concerns that gene editing therapy for IRD would not be widely accessible to people who desired it. While cost and insurance coverage gaps were raised as anticipated barriers, other barriers centered around the ongoing and significant challenges in obtaining an initial IRD diagnosis, low patient and provider knowledge on IRDs and available gene editing therapies, and systemic inequities, including socioeconomic status, and geographic distance to specialized centers. CONCLUSION: Participants' concerns align closely with core principles of distributive and procedural justice, indicating that without targeted efforts, these therapies might worsen existing health disparities rather than reduce them. This study underscores the ethical importance of tackling systemic barriers to diagnostic access when implementing the use of these therapies widely.",
+   "added_date": "2026-12-29",
+   "authors": "Albrecht J, Birkeland LE, Riggan KA et al.",
+   "doi": "10.1080/23294515.2026.2779284",
+   "epub_date": "2026 Dec 29",
+   "first_seen": "2027-01-01T17:19:57+00:00",
+   "genes": [],
+   "journal": "AJOB empirical bioethics",
+   "kind": "Research",
+   "pmid": "43252465",
+   "pub_date": "2026 Dec 29",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-29",
+   "title": "Patient and Family Concerns About Equitable Access to Gene Editing Therapies for Inherited Retinal Disorders.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43252465/"
+  },
+  "43254238": {
+   "abstract": "OBJECTIVE: To assess efficacy and safety of AAV5-hRKp.RPGR, a gene therapy incorporating an abbreviated human RPGR-ORF15 replacement gene, in RPGR-associated X-linked retinitis pigmentosa (RPGR-XLRP). DESIGN: Phase 3 randomized controlled study (ClinicalTrials.gov Identifier: NCT04671433). PARTICIPANTS: Individuals with confirmed RPGR-XLRP. METHODS: Participants were randomized 1:1:1 to bilateral subretinal injections of low-dose AAV5-hRKp.RPGR, high-dose AAV5-hRKp.RPGR, or deferred treatment (received treatment in a subsequent study). Low- and high-dose groups were pooled (pooled treated group) for comparison with the deferred treatment group (control group). MAIN OUTCOME MEASURES: The primary efficacy end point was the difference in proportion of responders after treatment versus controls in binocular vision-guided mobility assessment (VMA) at Week 52. Secondary efficacy end points included change from baseline at Week 52 in mean retinal sensitivity within the central 10 degrees (MRS10), best corrected visual acuity (BCVA), low luminance visual acuity (LLVA), and patient-reported outcomes (PROs). Safety was also assessed. RESULTS: Eighty-five participants were evaluated for efficacy (pooled treated group, n=55; control group, n=30). At Week 52, VMA responder rate was 27.3% in the pooled treated group versus 13.3% in the control group (treatment difference [95% confidence interval (CI)]: 13.4% [-3.6, 30.5]; P=0.247). Least squares (LS) mean (95% CI) change from baseline in MRS10 was 0.9 dB (0.5, 1.3) in the pooled treated group and -0.4 dB (-0.9, 0.2) in the control group (LS difference [95% CI]: 1.2 [0.5, 1.9]). Changes from baseline in BCVA values were similar for the pooled treated and control groups in the worse-seeing eye. LS mean (95% CI) change from baseline in LLVA in the worse-seeing eye was 7.7 (5.1, 10.3) ETDRS letters in the pooled treated group versus 1.8 (-1.7, 5.2) in the control group (LS difference [95% CI]: 5.9 [1.6, 10.2]). Improvements in PROs generally aligned with primary and other secondary end points. Most treatment-emergent adverse events were classified as mild or moderate (86.2% [50/58]) in the pooled treated group. A few (13.8% [8/58]) participants experienced serious adverse events. CONCLUSIONS: Although the novel VMA primary end point showed improvement without reaching statistical significance, AAV5-hRKp.RPGR treatment resulted in clinically meaningful improvements in secondary end points of functional vision, retinal function, and visual function, including PROs.",
+   "added_date": "2026-12-29",
+   "authors": "Huckfeldt R, Clark M, Wong P et al.",
+   "doi": "10.1016/j.ophtha.2026.12.024",
+   "epub_date": "2026 Dec 29",
+   "first_seen": "2027-01-01T17:19:57+00:00",
+   "genes": [
+    "RPGR"
+   ],
+   "journal": "Ophthalmology",
+   "kind": "Research",
+   "pmid": "43254238",
+   "pub_date": "2026 Dec 29",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-29",
+   "title": "Botaretigene Sparoparvovec in Patients With RPGR-Associated X-Linked Retinitis Pigmentosa: A Phase 3 Randomized, Controlled Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43254238/"
+  },
+  "43255090": {
+   "abstract": "PURPOSE OF REVIEW: Over the past several years, wide-field (WF) and ultra-wide-field (UWF) retinal imaging have expanded the visualization beyond the posterior pole, enabling improved characterization of peripheral pathology beyond that allowed by conventional imaging methods. This review highlights recent advances in WF technology and its applications across a broad spectrum of retinal diseases, emphasizing multimodal imaging, emerging technologies, and the evolving role of WF imaging as an adjunct to clinical examination. RECENT FINDINGS: WF imaging has demonstrated utility in retinal vascular diseases, such as diabetic retinopathy, improving detection of predominantly peripheral lesions, nonperfusion, and vascular leakage, with implications for prognostication and targeted intervention. The advent of WF optical coherence tomography (OCT) has demonstrated utility in peripheral degenerations and vitreoretinal interface disorders as well as tumor characterization. Multimodal WF imaging represents a useful adjunct to clinical examinations across a range of pathologies, particularly uveitis and inherited retinal diseases, in which peripheral findings can demonstrate disease activity and progression. The yield of WF imaging in ophthalmic screening, especially in diabetic retinopathy, far exceeds that of conventional imaging. Emerging technology utilizes WF images and artificial intelligence to automate disease detection, perform quantitative analysis, and monitor disease progression. SUMMARY: WF imaging has evolved significantly in recent years and now represents an integral component of retinal disease detection, diagnosis, and management. Its ability to capture peripheral pathology and assess structural and functional abnormalities through multimodal imaging techniques allows it to complement, and in some situations rival, traditional examination techniques. However, limitations in peripheral visualization and artifacts underscore the continued importance of clinical examination in many settings.",
+   "added_date": "2026-12-30",
+   "authors": "Nguyen MK, Besagar S, Finn AP",
+   "doi": "10.1097/ICU.0000000000001286",
+   "epub_date": "2026 Dec 30",
+   "first_seen": "2027-01-01T17:19:57+00:00",
+   "genes": [],
+   "journal": "Current opinion in ophthalmology",
+   "kind": "Research",
+   "pmid": "43255090",
+   "pub_date": "2026 Dec 30",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-30",
+   "title": "An update on the applications of wide-field imaging in retina.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255090/"
+  },
+  "43257630": {
+   "abstract": "IMPORTANCE: Inherited retinal diseases can be a cause of blindness, with RHO gene variants being a leading driver of retinitis pigmentosa. Comprehensive, curated data on the global distribution of pathogenic variants of RHO are currently lacking, which may limit the development of targeted, variant-specific therapeutic strategies. OBJECTIVE: To characterize global pathogenic variants of RHO and their geographic distribution. DESIGN, SETTING, AND PARTICIPANTS: In this bibliometric and genomic data analysis, a comprehensive dataset of RHO variants reported in public databases (Leiden Open Variation Database, Human Gene Mutation Database, Clinical Variation, and Genome Aggregation Database) and provided by the RHO Consortium was compiled. A total of 337 distinct RHO pathogenic variants were identified in 3601 affected individuals through database curation and consortium reporting. Data were collected from July 2022 through October 2026 and analyzed from August 2026 through October 2026. MAIN OUTCOMES AND MEASURES: Quantification of variant distribution, pathogenicity classification, evolutionary conservation, and geographic frequency analysis using a standardized complexity score. RESULTS: Among the 1632 RHO variants identified, 337 (20.8%) were classified as pathogenic or likely pathogenic, with 254 (75%) being missense. Geographic heterogeneity was identified in pathogenic variant distribution; certain pathogenic variants, such as p.Pro347Leu, were globally dispersed, whereas others, such as p.Pro23His, exhibited high regional concentration. CONCLUSIONS AND RELEVANCE: This study provides results of efforts to share a comprehensive dataset of RHO pathogenic variants. The identified geographic distribution and patterns may help optimize patient stratification in clinical trials and advance the development of pathogenic variant-specific therapies for RHO-related inherited retinal diseases.",
+   "added_date": "2026-12-30",
+   "authors": "Valensi J, Saleh A, Beryozkin A et al.",
+   "doi": "10.1001/jamaophthalmol.2026.6060",
+   "epub_date": "2026 Dec 30",
+   "first_seen": "2027-01-01T17:19:57+00:00",
+   "genes": [],
+   "journal": "JAMA ophthalmology",
+   "kind": "Research",
+   "pmid": "43257630",
+   "pub_date": "2026 Dec 30",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-30",
+   "title": "Variants Identified in the Rhodopsin Gene.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43257630/"
+  },
+  "43258541": {
+   "abstract": "PURPOSE: To evaluate the safety and tolerability of ADX-2191 in subjects with rhodopsin-associated autosomal dominant retinitis pigmentosa (RHO-adRP). METHODS: An open-label, phase 2 clinical trial was conducted at Duke Eye Center (Durham, NC) from July 2022 to June 2023. Eight participants with pathogenic RHO variants were enrolled and assigned to intravitreal injection every 4 weeks (Q4W, n = 4) or every 2 weeks (Q2W, n = 4) in the worse-seeing eye, with follow-up through 120 days after the first dose. Primary outcomes were safety and tolerability, based on adverse events (AEs) and ocular treatment-emergent AEs (TEAEs). Secondary outcomes included best-corrected visual acuity (BCVA) and low-luminance visual acuity (LLVA), macular integrity assessment (MAIA) microperimetry, dark-adapted chromatic (DAC) perimetry, full-field electroretinography (ffERG), spectral-domain optical coherence tomography, color fundus photography, and fundus autofluorescence. RESULTS: Treated eyes showed greater improvement than untreated eyes in BCVA (P = 0.004) and LLVA (P = 0.03). In the Q4W cohort, mean BCVA improved by +5.1 letters (P < 0.0001) and LLVA by +2.2 letters (P ≤ 0.001). MAIA microperimetry demonstrated increased macular sensitivity in Q4W (+2.52 dB; P < 0.0001) and overall (+1.48 dB; P < 0.0001). DAC perimetry showed rod-mediated sensitivity gains across both cohorts (+3.51 dB to cyan; P < 0.0001). ffERG showed higher b-wave amplitude and shorter implicit time in Q4W eyes (−13.6 ms; P = 0.03). No serious events or withdrawals occurred; TEAEs were mild. CONCLUSIONS: Intravitreal ADX-2191 was safe, well tolerated, and associated with preliminary functional improvements in RHO-adRP. TRANSLATIONAL RELEVANCE: These preliminary findings, observed in a condition without approved pharmacologic therapies, support further evaluation of ADX-2191 in larger randomized clinical trials.",
+   "added_date": "2026-12-30",
+   "authors": "Estrada-Puente C, Morales PC, Eliott D et al.",
+   "doi": "10.1167/tvst.15.12.31",
+   "epub_date": "",
+   "first_seen": "2027-01-01T17:19:57+00:00",
+   "genes": [
+    "RHO"
+   ],
+   "journal": "Translational vision science & technology",
+   "kind": "Human trial results",
+   "pmid": "43258541",
+   "pub_date": "2026 Dec 22",
+   "pubtypes": [
+    "Clinical Trial",
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-22",
+   "title": "Safety and Tolerability of Intravitreal Methotrexate (ADX-2191) in RHO-Associated Retinitis Pigmentosa: A Phase 2 Non-Randomized Clinical Trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43258541/"
+  },
+  "43260495": {
+   "abstract": "Photoreceptor degeneration is a common endpoint of inherited retinal dystrophies, age-related macular degeneration, retinal detachment and related outer-retinal disorders. Rather than following a uniform mechanism, photoreceptor loss reflects overlapping metabolic, oxidative and proteostatic stresses and several molecularly regulated death pathways, including apoptosis, necroptosis, pyroptosis and ferroptosis. Evidence must be interpreted by disease model and cellular origin because inflammatory cell death in microglia or injury to retinal pigment epithelium (RPE) does not automatically establish the same death mechanism in photoreceptors. The injured retina retains limited homeostatic and reparative capacity, while experimental and clinical interventions range from neuroprotection and mutation-specific treatment to cell replacement and optogenetic functional bypass. We discuss these approaches within a stage-aware framework based on residual photoreceptor viability and inner-retinal circuitry, while emphasising that proposed clinical staging thresholds require prospective validation.",
+   "added_date": "2026-12-31",
+   "authors": "Wu W, Xiao M, Liu Y et al.",
+   "doi": "10.1155/joph/7295146",
+   "epub_date": "2026 Dec 29",
+   "first_seen": "2027-01-01T17:19:57+00:00",
+   "genes": [],
+   "journal": "Journal of ophthalmology",
+   "kind": "Review",
+   "pmid": "43260495",
+   "pub_date": "2026",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "sort_date": "2026-12-29",
+   "title": "Programmed Cell Death and Retinal Repair in Photoreceptor Degeneration: Mechanisms and Therapeutic Perspectives.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43260495/"
+  },
+  "43262325": {
+   "abstract": "PURPOSE: To evaluate foveal and retinal vascular development in children with Leber congenital amaurosis (LCA) and early-onset severe retinal dystrophies (EOSRD), compared to age-matched controls. METHODS: Macular scans were acquired in LCA/EOSRD subjects and controls using an investigational, non-contact, high-speed, handheld swept-source OCT (HH-SS-OCT). Two masked graders analyzed foveal structure and compared findings between both groups. Retinal vessel segmentation and diameter quantification were performed on fundus photographs. RESULTS: Four LCA/EOSRD subjects (ages 2 months-5 years), two harboring CRX, one RPGR, and one CFAP410 variants, were included. At baseline, none of the LCA/EOSRD subjects exhibited a detectable ellipsoid zone (EZ-band). CRX subjects demonstrated foveal hypoplasia, outer nuclear layer thinning, absence of EZ-band, and consistently reduced retinal vessel diameters compared to controls at all follow-up visits. RPGR subject developed an EZ-band (6,815 µm in width) at 13 months of age. CFAP410 subject showed a poorly defined reflective EZ-band (1,754 µm) at 15 months of age, which progressively shortened over time. This contrasted with controls, all of whom displayed a continuous, well-defined EZ-band across the macula and well-developed fovea. CONCLUSION: In the first characterization of foveal and retinal vascular development in children with LCA/EOSRD, we observed abnormal photoreceptor development in all eyes compared to healthy controls and additional abnormal inner retinal and vascular development in young CRX subjects. These findings highlight the utility of HH-SS-OCT for in vivo assessment of retinal structure in young children with LCA/EOSRD and underscore the importance of genotype-specific characterization for understanding disease progression and guiding future therapeutic interventions.",
+   "added_date": "2026-12-31",
+   "authors": "Estrada-Puente C, Morales PC, Prakalapakorn SG et al.",
+   "doi": "10.1097/IAE.0000000000005105",
+   "epub_date": "2026 Dec 31",
+   "first_seen": "2027-01-01T17:19:57+00:00",
+   "genes": [],
+   "journal": "Retina (Philadelphia, Pa.)",
+   "kind": "Research",
+   "pmid": "43262325",
+   "pub_date": "2026 Dec 31",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "sort_date": "2026-12-31",
+   "title": "In Vivo Characterization of Photoreceptor and Retinal Vascular Development in Pediatric Early-Onset Retinal Dystrophies.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43262325/"
   }
  },
  "runs": [
+  {
+   "id": "2027-01-01",
+   "run_at": "2027-01-01T17:19:57+00:00",
+   "summary": {
+    "ai_summary": "",
+    "baseline": false,
+    "counts": {
+     "active_trials": 130,
+     "countries_recruiting": 26,
+     "phase3_active": 16,
+     "recruiting": 57,
+     "total_trials": 350
+    },
+    "new_papers": [
+     "43249242",
+     "43262325",
+     "43257630",
+     "43255090",
+     "43260495",
+     "43254238",
+     "43252465",
+     "43250351",
+     "43243200",
+     "43243198",
+     "43241948",
+     "43258541",
+     "43246142"
+    ],
+    "new_results": [],
+    "new_trials": [
+     "NCT08015137"
+    ],
+    "status_changes": [],
+    "updated": [
+     "NCT05616793"
+    ]
+   }
+  },
   {
    "id": "2026-12-25",
    "run_at": "2026-12-25T17:19:52+00:00",
@@ -20676,7 +20969,7 @@
      "city": "Jakarta",
      "country": "Indonesia",
      "facility": "Jakarta Eye Center Hospital",
-     "state": "DKI Jakarta",
+     "state": "Jakarta Special Capital Region",
      "status": ""
     },
     {
@@ -27112,13 +27405,14 @@
    ],
    "completion": "2028-06-15",
    "conditions": [
-    "LCA5"
+    "LCA5",
+    "Leber Congenital Amaurosis"
    ],
    "countries": [
     "United States"
    ],
-   "eligibility_text": "Inclusion Criteria:\n\n1. Are willing and able to provide written informed consent (ICF) and, where appropriate, willing to sign an assent prior to any study procedures.\n2. Are willing to adhere to the clinical protocol and able to perform testing procedures.\n3. In part A participants must be 13 years of age or older at consent, for Part B, participants must be 4 years of age or older at consent with the ability to conduct the MLoMT.\n4. Carry disease-causing biallelic LCA5 gene mutations determined by a Clinical Laboratory Improvement Amendments (CLIA) certified laboratory (historic testing up to 15 years from date of consent can be considered).\n5. Visual acuity: BCVA \\< 20/80 on the Early Treatment of Diabetic Retinopathy Study (ETDRS) visual acuity chart (modified for low vision participants) in the eye to be treated\n6. Show evidence of detectable photoreceptors by Spectral Domain Optical Coherence Tomography (SD-OCT)\n7. Participant is a good candidate for surgery per investigator judgement\n8. Participant agrees to follow direction of investigator regarding restrictions post-surgery (Part A only).\n\nExclusion Criteria:\n\n1. Women who are pregnant or individuals (women of childbearing potential and men) unwilling to use effective contraception for the duration of the study, including barrier methods for the first year after investigational product (IP) administration (Part A only).\n2. Pre-existing eye conditions or complicating systemic diseases that would preclude the planned surgery. This includes individuals who are immunocompromised.\n3. History of intraocular surgery for either eye within 6 months prior to planned IP administration (Part A only).\n4. Have previously received gene therapy.\n5. Have used any investigational drug or device within 90 days or 5 estimated half-lives of treatment, whichever is longer or plan to participate in another study of drug or device during the study period.\n6. History of disease which may preclude the participant from participation, or which may interfere with outcome measure testing or test results.\n7. Incapable of performing visual function testing (e.g., FST testing) for reasons other than poor vision.\n8. Any absolute contraindication to a course of oral steroids.\n9. Any other condition that would not allow the potential participant to complete follow-up examinations during the study and, in the opinion of the Investigator, makes the potential participant unsuitable for the study.",
-   "enrollment": 22,
+   "eligibility_text": "Inclusion Criteria Individuals are eligible to be included in the study only if they meet all the following criteria:\n\n1. Willing and able to provide written informed consent and/or assent (if applicable) prior to any study procedures.\n2. Willing to adhere to the clinical protocol.\n3. Age and ability:\n\n   * For Part A, are 4 years of age or older at the time of consent/assent.\n   * For Part B, are 4 years of age or older at the time of consent/assent and able to complete the Multi-Luminance Orientation and Mobility Test (MLoMT).\n   * For Part C, are 4 years of age or older at the time of consent/assent; have completed at least 6 months of Part B with no missed visits; and are able to reliably perform visual acuity, visual function (i.e., full-field stimulus test \\[FST\\]), microperimetry, and MLoMT testing, in the opinion of the investigator.\n4. Carry 2 likely pathogenic or pathogenic (i.e., biallelic) LCA5 gene mutations as determined by a Clinical Laboratory Improvement Amendments (CLIA) certified laboratory (or equivalent outside the United States). Historic testing up to 15 years prior to date of consent/assent will be considered.\n5. Best corrected visual acuity (BCVA) worse than 20/40 (0.3 logarithm of the minimum angle of resolution \\[logMAR\\]) on the Early Treatment of Diabetic Retinopathy Study (ETDRS) visual acuity chart (modified for low vision participants) in the eye to be treated (Part A) or in both eyes (Parts B and C).\n6. Show evidence of detectable photoreceptors, as determined by investigator review of spectral-domain optical coherence tomography (SD-OCT).\n7. Are a good candidate for surgery per investigator judgment.\n8. Agree to follow direction of the investigator regarding restrictions post surgery (Parts A and C) Exclusion Criteria\n\nIndividuals are excluded from the study if any of the following criteria apply:\n\n1. Women who are pregnant or individuals (women of childbearing potential and men) unwilling to use effective contraception for the first year after IP administration (if received).\n2. Have pre-existing eye conditions or complicating systemic diseases that would preclude the planned/potential IP administration or any future surgery. This includes individuals who are immunocompromised.\n3. Have a history of intraocular surgery in either eye within 6 months prior to planned/potential IP administration.\n4. Have previously received gene therapy.\n5. Have used any investigational drug or device within 90 days or 5 estimated half-lives of planned/potential study treatment, whichever is longer, or plan to participate in another study of drug or device during the study period.\n6. Have a history of disease that may preclude study participation or interfere with outcome measure testing or test results.\n7. Are incapable of performing visual function testing (e.g., FST or equivalent for pediatric participants) for reasons other than poor vision.\n8. Have any absolute contraindication to a course of steroids.\n9. Have any other condition that would not allow the potential participant to complete follow-up examinations during the study and, in the opinion of the investigator, makes the potential participant unsuitable for the study.",
+   "enrollment": 32,
    "first_posted": "2022-11-15",
    "first_seen": "2026-11-11T00:52:50+00:00",
    "gene_agnostic": false,
@@ -27143,7 +27437,7 @@
     "gene therapy",
     "LCA5"
    ],
-   "last_update": "2026-02-19",
+   "last_update": "2026-12-28",
    "lead": "AAV8.hLCA5",
    "locations": [
     {
@@ -27166,12 +27460,12 @@
    "min_age": "4 Years",
    "min_age_years": 4,
    "nct_id": "NCT05616793",
-   "official_title": "An Open Label, Dose Exploration, Safety and Tolerability Study of a Subretinal Injection of an OPGx-001 Gene Vector to Participants With LCA5-Associated Inherited Retinal Degeneration (LCA5-IRD) With OCncurrent Non-Interventional Follow-Up of Untreated Patients",
-   "phase_label": "Phase 1 / Phase 2",
-   "phase_rank": 2,
+   "official_title": "A Phase 1/2/3 Adaptive, Open Label Study to Investigate the Safety, Tolerability, and Efficacy of Subretinally Injected OPGx-LCA5 Administered in Patients With LCA5-Associated Inherited Retinal Degeneration (LCA5-IRD)",
+   "phase_label": "Phase 2 / Phase 3",
+   "phase_rank": 3,
    "phases": [
-    "PHASE1",
-    "PHASE2"
+    "PHASE2",
+    "PHASE3"
    ],
    "prev_status": null,
    "primary_completion": "2028-06-15",
@@ -27184,8 +27478,8 @@
    "status_changed_at": null,
    "status_label": "Recruiting now",
    "study_type": "INTERVENTIONAL",
-   "summary": "The goals of this clinical trial are assess the natural course of LCA5-IRD over 6 months and to evaluate the safety and preliminary efficacy of subretinal gene therapy with OPGx-001 in patients with inherited retinal degeneration due to biallelic mutations in the LCA5 gene. Funding Source- FDA Office of Orphan Products Development (OOPD).",
-   "title": "Safety and Tolerability Subretinal OPGx-001 for LCA5-Associated Inherited Retinal Degeneration (LCA5-IRD) and Non-interventional Arm With Untreated Patients",
+   "summary": "This Phase 1/2/3, open-label study is evaluating the safety and effectiveness of OPGx-LCA5, an investigational gene therapy for individuals aged 4 years and older with LCA5-associated inherited retinal degeneration (LCA5-IRD), a rare genetic eye disease that causes severe vision loss beginning early in life. The study consists of three parts. Part A evaluates the safety and potential benefits of OPGx-LCA5 administered by injection beneath the retina in one eye. Part B observes participants for at least 6 months without treatment to better understand how LCA5-IRD progresses over time. Part C evaluates the safety and effectiveness of OPGx-LCA5 administered to both eyes in eligible participants who have completed Part B, with treatment administered separately to each eye 14 to 28 days apart. Throughout the study, researchers will assess changes in vision, light sensitivity, retinal function, and the ability to navigate surroundings, while monitoring for potential side effects. Participants who receive OPGx-LCA5 will be followed for 5 years after treatment to evaluate long-term safety and effectiveness.",
+   "title": "Safety, Tolerability, and Efficacy of Subretinally Injected OPGx-LCA5 for LCA5-Associated Inherited Retinal Degeneration (LCA5-IRD)",
    "url": "https://clinicaltrials.gov/study/NCT05616793",
    "us_states": [
     "Pennsylvania",
@@ -27521,7 +27815,7 @@
      "city": "Jakarta",
      "country": "Indonesia",
      "facility": "Jakarta Eye Center Hospital",
-     "state": "DKI Jakarta",
+     "state": "Jakarta Special Capital Region",
      "status": ""
     },
     {
@@ -36572,6 +36866,73 @@
    "summary": "Low vision is a permanent vision problem that cannot be fully corrected with regular glasses, contact lenses, medication, or surgery. People with low vision may have difficulty reading, recognizing faces, watching television, moving around safely, or performing everyday activities. Traditional low vision rehabilitation uses tools such as magnifiers, special glasses, electronic devices, and strategies that help people make better use of their remaining vision. However, these approaches cannot address all the difficulties experienced by people with low vision.\n\nBiofeedback training is a newer type of vision rehabilitation that aims to help people use their remaining vision more effectively. It is based on the brain's ability to adapt and learn, known as neuroplasticity. When the central or most useful part of vision is damaged, patients may need to learn to use another healthier area of their remaining vision. During biofeedback training, visual and sound signals guide the patient's eye toward a better area for seeing and help them keep their eyes more stable in that position. With repeated practice, the brain may learn to use this area more effectively during everyday visual tasks.\n\nBiofeedback training is currently performed at the Low Vision Rehabilitation Service at Toronto Western Hospital using a specialized instrument called a microperimeter. Previous research has shown that this type of training may improve visual abilities in people with different causes of low vision. However, patients need to travel to the hospital for several training sessions. This can be difficult for people with poor vision and for those who depend on family members or caregivers for transportation. Work, school, travel time, parking costs, and mobility difficulties may also prevent patients from completing treatment.\n\nThis study will investigate whether biofeedback training can instead be performed at home using a virtual reality (VR) headset. The goal is to determine whether home-based VR biofeedback is effective, safe, practical, and easier for patients to access.\n\nThe study will include 177 people with low vision between 4 and 90 years of age. Participants will be randomly assigned to one of three groups. The first group will receive active biofeedback training at home using a VR headset. The second group will initially use the same VR headset to watch videos without receiving active biofeedback training. This serves as the comparison, or sham, group. These participants will later have the opportunity to receive the active VR biofeedback training. The third group will receive the usual biofeedback treatment at Toronto Western Hospital using a microperimeter.\n\nParticipants receiving home-based VR biofeedback will complete 16 training sessions over approximately one month, for a total of 160 minutes of training. During each session, the participant will sit comfortably while wearing the VR headset. A visual target and sounds will help guide their eyes toward an area of their vision selected for training. The sound changes as the eyes move closer to the correct location, helping the participant learn where to look and how to keep their eyes more stable. Each 10-minute session will be divided into two five-minute periods with a break in between.\n\nThe main outcome of the study is fixation stability, which refers to a person's ability to keep their eyes steadily directed toward a target. The researchers will also measure distance and near vision, reading speed, contrast sensitivity, sensitivity of different areas of the retina, eye movements, and quality of life. Participants will be followed over time to determine whether any improvements continue after the training has finished.\n\nThe VR system can also record information about the home training sessions, including whether sessions were completed, their duration, and the participant's performance. This will allow the research team to study how practical home treatment is and how well participants are able to follow the training program.\n\nBiofeedback training is generally considered safe. Some people may experience tiredness, eye strain, or discomfort during training. VR headsets can also occasionally cause symptoms such as dizziness, nausea, fatigue, or disorientation, sometimes called cybersickness. To reduce this possibility, VR training is divided into short five-minute periods with a break between them. Participants will also be monitored for these symptoms, and training can be stopped if significant discomfort occurs.\n\nTo participate, patients must have stable low vision and enough remaining vision to perform the training. They must also be able to cooperate with the vision tests and training procedures. People with unstable eye disease, no remaining vision suitable for training, previous biofeedback training, epilepsy, dementia, or other conditions that could interfere with safe participation will not be included.\n\nAn important potential benefit of home-based treatment is",
    "title": "Biofeedback Using Virtual Reality",
    "url": "https://clinicaltrials.gov/study/NCT07988071",
+   "us_states": [],
+   "why_stopped": ""
+  },
+  "NCT08015137": {
+   "acronym": "EMOPA",
+   "active": true,
+   "approaches": [
+    "Natural history / observational"
+   ],
+   "completion": "2027-12",
+   "conditions": [
+    "Retinitis Pigmentosa (RP)"
+   ],
+   "countries": [
+    "France"
+   ],
+   "eligibility_text": "Inclusion Criteria:\n\n* Adults aged 18 to 75 years at the time of consent\n* Diagnosis of non-syndromic retinitis pigmentosa (RP) confirmed by fundus examination and full-field ERG, with severe visual impairment or blindness:\n* Severe visual impairment: participant perceives hand movements\n* Complete blindness: participant perceives little or no light\n* Relatively preserved retinal structure, including ganglion cell layer volume and retinal nerve fiber layer thickness (assessed by spectral-domain OCT)\n* Retention of memory of previous functional vision\n* Interpupillary distance between 51 mm and 72 mm\n* Refractive error of the study eye between -9 diopters and +6 diopters\n* Affiliation to or benefit from a French social security system (art. L1121-8-1 CSP)\n* Sufficient oral French language skills to understand study instructions and provide informed consent\n\nExclusion Criteria:\n\n* No social security coverage\n* Syndromic forms of retinitis pigmentosa (e.g., Usher syndrome, Bardet-Biedl syndrome)\n* Other ocular conditions affecting the study eye (e.g., retinal detachment, glaucoma, vein occlusion, diabetic retinopathy)\n* Ocular surgery within the past 3 months\n* Presence of an ocular implant\n* Deprivation of liberty by judicial or administrative decision (art. L1121-6 CSP)\n* Adults under legal protection or unable to provide consent (art. L1121-8 CSP)\n* Hospitalized without consent under articles L.3212-1 and L.3213-1 not covered by art. L.1121-8 CSP\n* Admission to a healthcare or social facility for purposes other than research\n* Persons in specially protected categories under French law (art. L1121-5 to L1121-9 CSP)\n* Use of medications that may affect motor, visual, or cognitive function (e.g., APS, neuroleptics, immunosuppressive therapies) or interfere with study assessments\n* Inability to understand or communicate with the investigators",
+   "enrollment": 30,
+   "first_posted": "2026-12-28",
+   "first_seen": "2027-01-01T17:19:57+00:00",
+   "gene_agnostic": true,
+   "genes": [],
+   "has_results": false,
+   "healthy_volunteers": false,
+   "interventions": [
+    {
+     "description": "Participants will undergo a single study visit involving completion of visual fixation tasks. Eye movements, including fixation ability, saccades, and drifts, will be recorded. This is a non-interventional observational procedure.",
+     "name": "Eye-Tracking Assessment (Observational)",
+     "type": "OTHER"
+    }
+   ],
+   "is_treatment": false,
+   "keywords": [],
+   "last_update": "2026-12-28",
+   "lead": "EMOPA",
+   "locations": [
+    {
+     "city": "Paris",
+     "country": "France",
+     "facility": "Centre National d'Ophtalmologie des Quinze-Vingts",
+     "state": "",
+     "status": "RECRUITING"
+    }
+   ],
+   "max_age": "75 Years",
+   "max_age_years": 75,
+   "min_age": "18 Years",
+   "min_age_years": 18,
+   "nct_id": "NCT08015137",
+   "official_title": "Study of Eye Movements in Blind Patients",
+   "phase_label": "Observational",
+   "phase_rank": -1,
+   "phases": [],
+   "prev_status": null,
+   "primary_completion": "2027-12",
+   "results_seen_at": null,
+   "sex": "ALL",
+   "sponsor": "Centre Hospitalier National d'Ophtalmologie des Quinze-Vingts",
+   "sponsor_class": "OTHER",
+   "start_date": "2026-03-18",
+   "status": "RECRUITING",
+   "status_changed_at": null,
+   "status_label": "Recruiting now",
+   "study_type": "OBSERVATIONAL",
+   "summary": "This observational pilot study aims to characterize eye movements and fixation stability in adults with severe visual impairment or blindness, primarily due to retinitis pigmentosa. Approximately 30 participants will undergo a single study visit during which eye-tracking will record fixation ability, saccades, drifts, and other oculomotor events. Eligible participants must have preserved retinal ganglion cell and nerve fiber layer structure, retain memory of previous functional vision, and meet ocular and general health criteria. The study is non-interventional, presents no foreseeable medical risks, and will provide insight into oculomotor behavior to inform future therapeutic, compensatory, or rehabilitation strategies, including optogenetic vision restoration approaches.",
+   "title": "Study of Eye Movements in Blind Patients",
+   "url": "https://clinicaltrials.gov/study/NCT08015137",
    "us_states": [],
    "why_stopped": ""
   }
