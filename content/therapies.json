@@ -276,9 +276,9 @@
         "NCT04794101",
         "NCT05926583"
       ],
-      "plain": "Another one-time RPGR gene therapy for X-linked RP. Its Phase 3 LUMEOS trial of 95 patients did not meet its main goal, a test of finding your way through a maze, although some other vision measures improved. MeiraGTx bought the rights back from Johnson & Johnson in May 2026, submitted an application for approval to the European Medicines Agency on 2 December 2026, and plans to apply in the US early in 2027. Regulators will decide whether the results are enough; it is not approved. There is nothing to enroll in now.",
+      "plain": "Another one-time RPGR gene therapy for X-linked RP. Its Phase 3 LUMEOS trial of 95 patients did not meet its main goal, a test of finding your way through a maze, although some other vision measures improved. The full results were published in the journal Ophthalmology in December 2026: 27% of treated people improved on the maze test versus 13% of untreated people, a difference that was not statistically significant, while vision in dim light and the sensitivity of the central retina improved more in treated people. MeiraGTx bought the rights back from Johnson & Johnson in May 2026, submitted an application for approval to the European Medicines Agency on 2 December 2026, and plans to apply in the US early in 2027. Regulators will decide whether the results are enough; it is not approved. There is nothing to enroll in now.",
       "eligibility": "Not enrolling. The follow-up study only includes people from the earlier trials.",
-      "verified": "2026-12-04",
+      "verified": "2027-01-01",
       "sources": [
         {
           "title": "Ophthalmology Times: J&J gene therapy fails primary endpoint (5 May 2025)",
@@ -291,6 +291,10 @@
         {
           "title": "Nuaxia: MeiraGTx submits European marketing authorisation application for bota-vec (2 Dec 2026)",
           "url": "https://www.nuaxia.com/post/meiragtx-submits-european-marketing-authorisation-application-for-x-linked-retinitis-pigmentosa-gene"
+        },
+        {
+          "title": "Ophthalmology: Phase 3 randomized controlled study of botaretigene sparoparvovec (published online 29 Dec 2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43254238/"
         }
       ]
     },

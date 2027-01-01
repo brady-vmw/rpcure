@@ -2,6 +2,15 @@
   "_about": "Verified news items, newest first. Each needs a date (YYYY-MM-DD), a plain-language summary, at least one source, and optionally the therapy id from therapies.json. Include setbacks as well as good news.",
   "items": [
     {
+      "date": "2026-12-29",
+      "therapy": "bota-vec",
+      "kind": "results",
+      "title": "Full Phase 3 results for bota-vec published: main goal missed, some vision measures improved",
+      "summary": "The LUMEOS trial of MeiraGTx's RPGR gene therapy for X-linked RP is now published in the journal Ophthalmology. At one year, 27% of treated people improved on the maze-walking test versus 13% of untreated people, a difference that was not statistically significant, while dim-light eye-chart vision and central retinal sensitivity improved more in treated people; 8 of 58 treated people had serious side effects.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254238/",
+      "source": "Ophthalmology, published online 29 December 2026 (PubMed); also reported by Eyewire+, 30 December 2026"
+    },
+    {
       "date": "2026-12-22",
       "therapy": null,
       "kind": "research",
